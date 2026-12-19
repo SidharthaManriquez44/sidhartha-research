@@ -24,15 +24,23 @@
     <div class="top"></div>
     <nav>
         <div class="container navin">
-            <a class="brand" href="index.html" target="_blank" rel="noopener">Engineering <span>&amp;</span> the Future of Work</a>
+            <a class="brand" href="index.html" target="_blank" rel="noopener">Engineering <span>&amp;</span> the Future
+                of Work</a>
             <div class="nav-tools">
-                <a class="language" href="../data.html" lang="es" hreflang="es" aria-label="Español" target="_blank" rel="noopener">ES</a>
-                <button hidden class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-links">Menu</button>
+                <a class="language" href="../data.html" lang="es" hreflang="es" aria-label="Español" target="_blank"
+                   rel="noopener">ES</a>
+                <button hidden class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-links">Menu
+                </button>
             </div>
-            <div class="navlinks" id="site-links"><a href="index.html" target="_blank" rel="noopener">Home</a><a href="research.html" target="_blank" rel="noopener">Evidence</a><a
-                    href="engineer2030.html" target="_blank" rel="noopener">Projections</a><a href="dashboard.html" target="_blank" rel="noopener">Results</a><a href="data.html"
-                                                                                                       aria-current="page" target="_blank" rel="noopener">Simulator</a><a
-                    href="methodology.html" target="_blank" rel="noopener">Methods</a><a href="references.html" target="_blank" rel="noopener">Sources</a><a
+            <div class="navlinks" id="site-links"><a href="index.html" target="_blank" rel="noopener">Home</a><a
+                    href="research.html" target="_blank" rel="noopener">Evidence</a><a
+                    href="engineer2030.html" target="_blank" rel="noopener">Projections</a><a href="dashboard.html"
+                                                                                              target="_blank"
+                                                                                              rel="noopener">Results</a><a
+                    href="data.html"
+                    aria-current="page" target="_blank" rel="noopener">Simulator</a><a
+                    href="methodology.html" target="_blank" rel="noopener">Methods</a><a href="references.html"
+                                                                                         target="_blank" rel="noopener">Sources</a><a
                     href="lector.html" target="_blank" rel="noopener">PDF (ES) ↗</a>
             </div>
         </div>
@@ -43,19 +51,29 @@
         <div class="container">
             <div class="kicker">Simulator · 2027–2030</div>
             <h1 class="essay-title">Reinvestment and access to employment</h1>
-            <p>Adapted from the Excel model. Annual demand stays fixed, starting from 390,092 workers. Change the assumptions to estimate the spending needed to keep the number of people still looking for work stable.</p>
+            <p>Adapted from the Excel model. Annual demand stays fixed, starting from 390,092 workers. Change the
+                assumptions to estimate the spending needed to keep the number of people still looking for work
+                stable.</p>
             <form id="model">
                 <div class="params"><label>Graduates<input type="number" required min="0" max="100000000" step="any"
                                                            value="21554"></label><label>Participation (%)<input
-                        type="number" required min="0" max="100" step="any" value="60"></label><label>Annual growth in graduates (%)<input type="number" required min="0" max="100" step="any" value="2"></label><label>Permanent exits (%)<input type="number" required min="0" max="100" step="any" value="2"></label><label>Total turnover (%)<input type="number" required min="0" max="100" step="any" value="15"></label><label>Initial job seekers awaiting placement<input type="number" required min="0" max="100000000" step="any"
-                                    value="10000"></label><label>Monthly pay (MXN)<input type="number" required
-                                                                                             min="0.01" max="100000000"
-                                                                                             step="any"
-                                                                                             value="24927"></label><label>Labor overhead (%)<input type="number" required min="0" max="100" step="any" value="30"></label><label>Staff share of spending (%)<input type="number" required min="0.01" max="100" step="any"
-                                          value="70"></label><label>Additionality (%)<input type="number" required
-                                                                                            min="0.01" max="100"
-                                                                                            step="any"
-                                                                                            value="100"></label></div>
+                        type="number" required min="0" max="100" step="any" value="60"></label><label>Annual growth in
+                    graduates (%)<input type="number" required min="0" max="100" step="any" value="2"></label><label>Permanent
+                    exits (%)<input type="number" required min="0" max="100" step="any" value="2"></label><label>Total
+                    turnover (%)<input type="number" required min="0" max="100" step="any" value="15"></label><label>Initial
+                    job seekers awaiting placement<input type="number" required min="0" max="100000000" step="any"
+                                                         value="10000"></label><label>Monthly pay (MXN)<input
+                        type="number" required
+                        min="0.01" max="100000000"
+                        step="any"
+                        value="24927"></label><label>Labor overhead (%)<input type="number" required min="0" max="100"
+                                                                              step="any" value="30"></label><label>Staff
+                    share of spending (%)<input type="number" required min="0.01" max="100" step="any"
+                                                value="70"></label><label>Additionality (%)<input type="number" required
+                                                                                                  min="0.01" max="100"
+                                                                                                  step="any"
+                                                                                                  value="100"></label>
+                </div>
                 <button class="btn primary" type="reset">Reset values</button>
             </form>
             <p role="status" id="status"></p>
@@ -73,7 +91,8 @@
                     <tbody id="output"></tbody>
                 </table>
             </div>
-            <p>Amounts are in millions of constant Mexican pesos. Totals use unrounded figures. Additionality is the share of spending that creates extra work.</p><a
+            <p>Amounts are in millions of constant Mexican pesos. Totals use unrounded figures. Additionality is the
+                share of spending that creates extra work.</p><a
                 href="engineer2030.html" target="_blank" rel="noopener">View projections →</a>
             <script src="../assets/js/model.js"></script>
         </div>
@@ -81,7 +100,10 @@
 </main>
 <footer>
     <div class="container">Research and analysis by <strong>Sidhartha Manríquez González</strong> · Mexico, 2026–2030
-        <div class="links"><a href="lector.html" target="_blank" rel="noopener">Read the full PDF in Spanish ↗</a><a href="references.html" target="_blank" rel="noopener">Sources</a><a href="dashboard.html#conclusiones" target="_blank" rel="noopener">Conclusions</a></div>
+        <div class="links"><a href="lector.html" target="_blank" rel="noopener">Read the full PDF in Spanish ↗</a><a
+                href="references.html" target="_blank" rel="noopener">Sources</a><a href="dashboard.html#conclusiones"
+                                                                                    target="_blank" rel="noopener">Conclusions</a>
+        </div>
     </div>
 </footer>
 </body>
