@@ -217,15 +217,7 @@ section .container > p {
     width: 100%;
     max-height: 76vh;
     object-fit: contain;
-    cursor: zoom-in;
     padding-top: 15px
-}
-
-#zoom img.actual {
-    width: auto;
-    max-width: none;
-    max-height: none;
-    cursor: zoom-out
 }
 
 body:has(#zoom[open]) {

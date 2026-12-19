@@ -15,5 +15,3 @@ zoom.querySelector('button').onclick = () => zoom.close();
 zoom.addEventListener('click', event => {
     if (event.target === zoom) zoom.close();
 });
-enlarged.onclick = () => enlarged.classList.toggle('actual');
-zoom.onclose = () => enlarged.classList.remove('actual');
