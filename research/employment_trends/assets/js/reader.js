@@ -79,6 +79,8 @@ async function start() {
     lib.GlobalWorkerOptions.workerSrc = new URL('../vendor/pdfjs/pdf.worker.min.mjs', import.meta.url).href;
     pdf = await lib.getDocument({
         url: new URL('../ensayo/ingenieria-y-futuro-del-trabajo.pdf', import.meta.url).href,
+        // Revalidate the PDF even when a new edition keeps the same filename.
+        httpHeaders: { 'Cache-Control': 'no-cache' },
         isEvalSupported: false
     }).promise;
     field.max = pdf.numPages;
