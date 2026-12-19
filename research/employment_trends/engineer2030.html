@@ -4,796 +4,715 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="description"
-          content="Proyección de tendencias y oportunidad laboral de la ingeniería en México, 2026–2030: construcción, ponderación e interpretación del índice prospectivo.">
+          content="Ingeniería de software en México, 2026–2030. Automatización, contratación y reinversión.">
     <meta name="author" content="Sidhartha Manríquez González">
-    <meta property="og:title" content="Ingeniero 2030 | Ingeniería & Futuro del Trabajo">
+    <meta property="og:title" content="Ingeniería & Futuro del Trabajo — México 2026–2030">
+    <meta property="og:description"
+          content="El efecto de la productividad sobre la demanda de trabajo en el desarrollo de software en México.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/hero/hero.png">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <style>
-        :root {
-            --ink: #071321;
-            --navy: #0b1b2e;
-            --blue: #1656a6;
-            --cyan: #0b9eb8;
-            --muted: #667085;
-            --line: #dfe5ec;
-            --paper: #f5f8fb;
-            --white: #fff;
-            --max: 1240px;
-            --r: 18px;
-            --shadow: 0 18px 55px rgba(13, 35, 65, .10)
-        }
-
-        * {
-            box-sizing: border-box
-        }
-
-        html {
-            scroll-behavior: smooth
-        }
-
-        body {
-            margin: 0;
-            font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            color: var(--ink);
-            background: #fff;
-            line-height: 1.6
-        }
-
-        a {
-            color: inherit
-        }
-
-        .top {
-            height: 5px;
-            background: linear-gradient(90deg, var(--blue), var(--cyan))
-        }
-
-        .container {
-            max-width: var(--max);
-            margin: auto;
-            padding: 0 28px
-        }
-
-        nav {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: rgba(255, 255, 255, .96);
-            backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--line)
-        }
-
-        .navin {
-            height: 70px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 20px
-        }
-
-        .brand {
-            text-decoration: none;
-            font-weight: 900;
-            letter-spacing: -.04em
-        }
-
-        .brand span {
-            color: var(--blue)
-        }
-
-        .navlinks {
-            display: flex;
-            gap: 18px;
-            font-size: 13px;
-            color: #475467
-        }
-
-        .navlinks a {
-            text-decoration: none
-        }
-
-        .navlinks a:hover {
-            color: var(--blue)
-        }
-
-        .hero {
-            padding: 88px 0 72px;
-            background: radial-gradient(circle at 85% 15%, rgba(22, 86, 166, .15), transparent 32%), linear-gradient(180deg, #f4f9ff, #fff 82%);
-            border-bottom: 1px solid var(--line)
-        }
-
-        .eyebrow, .kicker {
-            color: var(--blue);
-            font-size: 11px;
-            font-weight: 900;
-            letter-spacing: .15em;
-            text-transform: uppercase
-        }
-
-        .eyebrow:before {
-            content: "";
-            display: inline-block;
-            width: 27px;
-            height: 2px;
-            background: var(--cyan);
-            vertical-align: middle;
-            margin-right: 9px
-        }
-
-        h1 {
-            font-size: clamp(46px, 6.8vw, 84px);
-            line-height: .95;
-            letter-spacing: -.065em;
-            max-width: 1100px;
-            margin: 18px 0 25px
-        }
-
-        h1 em {
-            font-style: normal;
-            color: var(--blue)
-        }
-
-        h2 {
-            font-size: 38px;
-            line-height: 1.08;
-            letter-spacing: -.045em;
-            margin: 7px 0 0
-        }
-
-        h3 {
-            line-height: 1.2
-        }
-
-        .lead {
-            max-width: 900px;
-            font-size: 20px;
-            color: #475467
-        }
-
-        .meta, .actions {
-            display: flex;
-            gap: 8px;
-            flex-wrap: wrap
-        }
-
-        .meta {
-            margin: 26px 0
-        }
-
-        .pill {
-            border: 1px solid var(--line);
-            background: #fff;
-            border-radius: 999px;
-            padding: 7px 12px;
-            font-size: 12px;
-            color: #667085
-        }
-
-        section {
-            padding: 76px 0
-        }
-
-        .dark {
-            background: var(--navy);
-            color: #fff
-        }
-
-        .soft {
-            background: var(--paper)
-        }
-
-        .sectionhead {
-            display: flex;
-            justify-content: space-between;
-            align-items: end;
-            gap: 35px;
-            margin-bottom: 30px
-        }
-
-        .sectionhead p {
-            max-width: 600px;
-            color: var(--muted);
-            margin: 0
-        }
-
-        .dark .sectionhead p {
-            color: #b9c6d7
-        }
-
-        .statement {
-            font-size: 29px;
-            line-height: 1.3;
-            max-width: 980px;
-            color: #dce7f5;
-            margin: 22px 0 0
-        }
-
-        .statement strong {
-            color: #fff
-        }
-
-        .cards {
-            display: grid;
-            grid-template-columns:repeat(4, 1fr);
-            gap: 14px
-        }
-
-        .card, .panel {
-            border: 1px solid var(--line);
-            border-radius: var(--r);
-            background: #fff;
-            padding: 23px
-        }
-
-        .shadow {
-            box-shadow: var(--shadow)
-        }
-
-        .number {
-            font-size: 34px;
-            font-weight: 900;
-            letter-spacing: -.05em;
-            color: var(--blue)
-        }
-
-        .small {
-            font-size: 12px;
-            color: var(--muted)
-        }
-
-        .twocol {
-            display: grid;
-            grid-template-columns:1fr 1fr;
-            gap: 22px
-        }
-
-        .three {
-            display: grid;
-            grid-template-columns:repeat(3, 1fr);
-            gap: 15px
-        }
-
-        .quote {
-            border-left: 4px solid var(--blue);
-            padding: 17px 20px;
-            background: #f5f8fd;
-            border-radius: 0 12px 12px 0;
-            font-size: 19px
-        }
-
-        .prose {
-            max-width: 930px;
-            font-size: 16px
-        }
-
-        .prose h2 {
-            margin-top: 55px
-        }
-
-        .prose p {
-            margin: 14px 0
-        }
-
-        .prose li {
-            margin: 7px 0
-        }
-
-        .badge {
-            display: inline-block;
-            padding: 5px 8px;
-            border-radius: 7px;
-            font-size: 10px;
-            font-weight: 900;
-            text-transform: uppercase;
-            letter-spacing: .06em;
-            background: #eef5ff;
-            color: var(--blue)
-        }
-
-        .badge.green {
-            background: #edf9f5;
-            color: #16745c
-        }
-
-        .badge.gold {
-            background: #fff7e8;
-            color: #9b6500
-        }
-
-        .badge.gray {
-            background: #f0f2f5;
-            color: #475467
-        }
-
-        .formula {
-            display: grid;
-            grid-template-columns:1fr auto 1fr;
-            gap: 15px;
-            align-items: stretch;
-            margin-top: 22px
-        }
-
-        .formula .box {
-            border: 1px solid var(--line);
-            border-radius: 16px;
-            background: #fff;
-            padding: 22px
-        }
-
-        .formula .operator {
-            display: grid;
-            place-items: center;
-            font-size: 28px;
-            font-weight: 900;
-            color: var(--blue)
-        }
-
-        .formula strong {
-            font-size: 20px
-        }
-
-        .weights {
-            display: grid;
-            gap: 12px;
-            margin-top: 22px
-        }
-
-        .weight {
-            display: grid;
-            grid-template-columns:190px 1fr 60px;
-            gap: 12px;
-            align-items: center
-        }
-
-        .bar {
-            height: 13px;
-            background: #edf1f6;
-            border-radius: 20px;
-            overflow: hidden
-        }
-
-        .bar span {
-            display: block;
-            height: 100%;
-            background: linear-gradient(90deg, var(--blue), var(--cyan));
-            border-radius: 20px
-        }
-
-        .weight b:last-child {
-            text-align: right
-        }
-
-        .scoregrid {
-            display: grid;
-            grid-template-columns:repeat(4, 1fr);
-            gap: 14px
-        }
-
-        .scorecard {
-            border: 1px solid var(--line);
-            border-radius: 16px;
-            background: #fff;
-            padding: 20px
-        }
-
-        .scorecard .max {
-            font-size: 34px;
-            font-weight: 900;
-            color: var(--blue);
-            letter-spacing: -.05em
-        }
-
-        .criterion {
-            margin-top: 12px;
-            padding-top: 12px;
-            border-top: 1px solid var(--line);
-            font-size: 12px;
-            color: var(--muted)
-        }
-
-        .rank {
-            display: grid;
-            gap: 10px;
-            margin-top: 22px
-        }
-
-        .rrow {
-            display: grid;
-            grid-template-columns:230px 1fr 55px;
-            gap: 12px;
-            align-items: center;
-            font-size: 13px
-        }
-
-        .rtrack {
-            height: 12px;
-            background: #edf1f6;
-            border-radius: 20px;
-            overflow: hidden
-        }
-
-        .rfill {
-            height: 100%;
-            background: linear-gradient(90deg, var(--blue), var(--cyan));
-            border-radius: 20px
-        }
-
-        .note {
-            font-size: 12px;
-            color: var(--muted);
-            margin-top: 14px
-        }
-
-        .audit {
-            background: #fff8eb;
-            border: 1px solid #f0d8a3;
-            border-radius: 14px;
-            padding: 16px;
-            color: #694c00;
-            margin-top: 28px
-        }
-
-        footer {
-            background: #071321;
-            color: #aeb9ca;
-            padding: 42px 0
-        }
-
-        .foot {
-            display: flex;
-            justify-content: space-between;
-            gap: 30px
-        }
-
-        .foot b {
-            color: #fff
-        }
-
-        .foot p {
-            font-size: 12px;
-            max-width: 720px;
-            margin: 0
-        }
-
-        .actions {
-            margin-top: 26px
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 12px 17px;
-            border-radius: 10px;
-            border: 1px solid var(--blue);
-            font-size: 14px;
-            font-weight: 850;
-            text-decoration: none
-        }
-
-        .primary {
-            background: var(--blue);
-            color: #fff
-        }
-
-        .secondary {
-            background: #fff;
-            color: var(--blue)
-        }
-
-        @media (max-width: 950px) {
-            .navlinks {
-                display: none
-            }
-
-            .cards, .scoregrid {
-                grid-template-columns:1fr 1fr
-            }
-
-            .twocol, .three, .formula {
-                grid-template-columns:1fr
-            }
-
-            .formula .operator {
-                display: none
-            }
-
-            .weight {
-                grid-template-columns:150px 1fr 55px
-            }
-
-            .rrow {
-                grid-template-columns:180px 1fr 55px
-            }
-
-            .sectionhead {
-                display: block
-            }
-
-            .sectionhead p {
-                margin-top: 14px
-            }
-        }
-
-        @media (max-width: 600px) {
-            .container {
-                padding: 0 18px
-            }
-
-            .hero {
-                padding: 62px 0
-            }
-
-            .cards, .scoregrid {
-                grid-template-columns:1fr
-            }
-
-            h2 {
-                font-size: 31px
-            }
-
-            .lead {
-                font-size: 17px
-            }
-
-            .weight {
-                grid-template-columns:125px 1fr 48px
-            }
-
-            .rrow {
-                grid-template-columns:130px 1fr 50px
-            }
-
-            section {
-                padding: 55px 0
-            }
-
-            .foot {
-                display: block
-            }
-
-            .foot p {
-                margin-top: 16px
-            }
-        }
-    </style>
-    <title>Ingeniero 2030 | Ingeniería & Futuro del Trabajo</title></head>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <title>Proyecciones · Ingeniería & Futuro del Trabajo — México 2026–2030</title>
+    <link rel="stylesheet" href="assets/css/ensayo.css">
+    <link rel="stylesheet" href="assets/css/proyecciones-mx.css">
+    <script defer src="assets/js/proyecciones-mx.js"></script>
+    <link rel="alternate" hreflang="en" href="en/engineer2030.html">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <script defer src="assets/js/navigation.js"></script>
+</head>
 <body>
-<div class="top"></div>
-<nav>
-    <div class="container navin">
-        <a class="brand" href="index.html" aria-label="Ir al inicio">Ingeniería
-        <span>&amp;</span> Futuro del Trabajo</a>
-        <div class="navlinks" aria-label="Navegación principal">
-            <a href="index.html">Inicio</a>
-            <a href="research.html">Investigación</a>
-            <a href="data.html">Datos</a>
-            <a href="./engineer2030.html">Ingeniero 2030</a>
-            <a href="research.html#demanda">Demanda</a>
-            <a href="research.html#competencias">Competencias</a>
-            <a href="methodology.html">Metodología</a>
-            <a href="references.html">Fuentes</a>
+<header>
+    <div class="top"></div>
+    <nav>
+        <div class="container navin">
+            <a class="brand" href="index.html">Ingeniería <span>&amp;</span> Futuro del Trabajo</a>
+            <div class="nav-tools">
+                <a class="language" href="en/engineer2030.html" lang="en" hreflang="en" aria-label="English">EN</a>
+                <button hidden class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-links">Menú</button>
+            </div>
+            <div class="navlinks" id="site-links"><a href="index.html">Inicio</a>
+                <a href="research.html">Evidencia</a>
+                <a href="engineer2030.html" aria-current="page">Proyecciones</a>
+                <a href="dashboard.html">Resultados</a>
+                <a href="data.html">Simulador</a>
+                <a href="methodology.html">Método</a>
+                <a href="references.html">Fuentes</a>
+                <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf" target="_blank" rel="noopener">PDF ↗</a>
+            </div>
         </div>
-    </div>
-</nav>
-<header class="hero">
-    <div class="container">
-        <div class="eyebrow">Proyección · 2026 → 2030</div>
-        <h1><em>Ingeniero 2030</em>: una proyección de tendencias, no un perfil diseñado.</h1>
-        <p class="lead">Esta página explica cómo se construyó la lectura prospectiva del mercado laboral de ingeniería
-            en México. No diseña perfiles profesionales ni establece una receta de formación: muestra cómo se evaluó el
-            potencial de transformación de nueve áreas de ingeniería.</p>
-        <div class="meta"><span class="pill">IMCO 2026</span><span class="pill">WEF 2025</span><span class="pill">9 áreas comparables</span><span
-                class="pill">Horizonte 2026–2030</span></div>
-    </div>
+    </nav>
 </header>
-<section>
-    <div class="container">
-        <div class="sectionhead">
-            <div>
-                <div class="kicker">01 · Qué se está midiendo</div>
-                <h2>De la situación observada a la oportunidad prospectiva</h2></div>
-            <p>El estudio combina una medición de la situación laboral actual con una evaluación prospectiva de las
-                fuerzas que pueden modificar la demanda hacia 2030.</p></div>
-        <div class="formula">
-            <div class="box"><span class="badge">Componente actual</span>
-                <h3>L · Situación laboral</h3>
-                <p>Indicadores comparables de IMCO: ocupación, desempleo, vinculación, informalidad, empleo de calidad y
-                    salario.</p></div>
-            <div class="operator">+</div>
-            <div class="box"><span class="badge green">Componente prospectivo</span>
-                <h3>P · Potencial 2026–2030</h3>
-                <p>Exposición a transformación tecnológica, sectores estratégicos, puestos emergentes y habilidades
-                    futuras.</p></div>
+<main class="projection-section">
+    <section id="autonomia">
+        <div class="container">
+            <div class="kicker">Proyecciones · 01 · Autonomía tecnológica</div>
+            <h1 class="essay-title">¿Qué tan largas son las tareas que la IA puede resolver por sí sola?</h1>
+            <p class="projection-intro">Si a un experto le toma una hora resolver una tarea y la IA consigue resolverla
+                en la mitad de los intentos, su horizonte para ese tipo de tarea es de una hora. El reloj mide el tiempo
+                del experto. El 50 % indica con qué frecuencia acierta la IA.</p>
+            <div class="gridfig visual">
+                <div class="projection-study">
+                    <div class="study-kicker">Capítulo VI · METR · Noviembre de 2026</div>
+                    <div class="study-metric">3.61 meses</div>
+                    <h2>Tiempo estimado para duplicar el horizonte de tareas</h2>
+                    <p>METR combinó dos conjuntos de pruebas, TH1.1 y TH2, y comparó modelos publicados entre mayo de
+                        2024 y septiembre de 2026. Cada punto de la gráfica representa un modelo. Cuanto más alto
+                        aparece, más larga es la tarea que logra resolver con un 50 % de éxito.</p>
+                    <p>La línea resume la tendencia. METR estimó un intervalo de confianza del 95 % de <strong>2.08 a
+                        4.94 meses</strong> para el tiempo de duplicación.</p>
+                    <small><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=108" target="_blank"
+                              rel="noopener">Consultar el análisis de METR · § 6.2 · p. 108 ↗</a></small>
+                </div>
+                <figure class="figure">
+                    <button type="button" class="magnify" aria-label="Ampliar gráfica de METR">
+                        <img width="1800" height="780" src="assets/figures/metr-th1-th2.webp"
+                             alt="METR · Horizonte de tareas en minutos por fecha de lanzamiento del modelo, 2024–2026">
+                    </button>
+                    <figcaption>El eje vertical usa una escala logarítmica. Subir un nivel significa multiplicar por
+                        diez la duración de la tarea.
+                        <small>METR · TH1.1 y TH2 · <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=108"
+                                                       target="_blank" rel="noopener">Figura 6.1 · p. 108 ↗</a></small>
+                    </figcaption>
+                </figure>
+            </div>
+            <div class="projection-transition">
+                <div class="study-kicker">Capítulo VII · Proyección</div>
+                <h3>¿Y si el avance tecnológico se desacelera?</h3>
+                <p>El ensayo compara tres ritmos a partir de 2026. El primero supone una duplicación cada <strong>12
+                    meses</strong>. El segundo usa el extremo más lento del intervalo de METR, <strong>4.94
+                    meses</strong>. El tercero prolonga la tendencia central de <strong>3.61 meses</strong>.</p>
+            </div>
+
+            <div class="tablewrap">
+                <table class="horizon-table">
+                    <caption>Horizonte de tareas respecto de 2026 (1×)</caption>
+                    <thead>
+                    <tr>
+                        <th scope="col">Año</th>
+                        <th scope="col">Desaceleración<br>12 meses</th>
+                        <th scope="col">Ritmo lento<br>4.94 meses</th>
+                        <th scope="col">Tendencia central<br>3.61 meses</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">2026</th>
+                        <td>1×</td>
+                        <td>1×</td>
+                        <td>1×</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">2027</th>
+                        <td>2×</td>
+                        <td>5.39×</td>
+                        <td>10.02×</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">2028</th>
+                        <td>4×</td>
+                        <td>29.01×</td>
+                        <td>100.30×</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">2029</th>
+                        <td>8×</td>
+                        <td>156.22×</td>
+                        <td>1,004.53×</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">2030</th>
+                        <td>16×</td>
+                        <td>841.37×</td>
+                        <td>10,060.39×</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>Con una duplicación al año, una tarea de una hora en 2026 equivaldría a una de <strong>16 horas en
+                2030</strong>. La distancia entre las columnas muestra cuánto cambia el resultado al repetir cada ritmo
+                durante cuatro años. Ninguna columna indica cuántos puestos de trabajo se perderían.</p>
+            <div class="topics">
+                <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=146"
+                   target="_blank"
+                   rel="noopener">
+                    Consultar los tres escenarios · Capítulo VII · p. 146 ↗
+                </a>
+            </div>
         </div>
-        <div class="quote" style="margin-top:22px"><strong>I<sub>O</sub> = 0.50 L + 0.50 P</strong><br><span
-                class="small">Índice de Oportunidad Laboral de Ingeniería 2026–2030.</span></div>
+    </section>
+    <div class="container topics">
+        <a href="#autonomia">Autonomía</a>
+        <a href="#trabajo">Horas de trabajo</a>
+        <a href="#escenarios">Escenarios</a>
+        <a href="#empleo">México</a>
+        <a href="#mercados">Mercados</a>
     </div>
-</section>
-<section class="dark">
-    <div class="container">
-        <div class="sectionhead">
-            <div>
-                <div class="kicker">02 · Cómo se construyó P</div>
-                <h2>Cuatro dimensiones explican el potencial prospectivo</h2></div>
-            <p>La segunda mitad del índice no es una estadística oficial de IMCO. Es una construcción analítica del
-                estudio sustentada en la evidencia mexicana y las tendencias reportadas por WEF.</p></div>
-        <div class="weights">
-            <div class="weight"><b>Tecnología</b>
-                <div class="bar"><span style="width:100%"></span></div>
-                <b>40/40</b></div>
-            <div class="weight"><b>Sectores estratégicos</b>
-                <div class="bar"><span style="width:75%"></span></div>
-                <b>30/30</b></div>
-            <div class="weight"><b>Puestos emergentes</b>
-                <div class="bar"><span style="width:50%"></span></div>
-                <b>20/20</b></div>
-            <div class="weight"><b>Habilidades futuras</b>
-                <div class="bar"><span style="width:25%"></span></div>
-                <b>10/10</b></div>
+    <section id="trabajo" class="soft">
+        <div class="container">
+            <div class="kicker">02 · Productividad · Capítulo VI</div>
+            <h2 class="essay-title">¿Qué cambia cuando la IA se incorpora a un equipo de desarrollo?</h2>
+            <p class="projection-intro">Resolver una tarea de prueba es solo una parte del trabajo. En empresas reales,
+                dos investigaciones midieron lo que los equipos lograron entregar.</p>
+            <div class="projection-studies">
+                <article class="projection-study">
+                    <div class="study-kicker">Cui et al. (2026) · Experimentos de campo</div>
+                    <div class="study-metric">+26.08<span>%</span></div>
+                    <h3>Más tareas completadas</h3>
+                    <p>En tres experimentos con <strong>4,867 desarrolladores</strong>, los autores estimaron cuánto
+                        aumentó el número de tareas completadas entre quienes empezaron a usar el asistente de IA
+                        gracias al acceso que recibieron en el experimento.</p>
+                    <small><a href="research.html#cui">Ver estudio →</a> · <a
+                            href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=111" target="_blank"
+                            rel="noopener">Tabla 6.3 · p. 111 ↗</a></small>
+                </article>
+                <article class="projection-study">
+                    <div class="study-kicker">He et al. (2026) · Microsoft Research</div>
+                    <div class="study-metric">2.09<span>×</span></div>
+                    <h3>Cambios de código integrados por desarrollador</h3>
+                    <p>El estudio siguió a <strong>802 desarrolladores</strong> y analizó 196,212 solicitudes de
+                        integración. En abril de 2026, el volumen por desarrollador superaba el doble del nivel de
+                        referencia. Otros cambios en el equipo también pudieron influir.</p>
+                    <small>
+                        <a href="research.html#microsoft">Ver estudio →</a> ·
+                        <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=112"
+                           target="_blank"
+                            rel="noopener">Tabla 6.5 · p. 112 ↗
+                        </a>
+                    </small>
+                </article>
+            </div>
+            <p>Los estudios miden actividades distintas. El capítulo VII toma sus resultados como dos posibles aumentos
+                de productividad <strong>acumulados entre 2026 y 2030</strong>. Cada escenario pregunta qué ocurriría si
+                el sector alcanzara ese nivel.</p>
+            <div class="projection-transition">
+                <div class="study-kicker">Capítulo VII · Proyección</div>
+                <h3>¿Qué pasaría con un proyecto que hoy requiere 100 horas?</h3>
+                <p>Primero se mantiene el mismo volumen de entregas. Después se supone que los clientes piden un
+                    <strong>10 % más de software cada año</strong>. En cuatro años, el equipo tendría que producir un
+                    46.41 % más.</p>
+            </div>
+            <div class="gridfig visual">
+                <figure class="figure">
+                    <h3>El mismo proyecto en menos horas</h3>
+                    <button type="button" class="magnify"
+                            aria-label="Ampliar gráfica · El mismo proyecto en menos horas">
+                        <img loading="lazy" width="1200" height="680"
+                             alt="De 100 horas iniciales se pasaría a 79.31 con el aumento de Cui o a 47.85 con el de He."
+                             src="assets/figures/proyeccion-horas.svg">
+                    </button>
+                    <figcaption>Con el aumento moderado quedarían libres unas <strong>21 horas</strong> para otros
+                        proyectos. Con el aumento más alto quedarían libres unas <strong>52 horas</strong>.
+                        <small>Producción constante ·
+                            <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=147"
+                               target="_blank"
+                               rel="noopener">PDF p. 147 ↗
+                            </a>
+                        </small>
+                    </figcaption>
+                </figure>
+                <figure class="figure">
+                    <h3>Más proyectos para el mismo equipo</h3>
+                    <button type="button" class="magnify"
+                            aria-label="Ampliar gráfica · Más proyectos para el mismo equipo">
+                        <img loading="lazy" width="865" height="559"
+                             alt="Desde una base de 100 en 2026, la producción llega a 146.41 en 2030 y las horas a 116.12 o 70.05."
+                             src="assets/figures/software-037.webp">
+                    </button>
+                    <figcaption>Las tres líneas parten de 100. En 2030, las nuevas entregas exigirían unas <strong>116
+                        horas</strong> en el escenario de Cui y solo <strong>70 horas</strong> en el de He.
+                        <small>Crecimiento anual del 10 % ·
+                            <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=148"
+                               target="_blank"
+                               rel="noopener">PDF p. 148 ↗
+                            </a>
+                        </small>
+                    </figcaption>
+                </figure>
+            </div>
         </div>
-        <div class="quote" style="margin-top:28px;background:#101f33;border-color:#4f8bd6;color:#fff"><strong>I<sub>potencial</sub>
-            = 0.40(Tecnología) + 0.30(Sectores) + 0.20(Puestos) + 0.10(Habilidades)</strong></div>
-    </div>
-</section>
-<section class="soft">
-    <div class="container">
-        <div class="sectionhead">
-            <div>
-                <div class="kicker">03 · Qué significa cada dimensión</div>
-                <h2>La puntuación no mide “qué carrera es mejor”</h2></div>
-            <p>Cada dimensión captura una señal diferente de transformación. La puntuación final es la suma ponderada de
-                esas cuatro señales.</p></div>
-        <div class="scoregrid">
-            <div class="scorecard"><span class="badge">T · /40</span>
-                <div class="max">40</div>
-                <h3>Transformación tecnológica</h3>
-                <p class="small">IA/datos · automatización/robótica · digitalización de procesos · intensidad
-                    tecnológica futura.</p>
-                <div class="criterion">La matriz del estudio distribuye 10 puntos a cada criterio.</div>
-            </div>
-            <div class="scorecard"><span class="badge green">S · /30</span>
-                <div class="max">30</div>
-                <h3>Sectores estratégicos</h3>
-                <p class="small">Manufactura/nearshoring · energía/infraestructura · digital · transición verde ·
-                    diversificación.</p>
-                <div class="criterion">Máximos: 8 + 6 + 6 + 5 + 5.</div>
-            </div>
-            <div class="scorecard"><span class="badge gold">J · /20</span>
-                <div class="max">20</div>
-                <h3>Puestos emergentes</h3>
-                <p class="small">Mide qué tan directamente cada área conecta con ocupaciones emergentes relevantes.</p>
-                <div class="criterion">La puntuación se asigna sobre una escala máxima de 20.</div>
-            </div>
-            <div class="scorecard"><span class="badge gray">H · /10</span>
-                <div class="max">10</div>
-                <h3>Habilidades futuras</h3>
-                <p class="small">IA y big data · ciberseguridad · alfabetización tecnológica · creatividad · resiliencia
-                    · liderazgo · responsabilidad ambiental.</p>
-                <div class="criterion">La puntuación se asigna sobre una escala máxima de 10.</div>
-            </div>
-        </div>
-    </div>
-</section>
-<section>
-    <div class="container">
-        <div class="sectionhead">
-            <div>
-                <div class="kicker">04 · De la dimensión al puntaje</div>
-                <h2>Cómo se ponderó cada área de ingeniería</h2></div>
-            <p>El procedimiento asigna una puntuación a cada dimensión y después las suma para obtener P, manteniendo
-                las escalas máximas definidas por el modelo.</p></div>
-        <div class="panel">
-            <div class="quote"><strong>P<sub>i</sub> = 0.40T<sub>i</sub> + 0.30S<sub>i</sub> + 0.20J<sub>i</sub> + 0.10H<sub>i</sub></strong>
-            </div>
-            <p>Por ejemplo, Electrónica / Automatización obtiene <strong>T=38, S=28, J=19 y H=9</strong>, por lo que:
+    </section>
+    <section id="escenarios">
+        <div class="container">
+            <div class="kicker">03 · Escenarios hacia 2030</div>
+            <h2 class="essay-title">¿Cuánto tendría que crecer la demanda para conservar las horas de trabajo?</h2>
+            <p class="projection-intro">Los experimentos de Cui registraron más tareas completadas. En Microsoft
+                aumentaron los cambios de código integrados. Para saber si habría más trabajo falta conocer cuánto
+                crecerían los pedidos.
+                <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=111"
+                   target="_blank" rel="noopener">Capítulo VI · Productividad · p. 111 ↗</a>
             </p>
-            <div class="quote"><strong>P = 38 + 28 + 19 + 9 = 94/100</strong></div>
-            <p class="note">En esta representación, T, S, J y H ya son puntuaciones sobre sus máximos respectivos. La
-                matriz completa y la evidencia utilizada para cada puntuación se encuentra en la investigación.</p>
-        </div>
-        <div class="actions"><a class="btn primary" href="research.html#proyeccion">Ver matriz y evidencia completa
-            →</a><a class="btn secondary" href="methodology.html">Revisar metodología →</a></div>
-    </div>
-</section>
-<section class="soft">
-    <div class="container">
-        <div class="sectionhead">
-            <div>
-                <div class="kicker">05 · Resultado prospectivo</div>
-                <h2>Las áreas no se ordenan por una sola variable</h2></div>
-            <p>El ranking resume la exposición combinada de cada área a las cuatro dimensiones prospectivas.</p></div>
-        <div class="rank">
-            <div class="rrow"><b>Electrónica / Automatización</b>
-                <div class="rtrack">
-                    <div class="rfill" style="width:94%"></div>
-                </div>
-                <b>94</b></div>
-            <div class="rrow"><b>Industrial</b>
-                <div class="rtrack">
-                    <div class="rfill" style="width:91%"></div>
-                </div>
-                <b>91</b></div>
-            <div class="rrow"><b>Software</b>
-                <div class="rtrack">
-                    <div class="rfill" style="width:90%"></div>
-                </div>
-                <b>90</b></div>
-            <div class="rrow"><b>Ciencias Computacionales</b>
-                <div class="rtrack">
-                    <div class="rfill" style="width:86%"></div>
-                </div>
-                <b>86</b></div>
-            <div class="rrow"><b>Mecánica</b>
-                <div class="rtrack">
-                    <div class="rfill" style="width:82%"></div>
-                </div>
-                <b>82</b></div>
-            <div class="rrow"><b>Ambiental / Sostenibilidad</b>
-                <div class="rtrack">
-                    <div class="rfill" style="width:80%"></div>
-                </div>
-                <b>80</b></div>
-            <div class="rrow"><b>Química</b>
-                <div class="rtrack">
-                    <div class="rfill" style="width:78%"></div>
-                </div>
-                <b>78</b></div>
-            <div class="rrow"><b>Electricidad / Energía</b>
-                <div class="rtrack">
-                    <div class="rfill" style="width:78%"></div>
-                </div>
-                <b>78</b></div>
-            <div class="rrow"><b>Civil / Construcción</b>
-                <div class="rtrack">
-                    <div class="rfill" style="width:76%"></div>
-                </div>
-                <b>76</b></div>
-        </div>
-        <p class="note">Este ranking expresa potencial prospectivo dentro del modelo; no representa probabilidad
-            individual de conseguir empleo ni predice el número de vacantes.</p></div>
-</section>
-<section>
-    <div class="container">
-        <div class="sectionhead">
-            <div>
-                <div class="kicker">06 · Cómo debe leerse</div>
-                <h2>Una proyección de tendencias, no un diseño de perfiles</h2></div>
-            <p>El resultado sirve para comparar áreas de ingeniería frente a las transformaciones que pueden generar
-                demanda. No prescribe una trayectoria profesional.</p></div>
-        <div class="twocol">
-            <div class="panel"><span class="badge">Sí permite</span>
-                <h3>Identificar señales de transformación</h3>
-                <ul>
-                    <li>Qué áreas presentan mayor exposición tecnológica.</li>
-                    <li>Qué sectores estratégicos concentran oportunidades.</li>
-                    <li>Qué ocupaciones emergentes se relacionan con cada área.</li>
-                    <li>Qué habilidades están ganando importancia.</li>
-                </ul>
+            <div class="projection-transition">
+                <div class="study-kicker">Capítulo VII · Proyección</div>
+                <h3>¿Qué ocurre si los pedidos crecen un 10 % cada año?</h3>
+                <p>La primera gráfica muestra cuánto tendría que aumentar la producción cada año para conservar las
+                    horas de trabajo. La segunda compara ese crecimiento del 10 % con cuatro posibles aumentos de
+                    productividad.</p>
             </div>
-            <div class="panel"><span class="badge gray">No permite</span>
-                <h3>Hacer predicciones individuales</h3>
-                <ul>
-                    <li>Garantizar empleo a una persona.</li>
-                    <li>Decir qué carrera es “mejor” en términos absolutos.</li>
-                    <li>Diseñar un perfil profesional obligatorio.</li>
-                    <li>Convertir una puntuación prospectiva en una probabilidad.</li>
-                </ul>
+            <div class="gridfig visual">
+                <figure class="figure">
+                    <h3>Crecimiento anual necesario</h3>
+                    <button type="button" class="magnify" aria-label="Ampliar gráfica · Crecimiento anual necesario">
+                        <img loading="lazy" width="1200" height="680"
+                             alt="Si la productividad sube 26.08 %, 50 %, 109 % o 200 % en cuatro años, la producción debe crecer 5.96 %, 10.67 %, 20.24 % o 31.61 % al año."
+                             src="assets/figures/proyeccion-umbral.svg">
+                    </button>
+                    <figcaption>Con un crecimiento anual del <strong>10 %</strong>, los pedidos superarían el umbral de
+                        Cui, pero quedarían por debajo del de He.
+                        <small>Cálculo compuesto a cuatro años ·
+                            <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=150"
+                               target="_blank"
+                               rel="noopener">PDF p. 150 ↗</a>
+                        </small>
+                    </figcaption>
+                </figure>
+                <figure class="figure">
+                    <h3>Cambio en las horas de trabajo</h3>
+                    <button type="button" class="magnify" aria-label="Ampliar gráfica · Cambio en las horas de trabajo">
+                        <img loading="lazy" width="1200" height="680"
+                             alt="Por orden de menor a mayor productividad, las horas variarían +16.12 %, −2.39 %, −29.95 % y −51.20 %."
+                             src="assets/figures/proyeccion-escenarios.svg">
+                    </button>
+                    <figcaption>El modelo añade dos supuestos a los estudios. Si la productividad aumenta <strong>50
+                        %</strong>, las horas casi se mantienen. Si se triplica, se necesitaría menos de la mitad del
+                        tiempo inicial.
+                        <small>Variación entre 2026 y 2030 ·
+                            <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=160"
+                               target="_blank"
+                               rel="noopener">PDF p. 160 ↗
+                            </a>
+                        </small>
+                    </figcaption>
+                </figure>
             </div>
         </div>
-        <div class="audit"><strong>Nota metodológica:</strong> la evidencia base combina IMCO 2026 para el contexto
-            laboral mexicano y WEF 2025 para transformación tecnológica, puestos y habilidades. El componente
-            prospectivo es una construcción analítica del estudio. El propio documento señala que el índice representa
-            la combinación entre posición laboral actual y exposición a transformaciones que probablemente generarán
-            demanda hacia 2030.
+    </section>
+    <section id="empleo" class="soft mx-study">
+        <div class="container">
+            <div class="kicker">04 · México · Proyecciones 2027–2030
+            </div>
+            <h2 class="essay-title">¿Puede crecer la producción de software sin que crezca el empleo?
+            </h2>
+            <p class="projection-intro">Hasta aquí supusimos que la producción de software crecía un 10 % anual. Para México cambiamos el punto de partida. Si la ocupación siguiera creciendo al ritmo de los últimos años, ¿cuánto trabajo humano se necesitaría para realizar las mismas actividades con ayuda de la IA?
+            </p>
+            <div class="band">
+                <div class="metricgrid">
+                    <div class="metric"><b>390,092</b><span>Personas ocupadas en el primer trimestre de 2026</span>
+                        <small>ENOE / SINCO 2271 · Data México
+                        </small>
+                    </div>
+                    <div class="metric"><b>14.42 %</b><span>Crecimiento anual compuesto 2019–2023</span>
+                        <small>Etapa de expansión histórica
+                        </small>
+                    </div>
+                    <div class="metric"><b>2.44 %</b><span>Crecimiento anual compuesto 2023–2026</span>
+                        <small>Desaceleración reciente
+                        </small>
+                    </div>
+                    <div class="metric"><b>1.04 %</b><span>Crecimiento anual compuesto 2024–2026</span>
+                        <small>Ventana reciente alternativa
+                        </small>
+                    </div>
+                </div>
+            </div>
+            <div class="mx-block">
+                <div class="kicker">Capítulo VI · Ocupación observada
+                </div>
+                <h2>El número de profesionales sigue creciendo, pero ya no al mismo ritmo
+                </h2>
+                <p class="narrative">Entre 2019 y 2023, la ocupación de desarrolladores y analistas de software y multimedia creció rápidamente. Entre 2023 y 2026, el ritmo anual se redujo de <strong>14.42 % a 2.44 %</strong>. Ese cambio de velocidad no demuestra por sí mismo que la IA sea la causa, pero modifica la base sobre la cual resulta razonable construir escenarios futuros.
+                </p>
+                <div class="mx-card">
+                    <h3>Ocupación observada y dos continuidades posibles
+                    </h3>
+                    <p class="sub">Personas ocupadas · SINCO 2271 · comparación de primeros trimestres · líneas punteadas = simulación desde 2026
+                    </p>
+                    <div class="mx-scroll" tabindex="0" role="region" aria-label="Gráfica desplazable">
+                        <svg id="historical" class="plot" viewBox="0 0 920 365" role="img" aria-label="Empleo observado 2019 a 2026 y dos trayectorias ilustrativas hasta 2030 basadas en tasas compuestas recientes">
+                        </svg>
+                    </div>
+                    <div class="legend"><span><i style="background:#215a86"></i>Ocupación observada</span><span><i style="background:#308a74"></i>Continuidad 2.44 % anual</span><span><i style="background:#bd9163"></i>Continuidad 1.04 % anual</span>
+                    </div>
+                    <p class="micro">Las líneas futuras prolongan tasas históricas de ocupación; no constituyen una predicción estadística ni una medición de producción de software. El crecimiento de 14.42 % queda como antecedente, no como tasa central hacia 2030.
+                    </p>
+                </div>
+                <div class="topics"><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=140" target="_blank" rel="noopener">ENOE · Evolución de la ocupación · PDF p. 140 ↗</a>
+                </div>
+            </div>
+            <div class="mx-block">
+                <div class="kicker">Capítulo VII · Simulación interactiva
+                </div>
+                <h2>Cuando la productividad crece, ¿cuánto trabajo humano se necesita?
+                </h2>
+                <p class="deck">La simulación parte de las 390,092 personas ocupadas en 2026 y construye una <strong>referencia hipotética de trabajo equivalente</strong>. Después calcula cómo se modifica esa referencia si ciertas tareas pueden resolverse con mayor productividad. <strong>No traduce automáticamente las horas liberadas en despidos.</strong>
+                </p>
+                <div class="mx-controls">
+                    <label>Crecimiento anual de referencia
+                        <select id="rate">
+                            <option value="2023" selected>2.44 % anual · 2023–2026
+                            </option>
+                            <option value="2024">1.04 % anual · 2024–2026
+                            </option>
+                        </select>
+                    </label>
+                    <div>
+                        <label for="coverage">Porcentaje de horas en las que mejoraría la productividad en 2030
+                        </label>
+                        <div class="controlset">
+                            <input type="range" id="coverage" min="25" max="75" step="25" value="50">
+                            <output id="covout" for="coverage">50 %
+                            </output>
+                        </div>
+                    </div>
+                </div>
+                <div class="mx-card">
+                    <h3>Trabajo humano equivalente requerido: tres trayectorias
+                    </h3>
+                    <p class="sub">Base 2026 = 390,092 jornadas equivalentes · ahorro de trabajo introducido gradualmente hasta 2030
+                    </p>
+                    <div class="mx-scroll" tabindex="0" role="region" aria-label="Gráfica desplazable">
+                        <svg id="work" class="plot" viewBox="0 0 920 365" role="img" aria-label="Simulación de trabajo equivalente requerido entre 2026 y 2030, con distinta intensidad de productividad">
+                        </svg>
+                    </div>
+                    <div class="legend"><span><i style="background:#287ba8"></i>Referencia sin ahorro adicional</span><span><i style="background:#308a74"></i>Cui · 26.08 % más tareas completadas</span><span><i style="background:#bf6d5b"></i>He · 2.09 veces los cambios de código integrados</span>
+                    </div>
+                    <div class="scenario-results" aria-live="polite">
+                        <div class="mx-box"><span>Referencia de 2030 sin ahorro adicional</span><strong id="b2030">429,564</strong>
+                            <small>Jornadas equivalentes; no pronóstico de empleo
+                            </small>
+                        </div>
+                        <div class="mx-box"><span>Escenario moderado de productividad</span><strong id="m2030">385,136</strong>
+                            <small id="mdesc">Cui · efecto sobre 50 % de horas
+                            </small>
+                        </div>
+                        <div class="mx-box"><span>Escenario elevado de productividad</span><strong id="h2030">317,549</strong>
+                            <small id="hdesc">Referencia He · efecto sobre 50 % de horas
+                            </small>
+                        </div>
+                    </div>
+                    <p class="micro">Los porcentajes de Cui y He provienen de medidas de productividad de desarrollo —no de horas de trabajo de toda la economía—. Su traslado a la ocupación mexicana es un <strong>ejercicio de sensibilidad</strong>, no una estimación causal del empleo nacional.
+                    </p>
+                </div>
+                <div class="callout"><span class="badge">Cómo leerla</span>
+                    <div>Si la línea de trabajo equivalente baja, significa que <strong>el mismo volumen de actividad de referencia podría requerir menos horas humanas</strong> bajo los supuestos elegidos. No significa que una cantidad igual de personas haya perdido o vaya a perder su empleo: las empresas también pueden reasignar tareas, aumentar producción o cambiar jornadas.
+                    </div>
+                </div>
+                <div class="topics"><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=154" target="_blank" rel="noopener">Capítulo VII · Trayectorias de ocupación · PDF p. 154 ↗</a>
+                </div>
+            </div>
         </div>
-    </div>
-</section>
+    </section>
+    <section class="mx-study">
+        <div class="container">
+            <div class="kicker">05 · Contratación en México · ASEM
+            </div>
+            <h2 class="essay-title">El ahorro de tiempo no siempre crea nuevas contrataciones
+            </h2>
+            <p class="deck">La <em>Radiografía del Emprendimiento en México 2026</em> de la Asociación de Emprendedores de México (ASEM) permite contrastar la simulación tecnológica con decisiones de empresas de distintos sectores. En la encuesta, las organizaciones que automatizan procesos con IA reportaron más frecuentemente contrataciones evitadas y puestos reemplazados.
+            </p>
+            <div class="as-grid">
+                <div class="mx-card">
+                    <h3>Contrataciones que las empresas dijeron evitar
+                    </h3>
+                    <p class="sub">Porcentaje de empresas que reportaron ese efecto, según uso de IA para automatización · escala de 0 a 40 %
+                    </p>
+                    <div class="barrow">
+                        <label>Automatizan procesos con IA
+                        </label>
+                        <div class="barinner">
+                            <div class="bar">
+                                <div style="width:75.25%;background:#308a74">
+                                </div>
+                            </div><span>30.1 %</span>
+                        </div>
+                    </div>
+                    <div class="barrow">
+                        <label>No automatizan procesos con IA
+                        </label>
+                        <div class="barinner">
+                            <div class="bar">
+                                <div style="width:33%;background:#8faabb">
+                                </div>
+                            </div><span>13.2 %</span>
+                        </div>
+                    </div>
+                    <p class="micro"><strong>Brecha descriptiva: 16.9 puntos porcentuales.</strong> Los porcentajes se refieren a empresas encuestadas, no a trabajadores.
+                    </p>
+                </div>
+                <div class="mx-card">
+                    <h3>Puestos existentes que las empresas dijeron sustituir
+                    </h3>
+                    <p class="sub">Porcentaje de empresas que reportaron ese efecto, según uso de IA para automatización · escala de 0 a 40 %
+                    </p>
+                    <div class="barrow">
+                        <label>Automatizan procesos con IA
+                        </label>
+                        <div class="barinner">
+                            <div class="bar">
+                                <div style="width:32%;background:#b96859">
+                                </div>
+                            </div><span>12.8 %</span>
+                        </div>
+                    </div>
+                    <div class="barrow">
+                        <label>No automatizan procesos con IA
+                        </label>
+                        <div class="barinner">
+                            <div class="bar">
+                                <div style="width:11.75%;background:#8faabb">
+                                </div>
+                            </div><span>4.7 %</span>
+                        </div>
+                    </div>
+                    <p class="micro"><strong>Brecha descriptiva: 8.1 puntos porcentuales.</strong> La asociación observada no establece por sí sola causalidad.
+                    </p>
+                </div>
+            </div>
+            <div class="mx-card" style="margin-top:18px">
+                <h3>Entre las empresas que utilizan inteligencia artificial
+                </h3>
+                <p class="sub">Resultados empresariales reportados por ASEM, 2026 · pregunta de respuesta múltiple
+                </p>
+                <div class="metricgrid">
+                    <div class="metric"><b style="color:#308a74">73.4 %</b><span>Reportaron ahorro de tiempo de trabajo</span>
+                    </div>
+                    <div class="metric"><b style="color:#215a86">29.4 %</b><span>Reportaron reducción de costos</span>
+                    </div>
+                    <div class="metric"><b style="color:#bc8a59">17.5 %</b><span>Evitaron contrataciones previstas</span>
+                    </div>
+                    <div class="metric"><b style="color:#b96859">6.7 %</b><span>Reemplazaron posiciones existentes</span>
+                    </div>
+                </div>
+                <p class="micro">Los resultados proceden de una encuesta empresarial transversal y multisectorial, no de una medición exclusiva del desarrollo de software. No deben aplicarse como porcentaje de las 390,092 personas ocupadas.
+                </p>
+            </div>
+            <div class="topics"><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=124" target="_blank" rel="noopener">ASEM · Comparación entre empresas · PDF p. 124 ↗</a>
+            </div>
+            <div class="mx-block">
+                <div class="kicker">Lectura final
+                </div>
+                <h2>¿El tiempo ahorrado abrirá oportunidades para quienes buscan empleo?
+                </h2>
+                <p class="narrative">La ocupación todavía crece en México, aunque más despacio. Algunas empresas ya aprovechan el tiempo ahorrado para atender nuevos pedidos con el mismo equipo. <strong>Para quienes buscan su primer empleo, la diferencia estará en cuántas de esas nuevas actividades se conviertan en vacantes.</strong>
+                </p>
+                <details>
+                    <summary>Metodología, ecuación y límites del ejercicio
+                    </summary>
+                    <p>La serie histórica utiliza la ocupación SINCO 2271 de ENOE presentada por Data México, con estimaciones de primeros trimestres. Las tasas anuales compuestas son 2019–2023 = 14.42 %, 2023–2026 = 2.439 %, y 2024–2026 = 1.037 %, redondeadas en pantalla.
+                    </p>
+                    <p>Para los escenarios, <em>g</em> es la tasa de continuidad ocupacional elegida; <em>p</em>, el incremento de productividad del indicador de referencia (0.2608, o 1.09 para el contraste elevado); <em>c</em>, una fracción hipotética de horas afectadas al llegar a 2030; y <em>n</em>, el número de años desde 2026. La exposición de horas se incrementa linealmente de cero a <em>c</em> en cuatro años.
+                    </p>
+                    <div class="eq">H(n) = 390092 × (1 + g)^n × [1 − (n / 4) × c × p / (1 + p)]
+                    </div>
+                    <p><strong>Interpretación:</strong> H(n) es demanda hipotética de horas expresada en jornadas equivalentes a 2026, bajo jornada de referencia constante. No equivale a población ocupada proyectada, vacantes ni despidos. La fracción <em>c</em> no se infiere de ASEM: sus cifras miden proporciones de empresas, no participación de horas automatizables.
+                    </p>
+                    <p>La referencia moderada se inspira en Cui et al. (2026), quienes encontraron 26.08 % más tareas completadas en experimentos con desarrolladores. El contraste elevado se inspira en He et al. (2026), quienes observaron 2.09 veces más solicitudes de integración por desarrollador en un estudio longitudinal empresarial. Ambos indicadores están condicionados por tipo de tareas, herramientas, contexto y calidad del trabajo; no son un efecto garantizado en toda la ingeniería mexicana.
+                    </p>
+                    <p>Los gráficos del capítulo VII que parten de un crecimiento hipotético de 10 % anual de producción de software y cobertura generalizada representan un <strong>escenario expansivo de sensibilidad</strong> distinto de la continuidad ocupacional aquí ilustrada. No deben mezclarse ambas bases sin mostrar explícitamente el cambio de supuesto. La incertidumbre de las estimaciones ENOE, las tendencias no lineales de actividad, la reasignación de personal y la disponibilidad de vacantes futuras no están calibradas por este simulador.
+                    </p>
+                </details>
+            </div>
+            <div class="mx-sources"><strong>Fuentes primarias y estudio de referencia</strong>
+                <div class="footlinks"><a href="https://www.economia.gob.mx/datamexico/es/profile/occupation/desarrolladores-y-analistas-de-software-y-multimedia" target="_blank" rel="noopener">ENOE / Data México · SINCO 2271</a><a href="https://asem.mx/wp-content/uploads/2026/11/Informe_REM_2026_final_11.pdf" target="_blank" rel="noopener">ASEM · Radiografía 2026</a><a href="https://doi.org/10.1287/mnsc.2025.00535" target="_blank" rel="noopener">Cui et al. (2026)</a><a href="https://arxiv.org/abs/2607.01904" target="_blank" rel="noopener">He et al. (2026)</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="mercados" class="soft">
+        <div class="container">
+            <div class="kicker">06 · Mercados internacionales</div>
+            <h2 class="essay-title">¿Todas las oportunidades cambian al mismo ritmo?</h2>
+            <p class="projection-intro">Un sector puede crecer mientras disminuyen las oportunidades en ciertas
+                especialidades. Estados Unidos permite observar el empleo y la India, las vacantes anunciadas.</p>
+            <div class="projection-studies">
+                <div class="projection-study">
+                    <h3>Estados Unidos · Empleo entre 2021 y 2025</h3>
+                    <p>Según las estadísticas ocupacionales del BLS, el número de desarrolladores de software creció
+                        <strong>23.73 %</strong> y el de programadores bajó <strong>39.56 %</strong>. En conjunto, ambas
+                        ocupaciones crecieron 17.36 %.</p>
+                    <small><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=117" target="_blank"
+                              rel="noopener">Capítulo VI · Tabla 6.9 · p. 117 ↗</a></small>
+                </div>
+                <div class="projection-study">
+                    <h3>India · Vacantes en junio de 2026</h3>
+                    <p>Naukri JobSpeak registró <strong>3 % menos</strong> anuncios de tecnología que un año antes. En
+                        ese mismo periodo, las vacantes relacionadas con IA aumentaron <strong>16 %</strong>.</p>
+                    <small><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=119" target="_blank"
+                              rel="noopener">Capítulo VI · Figura 6.8 · p. 119 ↗</a></small>
+                </div>
+            </div>
+            <div class="projection-transition">
+                <div class="study-kicker">Capítulo VII · Proyección</div>
+                <h3>¿Cómo cambiaría la composición del mercado hacia 2030?</h3>
+                <p>El ensayo prolonga las tasas de cada país por separado. En Estados Unidos cuenta personas ocupadas y
+                    en la India, publicaciones de empleo.</p>
+            </div>
+            <div class="gridfig visual">
+                <figure class="figure">
+                    <h3>Estados Unidos · Personas ocupadas</h3>
+                    <button type="button" class="magnify"
+                            aria-label="Ampliar gráfica · Estados Unidos · Personas ocupadas">
+                        <img loading="lazy" width="1200" height="680"
+                             alt="De 2025 a 2030, desarrolladores +30.49 % y programadores −46.71 %."
+                             src="assets/figures/proyeccion-ocupaciones.svg">
+                    </button>
+                    <figcaption>Las estadísticas estadounidenses distinguen a los desarrolladores de software de los
+                        programadores. Si se prolongan las tendencias de 2021–2025, <strong>las dos ocupaciones
+                            seguirían direcciones opuestas</strong>.
+                        <small>Extrapolación del ensayo · BLS, OEWS · <a
+                                href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=151" target="_blank"
+                                rel="noopener">PDF p. 151 ↗</a></small>
+                    </figcaption>
+                </figure>
+                <figure class="figure">
+                    <h3>India · Vacantes publicadas</h3>
+                    <button type="button" class="magnify" aria-label="Ampliar gráfica · India · Vacantes publicadas">
+                        <img loading="lazy" width="1200" height="680"
+                             alt="Hacia 2030, las publicaciones generales de tecnología bajarían 11.47 % y las relacionadas con IA subirían 81.06 %."
+                             src="assets/figures/proyeccion-vacantes.svg">
+                    </button>
+                    <figcaption>Si se mantienen las tasas observadas en 2026, crecerían los anuncios vinculados con IA
+                        incluso con una caída general en tecnología. <strong>Publicar una vacante</strong> es un paso
+                        previo a contratar.
+                        <small>Extrapolación del ensayo · Naukri JobSpeak · <a
+                                href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=152" target="_blank"
+                                rel="noopener">PDF p. 152 ↗</a></small>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container">
+            <div class="kicker">07 · Contratación internacional</div>
+            <h2 class="essay-title">¿Cómo llega una decisión en Estados Unidos a un equipo en México?</h2>
+            <p class="projection-intro">Una decisión tomada en el extranjero puede cambiar la demanda de trabajo en
+                México. El capítulo VI analiza dos vías por las que esto puede ocurrir.</p>
+            <div class="projection-studies">
+                <div class="projection-study">
+                    <h3>La relación con los clientes estadounidenses</h3>
+                    <p>De 10,246 participantes en la encuesta de CodersLink, <strong>3,477</strong> trabajaban para
+                        empresas estadounidenses. Esa proporción describe a quienes respondieron la encuesta.</p>
+                    <small><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=131" target="_blank"
+                              rel="noopener">Capítulo VI · CodersLink · p. 131 ↗</a></small>
+                </div>
+                <div class="projection-study">
+                    <h3>El momento de recuperar un gasto</h3>
+                    <p>Para un millón de dólares de gasto elegible y una tasa del 21 %, el ensayo calcula un beneficio
+                        fiscal de <strong>210,000 dólares</strong> el primer año con deducción inmediata y de <strong>7,000</strong>
+                        con amortización a 15 años.</p>
+                    <small><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=114" target="_blank"
+                              rel="noopener">Capítulo VI · Ejercicio fiscal · p. 114 ↗</a></small>
+                </div>
+            </div>
+            <div class="projection-transition">
+                <div class="study-kicker">Capítulo VII · Proyección</div>
+                <h3>¿Cuánto cambiarían los encargos y el costo de desarrollar en el extranjero?</h3>
+                <p>El primer ejercicio aplica a la parte expuesta una caída de contratación como la observada por
+                    Raymond y Dillon. El segundo compara el valor actual de las deducciones. Son cálculos
+                    independientes.</p>
+            </div>
+            <div class="gridfig visual">
+                <figure class="figure">
+                    <h3>Si el cliente reduce los encargos</h3>
+                    <button type="button" class="magnify"
+                            aria-label="Ampliar gráfica · Si el cliente reduce los encargos">
+                        <img loading="lazy" width="1200" height="680"
+                             alt="Por cada 100 unidades de demanda, 33.94 quedarían expuestas. Una caída del 29 % en esa parte dejaría 90.16 unidades en total."
+                             src="assets/figures/proyeccion-encargos.svg">
+                    </button>
+                    <figcaption>El 33.94 % representa la participación estadounidense en la encuesta de CodersLink. Si
+                        solo esa parte cayera un <strong>29 %</strong>, como la contratación estudiada por <a
+                                href="research.html#contratacion">Raymond y Dillon</a>, la demanda total bajaría
+                        <strong>9.84 %</strong>.
+                        <small>Simulación de demanda externa · <a
+                                href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=157" target="_blank"
+                                rel="noopener">PDF p. 157 ↗</a></small>
+                    </figcaption>
+                </figure>
+                <figure class="figure">
+                    <h3>Si cambia el momento de la deducción</h3>
+                    <button type="button" class="magnify"
+                            aria-label="Ampliar gráfica · Si cambia el momento de la deducción">
+                        <img loading="lazy" width="1200" height="680"
+                             alt="Por cada 100 dólares de costo neto en Estados Unidos, el desarrollo extranjero costaría 112.43 en valor presente."
+                             src="assets/figures/proyeccion-costos.svg">
+                    </button>
+                    <figcaption>Con igual gasto inicial, deducirlo durante 15 años en lugar de hacerlo de inmediato
+                        eleva el costo neto actual. Para compensarlo, el proyecto en el extranjero tendría que costar
+                        <strong>11.06 % menos al inicio</strong>.
+                        <small>Simulación fiscal del ensayo · <a
+                                href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=159" target="_blank"
+                                rel="noopener">PDF p. 159 ↗</a></small>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+    <section class="soft">
+        <div class="container">
+            <div class="kicker">08 · Límites de la automatización</div>
+            <h2 class="essay-title">¿Resolver tareas más largas implica sustituir el trabajo humano?</h2>
+            <div class="gridfig visual">
+                <div class="projection-study">
+                    <h3>De la prueba a la entrega</h3>
+                    <p>Volvamos a la medición de METR. El horizonte describe la duración de las tareas que una IA puede
+                        resolver. En un proyecto real, alguien también debe detectar el problema, revisar la solución e
+                        integrarla.</p>
+                    <p>En las pruebas de Agentless, el sistema resolvió <strong>96 de 300 problemas</strong> de
+                        software. El resultado permite medir el éxito en esas pruebas. Para saber cuántas horas se
+                        ahorrarían en un equipo habría que medir el proceso completo.</p>
+                    <small><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=113" target="_blank"
+                              rel="noopener">Capítulo VI · Agentless · p. 113 ↗</a></small>
+                    <div class="projection-transition">
+                        <h3>¿Qué exigiría pasar de 100 horas a 10?</h3>
+                        <p>El capítulo VII parte de la reducción de horas y calcula qué productividad permitiría
+                            alcanzarla si los pedidos siguieran creciendo.</p>
+                    </div>
+                </div>
+                <figure class="figure">
+                    <h3>Productividad necesaria para reducir las horas</h3>
+                    <button type="button" class="magnify"
+                            aria-label="Ampliar gráfica · Productividad necesaria para reducir las horas">
+                        <img loading="lazy" width="1200" height="680"
+                             alt="Reducir las horas un 75 %, 90 % o 95 % exigiría multiplicar la productividad por 5.86, 14.64 o 29.28."
+                             src="assets/figures/proyeccion-limites.svg">
+                    </button>
+                    <figcaption>Si la producción crece un 10 % anual, pasar de 100 horas a solo 10 exigiría multiplicar
+                        la productividad por <strong>14.64</strong>. Este cálculo indica qué tendría que ocurrir para
+                        llegar a ese extremo, sin asignarle una probabilidad.
+                        <small>Umbrales respecto de 2026 · <a
+                                href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=162" target="_blank"
+                                rel="noopener">PDF p. 162 ↗</a></small>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+    <section class="dark">
+        <div class="container">
+            <div class="kicker">Resultados</div>
+            <h2 class="essay-title">¿Qué implican estos escenarios para quienes buscan trabajo?</h2>
+            <p class="statement">Volvamos al equipo del inicio. Si puede atender más pedidos con las mismas personas, la
+                primera señal del cambio podría ser una vacante que nunca se abre. ¿Qué oportunidades quedan para
+                quienes buscan su primer empleo?</p>
+            <div class="actions">
+                <a class="btn primary" href="dashboard.html">Ver resultados y conclusiones →</a>
+                <a class="btn secondary" href="data.html">Probar otros supuestos →</a>
+            </div>
+        </div>
+    </section>
+</main>
 <footer>
-    <div class="container foot">
-        <div><b>Ingeniería & Futuro del Trabajo</b>
-            <div>México · 2026–2030</div>
-        </div>
-        <p><strong>Ingeniero 2030</strong><br> Análisis prospectivo de la ingeniería y su evolución ante la
-            transformación tecnológica, los sectores estratégicos y las nuevas demandas profesionales.</p></div>
+    <div class="container">Investigación y análisis de <strong>Sidhartha Manríquez González</strong> · México, 2026–2030
+        <div class="links"><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf" target="_blank" rel="noopener">Leer
+            el PDF completo ↗</a><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf" download>Descargar PDF ·
+            7.7 MB</a><a href="references.html">Fuentes</a><a href="dashboard.html#conclusiones">Conclusiones</a></div>
+    </div>
 </footer>
+<dialog id="zoom" aria-labelledby="chartTitle">
+    <button type="button" aria-label="Cerrar gráfica">Cerrar ×</button>
+    <strong id="chartTitle"></strong><img alt=""></dialog>
+<script src="assets/js/zoom.js"></script>
 </body>
 </html>

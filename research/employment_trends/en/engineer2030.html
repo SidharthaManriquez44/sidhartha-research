@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description"
+          content="Software engineering in Mexico, 2026–2030. How AI, productivity and reinvestment shape hiring and job opportunities.">
+    <meta name="author" content="Sidhartha Manríquez González">
+    <meta property="og:title" content="Engineering &amp; the Future of Work — Mexico 2026–2030">
+    <meta property="og:description"
+          content="Software engineering in Mexico, 2026–2030. How AI, productivity and reinvestment shape hiring and job opportunities.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="../assets/hero/hero.png">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <title>Projections · Engineering &amp; the Future of Work — Mexico 2026–2030</title>
+    <link rel="stylesheet" href="../assets/css/ensayo.css">
+    <link rel="stylesheet" href="../assets/css/proyecciones-mx.css">
+    <script defer src="../assets/js/proyecciones-mx.js"></script>
+    <link rel="alternate" hreflang="es" href="../engineer2030.html">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <script defer src="../assets/js/navigation.js"></script>
+</head>
+<body>
+<header>
+    <div class="top"></div>
+    <nav>
+        <div class="container navin">
+            <a class="brand" href="index.html">Engineering <span>&amp;</span> the Future of Work</a>
+            <div class="nav-tools">
+                <a class="language" href="../engineer2030.html" lang="es" hreflang="es" aria-label="Español">ES</a>
+                <button hidden class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-links">Menu</button>
+            </div>
+            <div class="navlinks" id="site-links"><a href="index.html">Home</a>
+                <a href="research.html">Evidence</a>
+                <a href="engineer2030.html" aria-current="page">Projections</a>
+                <a href="dashboard.html">Results</a>
+                <a href="data.html">Simulator</a>
+                <a href="methodology.html">Methods</a>
+                <a href="references.html">Sources</a>
+                <a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf" target="_blank" rel="noopener">PDF (ES) ↗</a>
+            </div>
+        </div>
+    </nav>
+</header>
+<main class="projection-section">
+    <section id="autonomia">
+        <div class="container">
+            <div class="kicker">Projections · 01 · Technological autonomy</div>
+            <h1 class="essay-title">How long are the tasks AI can solve on its own?</h1>
+            <p class="projection-intro">Suppose an expert takes an hour to complete a task and AI succeeds half the time. The task horizon is one hour. The clock measures the expert’s time. The 50% measures how often AI succeeds.</p>
+            <div class="gridfig visual">
+                <div class="projection-study">
+                    <div class="study-kicker">Chapter VI · METR · November 2026</div>
+                    <div class="study-metric">3.61 months</div>
+                    <h2>Estimated time for the task horizon to double</h2>
+                    <p>METR combined two test sets, TH1.1 and TH2, comparing models released between May 2024 and September 2026. Each dot represents one model. Higher dots indicate longer tasks solved with a 50% success rate.</p>
+                    <p>The line summarizes the trend. METR estimated a 95% confidence interval of <strong>2.08 to 4.94 months</strong> for the doubling time.</p>
+                    <small><a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=108" target="_blank"
+                              rel="noopener">Read the METR analysis · § 6.2 · p. 108 ↗</a></small>
+                </div>
+                <figure class="figure">
+                    <button type="button" class="magnify" aria-label="Enlarge METR chart">
+                        <img width="1800" height="780" src="../assets/figures/metr-th1-th2.webp"
+                             alt="METR task horizon in minutes by model release date, 2024–2026">
+                    </button>
+                    <figcaption>The vertical axis uses a logarithmic scale. Each step up represents a tenfold increase in task length.
+                        <small>METR · TH1.1 and TH2 · <a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=108"
+                                                       target="_blank" rel="noopener">Figure 6.1 · p. 108 ↗</a></small>
+                    </figcaption>
+                </figure>
+            </div>
+            <div class="projection-transition">
+                <div class="study-kicker">Chapter VII · Projection</div>
+                <h3>What if technological progress slows?</h3>
+                <p>The study compares three paths from 2026. The first assumes a doubling every <strong>12 months</strong>. The second uses the slower end of METR’s interval, <strong>4.94 months</strong>. The third extends the central estimate of <strong>3.61 months</strong>.</p>
+            </div>
+
+            <div class="tablewrap">
+                <table class="horizon-table">
+                    <caption>Task horizon relative to 2026 (1×)</caption>
+                    <thead>
+                    <tr>
+                        <th scope="col">Year</th>
+                        <th scope="col">Slowdown<br>12 months</th>
+                        <th scope="col">Slower pace<br>4.94 months</th>
+                        <th scope="col">Central estimate<br>3.61 months</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">2026</th>
+                        <td>1×</td>
+                        <td>1×</td>
+                        <td>1×</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">2027</th>
+                        <td>2×</td>
+                        <td>5.39×</td>
+                        <td>10.02×</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">2028</th>
+                        <td>4×</td>
+                        <td>29.01×</td>
+                        <td>100.30×</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">2029</th>
+                        <td>8×</td>
+                        <td>156.22×</td>
+                        <td>1,004.53×</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">2030</th>
+                        <td>16×</td>
+                        <td>841.37×</td>
+                        <td>10,060.39×</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>With one doubling a year, a one-hour task in 2026 would correspond to <strong>16 hours in 2030</strong>. The gap between columns shows how much depends on sustaining each pace for four years. These values do not measure job losses.</p>
+            <div class="topics">
+                <a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=146"
+                   target="_blank"
+                   rel="noopener">
+                    Compare all three scenarios · Chapter VII · p. 146 ↗
+                </a>
+            </div>
+        </div>
+    </section>
+    <div class="container topics">
+        <a href="#autonomia">Autonomy</a>
+        <a href="#trabajo">Hours worked</a>
+        <a href="#escenarios">Scenarios</a>
+        <a href="#empleo">Mexico</a>
+        <a href="#mercados">Markets</a>
+    </div>
+    <section id="trabajo" class="soft">
+        <div class="container">
+            <div class="kicker">02 · Productivity · Chapter VI</div>
+            <h2 class="essay-title">What changes when AI joins a development team?</h2>
+            <p class="projection-intro">Solving a test problem is only part of the job. Two workplace studies measured what teams delivered.</p>
+            <div class="projection-studies">
+                <article class="projection-study">
+                    <div class="study-kicker">Cui et al. (2026) · Field experiments</div>
+                    <div class="study-metric">+26.08<span>%</span></div>
+                    <h3>More tasks completed</h3>
+                    <p>In three experiments involving <strong>4,867 developers</strong>, researchers estimated the increase in tasks completed among developers who started using the assistant because the experiment gave them access.</p>
+                    <small><a href="research.html#cui">View study →</a> · <a
+                            href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=111" target="_blank"
+                            rel="noopener">Table 6.3 · p. 111 ↗</a></small>
+                </article>
+                <article class="projection-study">
+                    <div class="study-kicker">He et al. (2026) · Microsoft Research</div>
+                    <div class="study-metric">2.09<span>×</span></div>
+                    <h3>Code changes merged per developer</h3>
+                    <p>The study tracked <strong>802 developers</strong> and analyzed 196,212 pull requests. By April 2026, merged requests per developer had more than doubled from baseline. Other team changes may have contributed.</p>
+                    <small>
+                        <a href="research.html#microsoft">View study →</a> ·
+                        <a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=112"
+                           target="_blank"
+                            rel="noopener">Table 6.5 · p. 112 ↗
+                        </a>
+                    </small>
+                </article>
+            </div>
+            <p>The studies measure different activities. Chapter VII uses the findings as two possible productivity gains <strong>over the full 2026–2030 period</strong>. Each scenario explores what would happen if the sector reached that level.</p>
+            <div class="projection-transition">
+                <div class="study-kicker">Chapter VII · Projection</div>
+                <h3>What would happen to a project that takes 100 hours today?</h3>
+                <p>First, we hold output constant. Then we assume customers order
+                    <strong>10% more software every year</strong>. After four years, the team would need to produce 46.41% more.</p>
+            </div>
+            <div class="gridfig visual">
+                <figure class="figure">
+                    <h3>The same project in fewer hours</h3>
+                    <button type="button" class="magnify"
+                            aria-label="Enlarge chart · The same project in fewer hours">
+                        <img loading="lazy" width="1200" height="680"
+                             alt="From 100 hours to 79.31 under Cui or 47.85 under He."
+                             src="figures/proyeccion-horas.svg">
+                    </button>
+                    <figcaption>The moderate gain would free up about <strong>21 hours</strong> for other projects. The larger gain would free up about <strong>52 hours</strong>.
+                        <small>Constant output ·
+                            <a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=147"
+                               target="_blank"
+                               rel="noopener">PDF p. 147 ↗
+                            </a>
+                        </small>
+                    </figcaption>
+                </figure>
+                <figure class="figure">
+                    <h3>More projects for the same team</h3>
+                    <button type="button" class="magnify"
+                            aria-label="Enlarge chart · More projects for the same team">
+                        <img loading="lazy" width="865" height="559"
+                             alt="From a 2026 baseline of 100, output reaches 146.41 and hours reach 116.12 or 70.05."
+                             src="../assets/figures/software-037.webp">
+                    </button>
+                    <figcaption>All three lines start at 100. In 2030, the new orders would require about <strong>116 hours</strong> under Cui’s scenario and just <strong>70 hours</strong> under He’s.
+                        <small>10% annual growth ·
+                            <a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=148"
+                               target="_blank"
+                               rel="noopener">PDF p. 148 ↗
+                            </a>
+                        </small>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+    <section id="escenarios">
+        <div class="container">
+            <div class="kicker">03 · Scenarios through 2030</div>
+            <h2 class="essay-title">How fast must demand grow to sustain working hours?</h2>
+            <p class="projection-intro">Cui’s experiments recorded more completed tasks. He’s study recorded more merged changes. To estimate the impact on labor demand, we also need to know how fast orders grow.
+                <a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=111"
+                   target="_blank" rel="noopener">Chapter VI · Productivity · p. 111 ↗</a>
+            </p>
+            <div class="projection-transition">
+                <div class="study-kicker">Chapter VII · Projection</div>
+                <h3>What if orders grow 10% annually?</h3>
+                <p>The first chart shows the annual output growth needed to sustain working hours. The second compares 10% growth with four productivity gains.</p>
+            </div>
+            <div class="gridfig visual">
+                <figure class="figure">
+                    <h3>Required annual growth</h3>
+                    <button type="button" class="magnify" aria-label="Enlarge chart · Required annual growth">
+                        <img loading="lazy" width="1200" height="680"
+                             alt="Annual growth needed to offset productivity gains ranges from 5.96% to 31.61%."
+                             src="figures/proyeccion-umbral.svg">
+                    </button>
+                    <figcaption>With annual growth of <strong>10 %</strong>, orders would exceed Cui’s threshold but fall short of He’s.
+                        <small>Four-year compound growth ·
+                            <a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=150"
+                               target="_blank"
+                               rel="noopener">PDF p. 150 ↗</a>
+                        </small>
+                    </figcaption>
+                </figure>
+                <figure class="figure">
+                    <h3>Change in working hours</h3>
+                    <button type="button" class="magnify" aria-label="Enlarge chart · Change in working hours">
+                        <img loading="lazy" width="1200" height="680"
+                             alt="Hours change by +16.12%, −2.39%, −29.95% or −51.20%."
+                             src="figures/proyeccion-escenarios.svg">
+                    </button>
+                    <figcaption>The model adds two assumptions to the studies. If productivity rises by <strong>50
+                        %</strong>, hours barely change. If productivity triples, the team needs less than half the original time.
+                        <small>Change from 2026 to 2030 ·
+                            <a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=160"
+                               target="_blank"
+                               rel="noopener">PDF p. 160 ↗
+                            </a>
+                        </small>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+    <section id="empleo" class="soft mx-study">
+        <div class="container">
+            <div class="kicker">04 · Mexico · Projections 2027–2030
+            </div>
+            <h2 class="essay-title">Can software output grow without creating more jobs?
+            </h2>
+            <p class="projection-intro">So far, we assumed 10% annual growth in software output. For Mexico, we start with recent employment trends. If employment continued at those rates, how much labor would the same activities require with AI support?
+            </p>
+            <div class="band">
+                <div class="metricgrid">
+                    <div class="metric"><b>390,092</b><span>People employed in the first quarter of 2026</span>
+                        <small>ENOE / SINCO 2271 · Data México
+                        </small>
+                    </div>
+                    <div class="metric"><b>14.42 %</b><span>Compound annual growth 2019–2023</span>
+                        <small>Historical expansion
+                        </small>
+                    </div>
+                    <div class="metric"><b>2.44 %</b><span>Compound annual growth 2023–2026</span>
+                        <small>Recent slowdown
+                        </small>
+                    </div>
+                    <div class="metric"><b>1.04 %</b><span>Compound annual growth 2024–2026</span>
+                        <small>Alternative recent period
+                        </small>
+                    </div>
+                </div>
+            </div>
+            <div class="mx-block">
+                <div class="kicker">Chapter VI · Observed employment
+                </div>
+                <h2>Employment is still growing at a slower pace
+                </h2>
+                <p class="narrative">From 2019 to 2023, employment among software and multimedia developers and analysts expanded rapidly. Annual growth then slowed from <strong>14.42% to 2.44%</strong>. The slowdown alone cannot establish that AI caused it, but it changes the starting point for projections.
+                </p>
+                <div class="mx-card">
+                    <h3>Observed employment and two possible paths
+                    </h3>
+                    <p class="sub">People employed · SINCO 2271 · First quarters · Dashed lines show simulations from 2026
+                    </p>
+                    <div class="mx-scroll" tabindex="0" role="region" aria-label="Scrollable chart">
+                        <svg id="historical" class="plot" viewBox="0 0 920 365" role="img" aria-label="Employment in 2019–2026 and two scenarios through 2030">
+                        </svg>
+                    </div>
+                    <div class="legend"><span><i style="background:#215a86"></i>Observed employment</span><span><i style="background:#308a74"></i>2.44% annual growth</span><span><i style="background:#bd9163"></i>1.04% annual growth</span>
+                    </div>
+                    <p class="micro">The projections extend historical employment trends. They do not forecast software output. The earlier 14.42% growth rate provides historical context.
+                    </p>
+                </div>
+                <div class="topics"><a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=140" target="_blank" rel="noopener">ENOE · Employment trends · PDF p. 140 ↗</a>
+                </div>
+            </div>
+            <div class="mx-block">
+                <div class="kicker">Chapter VII · Interactive simulation
+                </div>
+                <h2>How much labor is needed as productivity rises?
+                </h2>
+                <p class="deck">The simulation uses the 390,092 people employed in 2026 to construct a <strong>baseline for equivalent labor</strong>. It then estimates how much labor the same tasks would require at higher productivity. <strong>Hours saved do not automatically translate into layoffs.</strong>
+                </p>
+                <div class="mx-controls">
+                    <label>Baseline annual growth
+                        <select id="rate">
+                            <option value="2023" selected>2.44% per year · 2023–2026
+                            </option>
+                            <option value="2024">1.04% per year · 2024–2026
+                            </option>
+                        </select>
+                    </label>
+                    <div>
+                        <label for="coverage">Share of hours affected by productivity gains in 2030
+                        </label>
+                        <div class="controlset">
+                            <input type="range" id="coverage" min="25" max="75" step="25" value="50">
+                            <output id="covout" for="coverage">50 %
+                            </output>
+                        </div>
+                    </div>
+                </div>
+                <div class="mx-card">
+                    <h3>Labor required under three scenarios
+                    </h3>
+                    <p class="sub">2026 baseline of 390,092 job equivalents · Savings phase in through 2030
+                    </p>
+                    <div class="mx-scroll" tabindex="0" role="region" aria-label="Scrollable chart">
+                        <svg id="work" class="plot" viewBox="0 0 920 365" role="img" aria-label="Labor required from 2026 to 2030 under three productivity assumptions">
+                        </svg>
+                    </div>
+                    <div class="legend"><span><i style="background:#287ba8"></i>Baseline without additional savings</span><span><i style="background:#308a74"></i>Cui · 26.08% more completed tasks</span><span><i style="background:#bf6d5b"></i>He · 2.09 times as many merged code changes</span>
+                    </div>
+                    <div class="scenario-results" aria-live="polite">
+                        <div class="mx-box"><span>2030 baseline without additional savings</span><strong id="b2030">429,564</strong>
+                            <small>Job equivalents at constant hours per worker
+                            </small>
+                        </div>
+                        <div class="mx-box"><span>Moderate productivity gain</span><strong id="m2030">385,136</strong>
+                            <small id="mdesc">Cui · 50% of hours affected
+                            </small>
+                        </div>
+                        <div class="mx-box"><span>High productivity gain</span><strong id="h2030">317,549</strong>
+                            <small id="hdesc">He · 50% of hours affected
+                            </small>
+                        </div>
+                    </div>
+                    <p class="micro">Cui and He measured development activity. Applying their results to employment in Mexico is a <strong>sensitivity analysis</strong>, not a causal estimate of national employment.
+                    </p>
+                </div>
+                <div class="callout"><span class="badge">Reading the chart</span>
+                    <div>A falling line means <strong>the same activity could require fewer human hours</strong> under these assumptions. Companies could reassign tasks, increase output or adjust working hours. The chart does not count layoffs.
+                    </div>
+                </div>
+                <div class="topics"><a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=154" target="_blank" rel="noopener">Chapter VII · Employment paths · PDF p. 154 ↗</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="mx-study">
+        <div class="container">
+            <div class="kicker">05 · Hiring in Mexico · ASEM
+            </div>
+            <h2 class="essay-title">Saving time does not always create new jobs
+            </h2>
+            <p class="deck">The <em>2026 Survey of Entrepreneurship in Mexico</em> by the Mexican Association of Entrepreneurs (ASEM) compares decisions across industries. Firms automating processes with AI reported avoiding hires and replacing existing positions more often.
+            </p>
+            <div class="as-grid">
+                <div class="mx-card">
+                    <h3>Companies that avoided hiring
+                    </h3>
+                    <p class="sub">Share of respondents by use of AI for automation · Scale 0–40%
+                    </p>
+                    <div class="barrow">
+                        <label>Automate with AI
+                        </label>
+                        <div class="barinner">
+                            <div class="bar">
+                                <div style="width:75.25%;background:#308a74">
+                                </div>
+                            </div><span>30.1 %</span>
+                        </div>
+                    </div>
+                    <div class="barrow">
+                        <label>Do not automate with AI
+                        </label>
+                        <div class="barinner">
+                            <div class="bar">
+                                <div style="width:33%;background:#8faabb">
+                                </div>
+                            </div><span>13.2 %</span>
+                        </div>
+                    </div>
+                    <p class="micro"><strong>Observed gap of 16.9 percentage points.</strong> These percentages refer to firms surveyed, not workers.
+                    </p>
+                </div>
+                <div class="mx-card">
+                    <h3>Companies that replaced existing positions
+                    </h3>
+                    <p class="sub">Share of respondents by use of AI for automation · Scale 0–40%
+                    </p>
+                    <div class="barrow">
+                        <label>Automate with AI
+                        </label>
+                        <div class="barinner">
+                            <div class="bar">
+                                <div style="width:32%;background:#b96859">
+                                </div>
+                            </div><span>12.8 %</span>
+                        </div>
+                    </div>
+                    <div class="barrow">
+                        <label>Do not automate with AI
+                        </label>
+                        <div class="barinner">
+                            <div class="bar">
+                                <div style="width:11.75%;background:#8faabb">
+                                </div>
+                            </div><span>4.7 %</span>
+                        </div>
+                    </div>
+                    <p class="micro"><strong>Observed gap of 8.1 percentage points.</strong> This association alone cannot establish causation.
+                    </p>
+                </div>
+            </div>
+            <div class="mx-card" style="margin-top:18px">
+                <h3>Among companies using artificial intelligence
+                </h3>
+                <p class="sub">Outcomes reported to ASEM, 2026 · Multiple responses allowed
+                </p>
+                <div class="metricgrid">
+                    <div class="metric"><b style="color:#308a74">73.4 %</b><span>Reported time savings</span>
+                    </div>
+                    <div class="metric"><b style="color:#215a86">29.4 %</b><span>Reported lower costs</span>
+                    </div>
+                    <div class="metric"><b style="color:#bc8a59">17.5 %</b><span>Avoided planned hires</span>
+                    </div>
+                    <div class="metric"><b style="color:#b96859">6.7 %</b><span>Replaced existing positions</span>
+                    </div>
+                </div>
+                <p class="micro">This cross-sectional survey covers several industries. Its percentages cannot be applied to the 390,092 people working in software and multimedia.
+                </p>
+            </div>
+            <div class="topics"><a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=124" target="_blank" rel="noopener">ASEM · Company comparison · PDF p. 124 ↗</a>
+            </div>
+            <div class="mx-block">
+                <div class="kicker">What this means
+                </div>
+                <h2>Will time savings open doors for job seekers?
+                </h2>
+                <p class="narrative">Employment in Mexico is growing more slowly. Some firms already use the time saved to fill new orders with existing teams. <strong>For first-time job seekers, what matters is how many of those activities become vacancies.</strong>
+                </p>
+                <details>
+                    <summary>Methods, equation and limitations
+                    </summary>
+                    <p>The historical series uses first-quarter ENOE estimates for SINCO 2271 from Data México. Compound annual growth rates are 14.42% for 2019–2023, 2.439% for 2023–2026 and 1.037% for 2024–2026, rounded for display.
+                    </p>
+                    <p>In this model, <em>g</em> is the selected growth rate, <em>p</em>is the productivity gain (0.2608 or 1.09), <em>c</em>is the assumed share of hours affected by 2030 and <em>n</em>is the number of years since 2026. Exposure rises linearly from zero to <em>c</em> over four years.
+                    </p>
+                    <div class="eq">H(n) = 390092 × (1 + g)^n × [1 − (n / 4) × c × p / (1 + p)]
+                    </div>
+                    <p><strong>Interpretation.</strong> H(n) represents labor demand in job equivalents at 2026 hours per worker. It does not measure actual workers, vacancies or layoffs. The share <em>c</em> is independent of ASEM’s survey, which counts firms rather than hours available for automation.
+                    </p>
+                    <p>The moderate case draws on Cui et al. (2026), who found 26.08% more completed tasks in field experiments. The high case draws on He et al. (2026), who observed 2.09 times the baseline volume of merged pull requests per developer in a longitudinal study. Results depend on tasks, tools, setting and quality requirements.
+                    </p>
+                    <p>The Chapter VII charts assuming 10% annual output growth and broad coverage describe a separate <strong>high-growth scenario</strong> . This model instead extends employment trends. It does not incorporate sampling uncertainty in ENOE, nonlinear activity trends, staff reallocation or future vacancy levels.
+                    </p>
+                </details>
+            </div>
+            <div class="mx-sources"><strong>Primary sources and supporting research</strong>
+                <div class="footlinks"><a href="https://www.economia.gob.mx/datamexico/es/profile/occupation/desarrolladores-y-analistas-de-software-y-multimedia" target="_blank" rel="noopener">ENOE / Data México · SINCO 2271</a><a href="https://asem.mx/wp-content/uploads/2026/11/Informe_REM_2026_final_11.pdf" target="_blank" rel="noopener">ASEM · 2026 survey</a><a href="https://doi.org/10.1287/mnsc.2025.00535" target="_blank" rel="noopener">Cui et al. (2026)</a><a href="https://arxiv.org/abs/2607.01904" target="_blank" rel="noopener">He et al. (2026)</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="mercados" class="soft">
+        <div class="container">
+            <div class="kicker">06 · International markets</div>
+            <h2 class="essay-title">Do all opportunities change at the same pace?</h2>
+            <p class="projection-intro">An industry can grow while opportunities in some specialties shrink. US data measure employment and Indian data measure job postings.</p>
+            <div class="projection-studies">
+                <div class="projection-study">
+                    <h3>United States · Employment from 2021 to 2025</h3>
+                    <p>According to BLS occupational data, software developer employment grew by
+                        <strong>23.73 %</strong> while computer programmer employment fell by <strong>39.56 %</strong>. Together, the occupations grew 17.36%.</p>
+                    <small><a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=117" target="_blank"
+                              rel="noopener">Chapter VI · Table 6.9 · p. 117 ↗</a></small>
+                </div>
+                <div class="projection-study">
+                    <h3>India · Job postings in June 2026</h3>
+                    <p>Naukri JobSpeak recorded <strong>3% fewer</strong> technology postings than a year earlier. AI vacancies rose by <strong>16 %</strong>.</p>
+                    <small><a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=119" target="_blank"
+                              rel="noopener">Chapter VI · Figure 6.8 · p. 119 ↗</a></small>
+                </div>
+            </div>
+            <div class="projection-transition">
+                <div class="study-kicker">Chapter VII · Projection</div>
+                <h3>How could the mix of jobs change by 2030?</h3>
+                <p>The study extends each country’s rates separately. US figures count employed people and Indian figures count postings.</p>
+            </div>
+            <div class="gridfig visual">
+                <figure class="figure">
+                    <h3>United States · Workers employed</h3>
+                    <button type="button" class="magnify"
+                            aria-label="Enlarge chart · United States · Workers employed">
+                        <img loading="lazy" width="1200" height="680"
+                             alt="US employment through 2030 compared with 2025. Developers gain 30.49% and programmers lose 46.71%."
+                             src="figures/proyeccion-ocupaciones.svg">
+                    </button>
+                    <figcaption>US data distinguish software developers from computer programmers. If 2021–2025 trends persist, <strong>the two occupations would move in opposite directions</strong>.
+                        <small>Study projection · BLS, OEWS · <a
+                                href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=151" target="_blank"
+                                rel="noopener">PDF p. 151 ↗</a></small>
+                    </figcaption>
+                </figure>
+                <figure class="figure">
+                    <h3>India · Job postings</h3>
+                    <button type="button" class="magnify" aria-label="Enlarge chart · India · Job postings">
+                        <img loading="lazy" width="1200" height="680"
+                             alt="Indian technology postings fall 11.47% while AI postings rise 81.06%."
+                             src="figures/proyeccion-vacantes.svg">
+                    </button>
+                    <figcaption>If 2026 rates persist, AI postings would grow even as overall tech postings decline. <strong>Posting a vacancy</strong> is a step toward hiring.
+                        <small>Study projection · Naukri JobSpeak · <a
+                                href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=152" target="_blank"
+                                rel="noopener">PDF p. 152 ↗</a></small>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container">
+            <div class="kicker">07 · International hiring</div>
+            <h2 class="essay-title">How does a US decision reach a team in Mexico?</h2>
+            <p class="projection-intro">Decisions abroad can change demand for labor in Mexico. Chapter VI examines two channels.</p>
+            <div class="projection-studies">
+                <div class="projection-study">
+                    <h3>Links with US clients</h3>
+                    <p>Of 10,246 respondents to the CodersLink survey, <strong>3,477</strong> worked for US companies. This share describes survey respondents.</p>
+                    <small><a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=131" target="_blank"
+                              rel="noopener">Chapter VI · CodersLink · p. 131 ↗</a></small>
+                </div>
+                <div class="projection-study">
+                    <h3>When companies recover costs</h3>
+                    <p>For one million dollars in eligible expenses at a 21% rate, the study estimates a tax benefit of <strong>$210,000</strong> in the first year with immediate expensing and <strong>7,000</strong>
+                        dollars with 15-year amortization.</p>
+                    <small><a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=114" target="_blank"
+                              rel="noopener">Chapter VI · Tax example · p. 114 ↗</a></small>
+                </div>
+            </div>
+            <div class="projection-transition">
+                <div class="study-kicker">Chapter VII · Projection</div>
+                <h3>How would orders and the cost of overseas development change?</h3>
+                <p>The first exercise applies a hiring decline like the one observed by Raymond and Dillon to the exposed share. The second compares the present value of deductions. The calculations are independent.</p>
+            </div>
+            <div class="gridfig visual">
+                <figure class="figure">
+                    <h3>If clients reduce orders</h3>
+                    <button type="button" class="magnify"
+                            aria-label="Enlarge chart · If clients reduce orders">
+                        <img loading="lazy" width="1200" height="680"
+                             alt="A 29% decline affecting 33.94 units out of 100 leaves 90.16 units."
+                             src="figures/proyeccion-encargos.svg">
+                    </button>
+                    <figcaption>US employers account for 33.94% in the CodersLink survey. If that portion alone fell by <strong>29 %</strong>, as in the hiring study by <a
+                                href="research.html#contratacion">Raymond and Dillon</a>, total demand would fall by
+                        <strong>9.84 %</strong>.
+                        <small>External demand simulation · <a
+                                href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=157" target="_blank"
+                                rel="noopener">PDF p. 157 ↗</a></small>
+                    </figcaption>
+                </figure>
+                <figure class="figure">
+                    <h3>If the timing of deductions changes</h3>
+                    <button type="button" class="magnify"
+                            aria-label="Enlarge chart · If the timing of deductions changes">
+                        <img loading="lazy" width="1200" height="680"
+                             alt="Each $100 of US net development cost corresponds to $112.43 abroad in present value."
+                             src="figures/proyeccion-costos.svg">
+                    </button>
+                    <figcaption>For the same initial expense, deducting over 15 years instead of immediately raises the present net cost. To offset this, the overseas project would need to cost
+                        <strong>11.06% less upfront</strong>.
+                        <small>Tax simulation · <a
+                                href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=159" target="_blank"
+                                rel="noopener">PDF p. 159 ↗</a></small>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+    <section class="soft">
+        <div class="container">
+            <div class="kicker">08 · Limits of automation</div>
+            <h2 class="essay-title">Does handling longer tasks mean replacing human labor?</h2>
+            <div class="gridfig visual">
+                <div class="projection-study">
+                    <h3>From testing to delivery</h3>
+                    <p>Recall METR’s task horizon. On real projects, someone must also identify the problem, review the solution and integrate it.</p>
+                    <p>In tests, Agentless solved <strong>96 out of 300</strong> software issues. To estimate the hours a team could save, researchers would need to measure the entire process.</p>
+                    <small><a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=113" target="_blank"
+                              rel="noopener">Chapter VI · Agentless · p. 113 ↗</a></small>
+                    <div class="projection-transition">
+                        <h3>What would it take to go from 100 hours to 10?</h3>
+                        <p>Chapter VII works backward from the hours saved to the productivity needed if orders keep growing.</p>
+                    </div>
+                </div>
+                <figure class="figure">
+                    <h3>Productivity needed to reduce working hours</h3>
+                    <button type="button" class="magnify"
+                            aria-label="Enlarge chart · Productivity needed to reduce working hours">
+                        <img loading="lazy" width="1200" height="680"
+                             alt="Cutting hours by 75%, 90% or 95% requires productivity of 5.86, 14.64 or 29.28 times baseline."
+                             src="figures/proyeccion-limites.svg">
+                    </button>
+                    <figcaption>If output grows by 10% annually, reducing 100 hours to 10 would require multiplying productivity by <strong>14.64</strong>. This calculation gives the conditions needed to reach that extreme without assigning it a probability.
+                        <small>Thresholds relative to 2026 · <a
+                                href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=162" target="_blank"
+                                rel="noopener">PDF p. 162 ↗</a></small>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+    <section class="dark">
+        <div class="container">
+            <div class="kicker">Results</div>
+            <h2 class="essay-title">What do these scenarios mean for job seekers?</h2>
+            <p class="statement">Back to the team we started with. If it can fill more orders with the same people, the first sign of change may be a vacancy that never opens. What opportunities remain for someone looking for a first job?</p>
+            <div class="actions">
+                <a class="btn primary" href="dashboard.html">View results and conclusions →</a>
+                <a class="btn secondary" href="data.html">Try other assumptions →</a>
+            </div>
+        </div>
+    </section>
+</main>
+<footer>
+    <div class="container">Research and analysis by <strong>Sidhartha Manríquez González</strong> · Mexico, 2026–2030
+        <div class="links"><a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf" target="_blank" rel="noopener">Read the full PDF in Spanish ↗</a><a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf" download>Download PDF (Spanish) · 7.7 MB</a><a href="references.html">Sources</a><a href="dashboard.html#conclusiones">Conclusions</a></div>
+    </div>
+</footer>
+<dialog id="zoom" aria-labelledby="chartTitle">
+    <button type="button" aria-label="Close chart">Close ×</button>
+    <strong id="chartTitle"></strong><img alt=""></dialog>
+<script src="../assets/js/zoom.js"></script>
+</body>
+</html>

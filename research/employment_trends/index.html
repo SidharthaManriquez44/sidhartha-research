@@ -4,331 +4,214 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="description"
-          content="Observatorio digital sobre la transformación del mercado laboral de la ingeniería en México, 2026–2030.">
+          content="Ingeniería de software en México, 2026–2030. Automatización, contratación y reinversión.">
     <meta name="author" content="Sidhartha Manríquez González">
     <meta property="og:title" content="Ingeniería & Futuro del Trabajo — México 2026–2030">
     <meta property="og:description"
-          content="Investigación digital sobre demanda, empleabilidad, tecnologías y competencias de la ingeniería en México.">
+          content="El efecto de la productividad sobre la demanda de trabajo en el desarrollo de software en México.">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="assets/figures/fig_15_p21.png">
+    <meta property="og:image" content="assets/hero/hero.png">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="assets/css/styles.css">
     <title>Ingeniería & Futuro del Trabajo — México 2026–2030</title>
+    <link rel="stylesheet" href="assets/css/ensayo.css">
+    <link rel="alternate" hreflang="en" href="en/index.html">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <script defer src="assets/js/navigation.js"></script>
 </head>
 <body>
-    <header>
-
+<header>
     <div class="top"></div>
-
     <nav>
         <div class="container navin">
-            <a class="brand" href="./index.html" aria-label="Ir al inicio">
-                Ingeniería <span>&amp;</span> Futuro del Trabajo
-            </a>
-
-            <div class="navlinks" aria-label="Navegación principal">
-                <a href="./index.html">Inicio</a>
-                <a href="research.html">Investigación</a>
-                <a href="dashboard.html">Dashboard</a>
-                 <a href="data.html">Datos</a>
-                <a href="engineer2030.html">Ingeniero 2030</a>
-                <a href="research.html#demanda">Demanda</a>
-                <a href="research.html#competencias">Competencias</a>
-                <a href="methodology.html">Metodología</a>
+            <a class="brand" href="index.html">Ingeniería <span>&amp;</span> Futuro del Trabajo</a>
+            <div class="nav-tools">
+                <a class="language" href="en/index.html" lang="en" hreflang="en" aria-label="English">EN</a>
+                <button hidden class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-links">Menú</button>
+            </div>
+            <div class="navlinks" id="site-links"><a href="index.html" aria-current="page">Inicio</a>
+                <a href="research.html">Evidencia</a>
+                <a href="engineer2030.html">Proyecciones</a>
+                <a href="dashboard.html">Resultados</a>
+                <a href="data.html">Simulador</a>
+                <a href="methodology.html">Método</a>
                 <a href="references.html">Fuentes</a>
+                <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf" target="_blank" rel="noopener">PDF ↗</a>
             </div>
         </div>
     </nav>
-    </header>
-    <main>
-        <section class="hero">
-            <img
-                class="hero-background"
-                src="assets/hero/hero.png"
-                alt=""
-                aria-hidden="true">
-            <div class="hero-overlay"></div>
-            <div class="container">
-                <div class="eyebrow">Observatorio digital · Investigación 2026–2030</div>
-
-                <h1>
-                    La transformación del mercado laboral de la <em>ingeniería</em>
-                </h1>
-
-                <p class="lead">
-                    Una investigación sobre demanda laboral, empleabilidad, tecnologías emergentes y nuevas
-                    competencias profesionales en México frente a la inteligencia artificial y la transformación industrial.
+</header>
+<main>
+    <section class="dark employment-story" aria-labelledby="employment-question">
+        <div class="container">
+            <div class="kicker">México · Ingeniería de software</div>
+            <div class="story-grid">
+                <div>
+                    <h1 id="employment-question">¿Qué ocurre con el empleo y el valor de una profesión<span> cuando la tecnología permite
+                        producir más con menos trabajadores?</span></h1>
+                    <p>El progreso tecnológico ha transformado históricamente la relación entre producción y trabajo.
+                        Hoy, la inteligencia artificial plantea una nueva interrogante: ¿qué sucede cuando la
+                        productividad
+                        aumenta sin que necesariamente crezca la demanda de profesionales?</p>
+                    <p>Esta investigación analiza las implicaciones de esa transformación para la ingeniería de software
+                        en México.</p>
+                    <div class="actions">
+                        <a class="btn primary" href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf"
+                           target="_blank"
+                           rel="noopener">Leer
+                            investigación PDF →</a>
+                        <a class="btn secondary" href="dashboard.html#conclusiones">Conclusiones</a>
+                    </div>
+                </div>
+                <aside aria-labelledby="metr-title">
+                    <img src="assets/figures/fabrica_automatizada.webp" width="1535" height="1024"
+                         alt="Trabajadores empacan cajas a mano junto a una línea automatizada que supervisa un operario.">
+                    <h3 class="kicker" id="metr-title">
+                        <svg width="21" height="16" viewBox="0 0 21 16" fill="none" stroke="currentColor"
+                             stroke-width="1.8" aria-hidden="true">
+                            <path d="M2 13 8 7l4 4 7-8m-6 0h6v6"/>
+                        </svg>
+                        Evidencia empírica · METR 2025
+                    </h3>
+                    <div class="metr-row">
+                        <p><strong><span>7</span> meses</strong>
+                            Tiempo estimado de duplicación del horizonte de tareas que la IA podía completar con un 50 %
+                            de éxito.</p>
+                        <figure>
+                            <button type="button" class="magnify metr-chart" aria-label="Ampliar gráfico de METR">
+                                <img src="assets/figures/metr-evidencia-empirica.webp" width="1535" height="1024"
+                                     alt="El horizonte de tareas pasa de 1× al inicio a 2× en 7 meses, 4× en 14 meses y 8× en 21 meses.">
+                            </button>
+                            <figcaption>Tendencia ilustrativa</figcaption>
+                        </figure>
+                    </div>
+                    <a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/"
+                       target="_blank"
+                       rel="noopener">Consultar estudio original · METR ↗</a>
+                </aside>
+            </div>
+        </div>
+    </section>
+    <section class="market" aria-label="Mercado laboral de software en México" aria-roledescription="carrusel">
+        <div class="container">
+            <div class="market-nav">
+                <button type="button" data-play>Pausar</button>
+                <button type="button" data-prev aria-label="Vista anterior">←</button>
+                <span class="market-count">1 / 2</span>
+                <button type="button" data-next aria-label="Vista siguiente">→</button>
+            </div>
+            <article class="market-slide" aria-labelledby="market-0">
+                <div class="kicker">Evidencia · 2019–2026</div>
+                <h2 id="market-0">El empleo sigue creciendo. <span>Pero cada vez más despacio.</span></h2>
+                <p>El mercado laboral de software muestra señales de desaceleración, mientras la automatización comienza
+                    a modificar las decisiones de contratación.</p>
+                <div class="market-pair">
+                    <button type="button" class="magnify" aria-label="Ampliar gráfica · Desaceleración laboral"
+                            aria-describedby="desaceleracion_laboral">
+                        <img src="assets/figures/desaceleracion_laboral.webp" width="820" height="1006"
+                             alt="Desaceleración laboral">
+                    </button>
+                    <span hidden id="desaceleracion_laboral">INEGI · ENOE. El ritmo de crecimiento anual del empleo se redujo un 83.1 %, al pasar de 14.42 % a 2.44 %.</span>
+                    <button type="button" class="magnify" aria-label="Ampliar gráfica · Decisiones empresariales"
+                            aria-describedby="decisiones_empresariales">
+                        <img src="assets/figures/decisiones_empresariales.webp" width="810" height="994"
+                             alt="Decisiones empresariales">
+                    </button>
+                    <span hidden id="decisiones_empresariales">ASEM · Figura 12. El 30.1 % de las empresas que automatizan con IA reporta contrataciones evitadas, frente al 13.2 % del grupo de comparación. La diferencia es de 16.9 puntos porcentuales.</span>
+                </div>
+                <aside class="market-note">
+                    <strong>La transformación no es exclusivamente tecnológica.</strong>
+                    <p>Los cambios fiscales en Estados Unidos también introducen incentivos que pueden modificar las
+                        decisiones de inversión y contratación internacional.</p>
+                    <small>Blouin, Zhou y Zhu (2026) · Sección 174</small>
+                </aside>
+            </article>
+            <article class="market-slide" aria-labelledby="market-1">
+                <div class="kicker">Proyecciones · 2026–2030</div>
+                <h2 id="market-1">Más software. <span>¿Menos oportunidades laborales?</span></h2>
+                <p>El crecimiento de la producción no garantiza una expansión equivalente del empleo. ¿Qué sucedería si
+                    las tendencias actuales continuaran hasta 2030?</p>
+                <div class="market-pair">
+                    <button type="button" class="magnify" aria-label="Ampliar gráfica · Producción y productividad"
+                            aria-describedby="produccion_productividad">
+                        <img src="assets/figures/produccion_productividad.webp" width="749" height="997"
+                             alt="Producción y productividad">
+                    </button>
+                    <span hidden id="produccion_productividad">Con un crecimiento anual del 10 %, la producción aumentaría 46.41 % entre 2026 y 2030. El efecto sobre las horas de trabajo dependerá de la productividad.</span>
+                    <button type="button" class="magnify" aria-label="Ampliar gráfica · Absorción laboral"
+                            aria-describedby="absorcion_laboral">
+                        <img src="assets/figures/absorcion_laboral.webp" width="746" height="992"
+                             alt="Absorción laboral">
+                    </button>
+                    <span hidden id="absorcion_laboral">En el escenario modelado, los aspirantes colocados pasarían de 71 de cada 100 en 2027 a 45 en 2030. Quedarían 59,901 personas pendientes de colocación al cierre de 2030.</span>
+                </div>
+            </article>
+            <a class="btn primary" href="research.html">Conocer los estudios que sustentan el análisis →</a>
+        </div>
+    </section>
+    <section class="soft projection-section" aria-labelledby="projection-question">
+        <div class="container home-projection">
+            <div>
+                <div class="kicker">Proyecciones · México 2027–2030</div>
+                <h2 class="essay-title" id="projection-question">¿Qué pasa con el tiempo que ahorra un equipo de desarrollo?</h2>
+                <p>Un equipo termina el viernes lo que antes le ocupaba hasta el martes siguiente. Con ese tiempo puede
+                    atender un pedido más, mejorar el producto o formar a alguien que acaba de egresar.</p>
+                <p>Cui y sus colaboradores midieron las tareas completadas. He y su equipo estudiaron los cambios de
+                    código integrados. Sus resultados abren una pregunta para México. <strong>¿Cuánto tendría que crecer
+                    la demanda de software para que las empresas abran nuevas vacantes?</strong></p>
+            </div>
+            <button type="button" class="magnify" aria-label="Ampliar imagen sobre los estudios de Cui y He">
+                <img src="assets/figures/projection.webp" width="1801" height="873" loading="lazy"
+                     alt="Un equipo analiza los resultados de Cui y He y sus implicaciones para la creación de empleo.">
+            </button>
+            <a class="btn primary" href="engineer2030.html">Explorar los escenarios hacia 2030 →</a>
+        </div>
+    </section>
+    <section class="dark" id="conclusiones">
+        <div class="container home-conclusion">
+            <div class="conclusion-heading">
+                <div class="kicker">Conclusiones</div>
+                <h2 class="essay-title">La demanda de software puede crecer mientras se cierran oportunidades
+                    laborales</h2>
+            </div>
+            <div>
+                <p class="statement">
+                    La primera manifestación de la obsolescencia económica de una profesión no necesariamente es la
+                    desaparición de sus trabajadores, sino la pérdida de su capacidad para generar nuevas oportunidades
+                    laborales.
                 </p>
-
-                <div class="actions">
-                    <a class="btn primary" href="research.html">Leer la investigación</a>
-                    <a class="btn secondary" href="dashboard.html">Explorar datos</a>
-                </div>
-
-                <div class="meta">
-                    <span class="pill">México</span>
-                    <span class="pill">2026–2030</span>
-                    <span class="pill">IMCO · WEF · BLS · PwC</span>
-                    <span class="pill">Publicación digital</span>
-                </div>
-        </div>
-    </section>
-
-    <section class="dark">
-        <div class="container">
-            <div class="kicker">Tesis central</div>
-            <h2>La ingeniería no está desapareciendo. Está cambiando.</h2>
-            <p class="statement">
-                El cambio no consiste únicamente en sustituir una ingeniería por otra, sino en transformar
-                el conjunto de <strong>competencias que acompaña al título de ingeniería.</strong>
-            </p>
-        </div>
-    </section>
-
-    <section>
-        <div class="container">
-            <div class="sectionhead">
-                <div>
-                    <div class="kicker">México 2026</div>
-                    <h2>El mercado combina alta ocupación con una vinculación desigual</h2>
-                </div>
-                <p>
-                    Los datos de la investigación muestran por qué no basta con observar una sola métrica para evaluar una
-                    ingeniería.
+                <p class="statement">
+                    El verdadero desafío del progreso tecnológico no será únicamente producir más con menos
+                    trabajo humano, sino <strong>construir un futuro en el que quienes aún no han comenzado su vida
+                    laboral
+                    también encuentren un lugar</strong> donde puedan desarrollar sus capacidades, realizar su potencial
+                    y
+                    preservar aquello que les otorga valor como seres humanos.
                 </p>
             </div>
-
-            <div class="cards">
-                <div class="card">
-                    <div class="number">97.5%</div>
-                    <div class="small">ocupación</div>
-                    <h3>Mecánica</h3>
-                </div>
-
-                <div class="card">
-                    <div class="number">97.2%</div>
-                    <div class="small">ocupación</div>
-                    <h3>Electricidad / Energía</h3>
-                </div>
-
-                <div class="card">
-                    <div class="number">96.8%</div>
-                    <div class="small">ocupación</div>
-                    <h3>Software</h3>
-                </div>
-
-                <div class="card">
-                    <div class="number">96.7%</div>
-                    <div class="small">ocupación</div>
-                    <h3>Electrónica / Automatización</h3>
-                </div>
-            </div>
-
-            <div class="actions">
-                <a class="btn secondary" href="dashboard.html">
-                    Ver tabla maestra de indicadores →
-                </a>
-            </div>
+            <img src="assets/figures/futuro.webp" width="1774" height="887" loading="lazy"
+                 alt="Un niño sostiene a un bebé y mira por una ventana iluminada hacia nuevos oficios, junto a jóvenes sentados frente a una fábrica automatizada.">
         </div>
     </section>
-
-    <section class="soft">
-        <div class="container">
-            <div class="sectionhead">
-                <div>
-                    <div class="kicker">Tres dimensiones</div>
-                    <h2>Demanda actual, estructural y futura</h2>
-                </div>
-                <p>
-                    La investigación propone separar las dimensiones para evitar confundir empleabilidad, tamaño de mercado y
-                    crecimiento.
-                </p>
-            </div>
-
-            <div class="three">
-                <div class="card">
-                    <div class="number">A</div>
-                    <h3>Demanda actual</h3>
-                    <p class="small">
-                        Ocupación, desempleo, informalidad, empleo de calidad y vinculación.
-                    </p>
-                </div>
-
-                <div class="card">
-                    <div class="number">B</div>
-                    <h3>Demanda estructural</h3>
-                    <p class="small">
-                        Sectores donde trabajan actualmente los profesionistas y dónde se concentra la actividad.
-                    </p>
-                </div>
-
-                <div class="card">
-                    <div class="number">C</div>
-                    <h3>Demanda futura</h3>
-                    <p class="small">
-                        IA, automatización, manufactura avanzada, nearshoring, semiconductores, energía y datos.
-                    </p>
-                </div>
-            </div>
+</main>
+<footer>
+    <div class="container">Investigación y análisis de <strong>Sidhartha Manríquez González</strong> · México, 2026–2030
+        <div class="links">
+            <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf" target="_blank" rel="noopener">
+                Leer el PDF completo ↗
+            </a>
+            <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf" download>
+                Descargar PDF · 7.7 MB
+            </a>
+            <a href="references.html">Fuentes</a>
+            <a href="dashboard.html#conclusiones">Conclusiones</a>
         </div>
-    </section>
-
-    <section>
-        <div class="container">
-            <div class="sectionhead">
-                <div>
-                    <div class="kicker">2026 → 2030</div>
-                    <h2>De la ingeniería tradicional al ingeniero aumentado</h2>
-                </div>
-                <p>Una síntesis visual del argumento central del estudio.</p>
-            </div>
-
-            <div class="timeline">
-                <div class="time">
-                    <div class="dot"></div>
-                    <h3>Ingeniería</h3>
-                    <p>Fundamentos técnicos y conocimiento especializado.</p>
-                </div>
-
-                <div class="time">
-                    <div class="dot"></div>
-                    <h3>Digitalización</h3>
-                    <p>Datos, software, cloud y conectividad.</p>
-                </div>
-
-                <div class="time">
-                    <div class="dot"></div>
-                    <h3>IA</h3>
-                    <p>Asistencia, predicción, automatización de tareas y decisión.</p>
-                </div>
-
-                <div class="time">
-                    <div class="dot"></div>
-                    <h3>Automatización</h3>
-                    <p>Robótica, control, sensores y manufactura avanzada.</p>
-                </div>
-
-                <div class="time">
-                    <div class="dot"></div>
-                    <h3>Ingeniero aumentado</h3>
-                    <p>Integra especialidad, tecnología y conocimiento del sector.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="dark">
-        <div class="container">
-            <div class="sectionhead">
-                <div>
-                    <div class="kicker">Perfil profesional</div>
-                    <h2>¿Qué tipo de ingeniero necesita México?</h2>
-                </div>
-                <p>Explora la combinación de especialidad, puestos, tecnologías y sectores.</p>
-            </div>
-
-            <div class="explorer">
-                <div class="tabs">
-                    <button class="tab active" data-area="industrial">Industrial</button>
-                    <button class="tab" data-area="software">Software / Sistemas</button>
-                    <button class="tab" data-area="datos">Datos / IA</button>
-                    <button class="tab" data-area="electronica">Electrónica / Automatización</button>
-                    <button class="tab" data-area="mecanica">Mecánica / Robótica</button>
-                    <button class="tab" data-area="energia">Electricidad / Energía</button>
-                </div>
-
-                <div class="profile" id="profile"></div>
-            </div>
-        </div>
-    </section>
-
-    <section>
-        <div class="container">
-            <div class="sectionhead">
-                <div>
-                    <div class="kicker">Panorama Laboral</div>
-                    <h2>Comparación de las principales carreras de ingeniería</h2>
-                </div>
-                <p>Capacidad de mantener y progresar en la carrera profesional a lo largo del tiempo</p>
-            </div>
-
-            <div class="twocol">
-                <div class="figure">
-                    <img src="assets/figures/investigacion-15.webp"
-                         alt="Consolidado de Ingeniería en México 2026">
-                </div>
-
-                <div class="figure">
-                    <img src="assets/figures/investigacion-16.webp"
-                         alt="Empleabilidad en áreas de ingeniería en México">
-                </div>
-            </div>
-
-            <div class="actions">
-                <a class="btn primary" href="research.html">
-                    Ver la investigación completa →
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <section class="soft">
-        <div class="container">
-            <div class="quote">
-                <strong>
-                    Ingeniería técnica + datos + programación + IA + automatización + conocimiento del sector
-                </strong>
-                <br>
-                <span class="small">
-                    La ventaja profesional no está únicamente en el título, sino en la capacidad de integrar capacidades
-                    para resolver problemas.
-                </span>
-            </div>
-        </div>
-    </section>
-
-    <div
-        class="lightbox"
-        id="lightbox"
-        role="dialog"
-        aria-modal="true"
-        aria-label="Gráfico ampliado">
-        <button
-                class="lightbox-close"
-                type="button"
-                aria-label="Cerrar gráfico">×</button>
-        <img id="lightboxImage" alt="">
-        <div class="lightbox-title" id="lightboxTitle"></div>
     </div>
-    </main>
-    <footer>
-        <div class="container foot">
-            <div>
-                <b>Ingeniería &amp; Futuro del Trabajo</b>
-                <div>México · 2026–2030</div>
-            </div>
-
-            <div>
-                <p>
-                    Investigación de <strong>Sidhartha Manríquez González</strong>.
-                    <br>
-                    Investigación y análisis de datos provenientes de IMCO, PwC y WEF, complementados con análisis propio.
-                    <br>
-                    Las cifras conservan el contexto y las referencias de sus fuentes originales.
-                </p>
-
-                <div class="links">
-                    <a href="research.html">Investigación</a>
-                    <a href="dashboard.html">Datos</a>
-                    <a href="engineer2030.html">Ingeniero 2030</a>
-                    <a href="methodology.html">Metodología</a>
-                    <a href="references.html">Fuentes</a>
-                </div>
-            </div>
-        </div>
-
-    </footer>
-
-    <script src="assets/js/script.js"></script>
+</footer>
+<dialog id="zoom" aria-labelledby="chartTitle">
+    <button type="button" aria-label="Cerrar gráfica">Cerrar ×</button>
+    <strong id="chartTitle"></strong><img alt=""></dialog>
+<script src="assets/js/zoom.js"></script>
+<script src="assets/js/market.js"></script>
 </body>
 </html>

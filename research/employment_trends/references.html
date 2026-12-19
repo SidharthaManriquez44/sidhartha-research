@@ -4,823 +4,285 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="description"
-          content="Referencias y fuentes de la investigación sobre transformación del mercado laboral de la ingeniería.">
+          content="Ingeniería de software en México, 2026–2030. Automatización, contratación y reinversión.">
     <meta name="author" content="Sidhartha Manríquez González">
+    <meta property="og:title" content="Ingeniería & Futuro del Trabajo — México 2026–2030">
+    <meta property="og:description"
+          content="El efecto de la productividad sobre la demanda de trabajo en el desarrollo de software en México.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/hero/hero.png">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <style>
-        :root {
-            --ink: #071321;
-            --navy: #0b1b2e;
-            --blue: #1656a6;
-            --cyan: #0b9eb8;
-            --muted: #667085;
-            --line: #dfe5ec;
-            --paper: #f5f8fb;
-            --white: #fff;
-            --max: 1240px;
-            --r: 18px;
-            --shadow: 0 18px 55px rgba(13, 35, 65, .10)
-        }
-
-        * {
-            box-sizing: border-box
-        }
-
-        html {
-            scroll-behavior: smooth
-        }
-
-        body {
-            margin: 0;
-            font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            color: var(--ink);
-            background: #fff;
-            line-height: 1.6
-        }
-
-        a {
-            color: inherit
-        }
-
-        .top {
-            height: 5px;
-            background: linear-gradient(90deg, var(--blue), var(--cyan))
-        }
-
-        .container {
-            max-width: var(--max);
-            margin: auto;
-            padding: 0 28px
-        }
-
-        nav {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: rgba(255, 255, 255, .96);
-            backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--line)
-        }
-
-        .navin {
-            height: 70px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 20px
-        }
-
-        .brand {
-            text-decoration: none;
-            font-weight: 900;
-            letter-spacing: -.04em
-        }
-
-        .brand span {
-            color: var(--blue)
-        }
-
-        .navlinks {
-            display: flex;
-            gap: 18px;
-            font-size: 13px;
-            color: #475467
-        }
-
-        .navlinks a {
-            text-decoration: none
-        }
-
-        .navlinks a:hover {
-            color: var(--blue)
-        }
-
-        .hero {
-            padding: 88px 0 72px;
-            background: radial-gradient(circle at 85% 15%, rgba(22, 86, 166, .15), transparent 32%), linear-gradient(180deg, #f4f9ff, #fff 82%);
-            border-bottom: 1px solid var(--line)
-        }
-
-        .eyebrow, .kicker {
-            color: var(--blue);
-            font-size: 11px;
-            font-weight: 900;
-            letter-spacing: .15em;
-            text-transform: uppercase
-        }
-
-        .eyebrow:before {
-            content: "";
-            display: inline-block;
-            width: 27px;
-            height: 2px;
-            background: var(--cyan);
-            vertical-align: middle;
-            margin-right: 9px
-        }
-
-        h1 {
-            font-size: clamp(46px, 6.8vw, 84px);
-            line-height: .95;
-            letter-spacing: -.065em;
-            max-width: 1100px;
-            margin: 18px 0 25px
-        }
-
-        h1 em {
-            font-style: normal;
-            color: var(--blue)
-        }
-
-        h2 {
-            font-size: 38px;
-            line-height: 1.08;
-            letter-spacing: -.045em;
-            margin: 7px 0 0
-        }
-
-        h3 {
-            line-height: 1.2
-        }
-
-        .lead {
-            max-width: 900px;
-            font-size: 20px;
-            color: #475467
-        }
-
-        .meta, .actions, .tags {
-            display: flex;
-            gap: 8px;
-            flex-wrap: wrap
-        }
-
-        .meta {
-            margin: 26px 0
-        }
-
-        .pill {
-            border: 1px solid var(--line);
-            background: #fff;
-            border-radius: 999px;
-            padding: 7px 12px;
-            font-size: 12px;
-            color: #667085
-        }
-
-        .actions {
-            margin-top: 26px
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 12px 17px;
-            border-radius: 10px;
-            border: 1px solid var(--blue);
-            font-size: 14px;
-            font-weight: 850;
-            text-decoration: none
-        }
-
-        .primary {
-            background: var(--blue);
-            color: #fff
-        }
-
-        .secondary {
-            background: #fff;
-            color: var(--blue)
-        }
-
-        section {
-            padding: 76px 0
-        }
-
-        .dark {
-            background: var(--navy);
-            color: #fff
-        }
-
-        .soft {
-            background: var(--paper)
-        }
-
-        .sectionhead {
-            display: flex;
-            justify-content: space-between;
-            align-items: end;
-            gap: 35px;
-            margin-bottom: 30px
-        }
-
-        .sectionhead p {
-            max-width: 560px;
-            color: var(--muted);
-            margin: 0
-        }
-
-        .dark .sectionhead p {
-            color: #b9c6d7
-        }
-
-        .statement {
-            font-size: 29px;
-            line-height: 1.3;
-            max-width: 980px;
-            color: #dce7f5;
-            margin: 22px 0 0
-        }
-
-        .statement strong {
-            color: #fff
-        }
-
-        .cards {
-            display: grid;
-            grid-template-columns:repeat(4, 1fr);
-            gap: 14px
-        }
-
-        .card, .panel, .figure {
-            border: 1px solid var(--line);
-            border-radius: var(--r);
-            background: #fff;
-            padding: 23px
-        }
-
-        .shadow {
-            box-shadow: var(--shadow)
-        }
-
-        .number {
-            font-size: 34px;
-            font-weight: 900;
-            letter-spacing: -.05em;
-            color: var(--blue)
-        }
-
-        .small, .legend {
-            font-size: 12px;
-            color: var(--muted)
-        }
-
-        .card h3 {
-            font-size: 15px;
-            margin: 13px 0 0
-        }
-
-        .twocol {
-            display: grid;
-            grid-template-columns:1fr 1fr;
-            gap: 22px
-        }
-
-        .three {
-            display: grid;
-            grid-template-columns:repeat(3, 1fr);
-            gap: 15px
-        }
-
-        .quote {
-            border-left: 4px solid var(--blue);
-            padding: 17px 20px;
-            background: #f5f8fd;
-            border-radius: 0 12px 12px 0;
-            font-size: 19px
-        }
-
-        .prose {
-            max-width: 930px;
-            font-size: 16px
-        }
-
-        .prose h2 {
-            margin-top: 55px
-        }
-
-        .prose p {
-            margin: 14px 0
-        }
-
-        .prose li {
-            margin: 7px 0
-        }
-
-        .figure {
-            padding: 14px;
-            overflow: hidden
-        }
-
-        .figure img {
-            display: block;
-            width: 100%;
-            height: auto;
-            border-radius: 11px
-        }
-
-        .caption {
-            font-size: 12px;
-            color: var(--muted);
-            padding: 9px 3px 0
-        }
-
-        .gridfig {
-            display: grid;
-            grid-template-columns:repeat(2, 1fr);
-            gap: 18px
-        }
-
-        .chart {
-            display: grid;
-            gap: 12px;
-            margin-top: 18px
-        }
-
-        .row {
-            display: grid;
-            grid-template-columns:200px 1fr 72px;
-            gap: 12px;
-            align-items: center;
-            font-size: 13px
-        }
-
-        .track {
-            height: 11px;
-            background: #edf1f6;
-            border-radius: 20px;
-            overflow: hidden
-        }
-
-        .fill {
-            height: 100%;
-            background: linear-gradient(90deg, var(--blue), var(--cyan));
-            border-radius: 20px
-        }
-
-        .row b {
-            text-align: right
-        }
-
-        .bar2 {
-            height: 9px;
-            background: #eef2f6;
-            border-radius: 20px;
-            overflow: hidden
-        }
-
-        .bar2 span {
-            display: block;
-            height: 100%;
-            background: var(--blue)
-        }
-
-        .tablewrap {
-            overflow: auto;
-            border: 1px solid var(--line);
-            border-radius: 16px;
-            background: #fff;
-            box-shadow: var(--shadow)
-        }
-
-        table {
-            border-collapse: collapse;
-            width: 100%;
-            min-width: 980px;
-            font-size: 13px
-        }
-
-        th, td {
-            padding: 13px 12px;
-            border-bottom: 1px solid var(--line);
-            text-align: left;
-            white-space: nowrap
-        }
-
-        th {
-            background: #f4f7fa;
-            color: #344054;
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: .05em;
-            position: sticky;
-            top: 0;
-            z-index: 2
-        }
-
-        tbody tr:hover {
-            background: #f8fbff
-        }
-
-        .rank {
-            font-weight: 900;
-            color: var(--blue)
-        }
-
-        .source-note {
-            font-size: 11px;
-            color: var(--muted);
-            margin-top: 10px
-        }
-
-        .controls {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
-            margin: 15px 0
-        }
-
-        .controls input, .controls select {
-            border: 1px solid var(--line);
-            border-radius: 9px;
-            padding: 10px 12px;
-            font: inherit;
-            background: #fff
-        }
-
-        .score {
-            font-weight: 850
-        }
-
-        .timeline {
-            position: relative;
-            display: grid;
-            grid-template-columns:repeat(5, 1fr);
-            gap: 10px;
-            margin-top: 28px
-        }
-
-        .timeline:before {
-            content: "";
-            position: absolute;
-            left: 5%;
-            right: 5%;
-            top: 20px;
-            height: 2px;
-            background: #cbd5e1
-        }
-
-        .time {
-            position: relative;
-            padding-top: 42px
-        }
-
-        .dot {
-            position: absolute;
-            top: 14px;
-            left: 0;
-            width: 13px;
-            height: 13px;
-            border-radius: 50%;
-            background: var(--blue);
-            border: 3px solid #fff;
-            box-shadow: 0 0 0 1px var(--blue)
-        }
-
-        .time h3 {
-            font-size: 15px;
-            margin: 8px 0
-        }
-
-        .time p {
-            font-size: 12px;
-            color: var(--muted);
-            margin: 0
-        }
-
-        .explorer {
-            display: grid;
-            grid-template-columns:260px 1fr;
-            gap: 18px
-        }
-
-        .tabs {
-            display: grid;
-            gap: 7px
-        }
-
-        .tab {
-            border: 1px solid #2a3b53;
-            background: #101f33;
-            color: #dce6f5;
-            border-radius: 10px;
-            padding: 11px 13px;
-            text-align: left;
-            font-weight: 750;
-            font-size: 13px;
-            cursor: pointer
-        }
-
-        .tab.active {
-            background: #173d76;
-            border-color: #2f68ae;
-            color: #fff
-        }
-
-        .profile {
-            border: 1px solid #2a3951;
-            border-radius: 18px;
-            background: #101f33;
-            padding: 25px
-        }
-
-        .profile h3 {
-            margin: 0;
-            font-size: 24px
-        }
-
-        .profile .desc {
-            color: #b9c6d7;
-            font-size: 14px
-        }
-
-        .profile h4 {
-            margin-bottom: 5px
-        }
-
-        .tag {
-            padding: 6px 9px;
-            border-radius: 7px;
-            background: #edf4ff;
-            color: var(--blue);
-            font-size: 11px;
-            font-weight: 850
-        }
-
-        .method {
-            display: grid;
-            grid-template-columns:repeat(4, 1fr);
-            gap: 13px
-        }
-
-        .method .card {
-            min-height: 155px
-        }
-
-        .badge {
-            display: inline-block;
-            padding: 5px 8px;
-            border-radius: 7px;
-            font-size: 10px;
-            font-weight: 900;
-            text-transform: uppercase;
-            letter-spacing: .06em;
-            background: #eef5ff;
-            color: var(--blue)
-        }
-
-        .badge.green {
-            background: #edf9f5;
-            color: #16745c
-        }
-
-        .badge.gold {
-            background: #fff7e8;
-            color: #9b6500
-        }
-
-        .badge.gray {
-            background: #f0f2f5;
-            color: #475467
-        }
-
-        .audit {
-            background: #fff8eb;
-            border: 1px solid #f0d8a3;
-            border-radius: 14px;
-            padding: 16px;
-            color: #694c00
-        }
-
-        footer {
-            background: #071321;
-            color: #aeb9ca;
-            padding: 42px 0
-        }
-
-        .foot {
-            display: flex;
-            justify-content: space-between;
-            gap: 30px
-        }
-
-        .foot b {
-            color: #fff
-        }
-
-        .foot p {
-            font-size: 12px;
-            max-width: 720px;
-            margin: 0
-        }
-
-        .links {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap
-        }
-
-        .links a {
-            color: #dce6f5;
-            text-decoration: none;
-            font-size: 12px
-        }
-
-        @media (max-width: 950px) {
-            .navlinks {
-                display: none
-            }
-
-            .cards, .method {
-                grid-template-columns:1fr 1fr
-            }
-
-            .twocol, .three, .gridfig {
-                grid-template-columns:1fr
-            }
-
-            .explorer {
-                grid-template-columns:1fr
-            }
-
-            .timeline {
-                grid-template-columns:1fr 1fr
-            }
-
-            .timeline:before {
-                display: none
-            }
-
-            .sectionhead {
-                display: block
-            }
-
-            .sectionhead p {
-                margin-top: 14px
-            }
-        }
-
-        @media (max-width: 600px) {
-            .container {
-                padding: 0 18px
-            }
-
-            .hero {
-                padding: 62px 0
-            }
-
-            .cards, .method {
-                grid-template-columns:1fr
-            }
-
-            h2 {
-                font-size: 31px
-            }
-
-            .statement {
-                font-size: 22px
-            }
-
-            .lead {
-                font-size: 17px
-            }
-
-            .row {
-                grid-template-columns:130px 1fr 54px
-            }
-
-            section {
-                padding: 55px 0
-            }
-
-            .foot {
-                display: block
-            }
-
-            .foot p {
-                margin-top: 16px
-            }
-        }
-
-    </style>
-    <title>Referencias | Ingeniería & Futuro del Trabajo</title></head>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <title>Fuentes · Ingeniería & Futuro del Trabajo — México 2026–2030</title>
+    <link rel="stylesheet" href="assets/css/ensayo.css">
+    <link rel="alternate" hreflang="en" href="en/references.html">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <script defer src="assets/js/navigation.js"></script>
+</head>
 <body>
-<div class="top"></div>
-<nav>
-    <div class="container navin">
-        <a class="brand" href="index.html" aria-label="Ir al inicio">Ingeniería <span>&amp;</span> Futuro del Trabajo</a>
-        <div class="navlinks" aria-label="Navegación principal">
-            <a href="index.html">Inicio</a>
-            <a href="research.html">Investigación</a>
-            <a href="data.html">Datos</a>
-            <a href="engineer2030.html">Ingeniero 2030</a>
-            <a href="research.html#demanda">Demanda</a>
-            <a href="research.html#competencias">Competencias</a>
-            <a href="methodology.html">Metodología</a>
-            <a href="./references.html">Fuentes</a>
+<header>
+    <div class="top"></div>
+    <nav>
+        <div class="container navin">
+            <a class="brand" href="index.html">Ingeniería <span>&amp;</span> Futuro del Trabajo</a>
+            <div class="nav-tools">
+                <a class="language" href="en/references.html" lang="en" hreflang="en" aria-label="English">EN</a>
+                <button hidden class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-links">Menú</button>
+            </div>
+            <div class="navlinks" id="site-links"><a href="index.html">Inicio</a><a href="research.html">Evidencia</a><a
+                    href="engineer2030.html">Proyecciones</a><a href="dashboard.html">Resultados</a><a href="data.html">Simulador</a><a
+                    href="methodology.html">Método</a><a href="references.html" aria-current="page">Fuentes</a><a
+                    href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf" target="_blank" rel="noopener">PDF ↗</a>
+            </div>
         </div>
-    </div>
-</nav>
-<header class="hero">
-    <div class="container">
-        <div class="eyebrow">Fuentes · Referencias</div>
-        <h1>Fuentes de la investigación</h1>
-        <p class="lead">Referencias en formato cercano a APA 7, con acceso directo a las fuentes utilizadas en el
-            documento original.</p></div>
+    </nav>
 </header>
-<section>
-    <div class="container prose"><h2>IMCO</h2>
-        <ul>
-            <li>Instituto Mexicano para la Competitividad. (2026, 25 de agosto). <em>Compara carreras 2026</em>. <a
-                    href="https://imco.org.mx/compara-carreras-2026/" target="_blank" rel="noopener">Fuente oficial</a>
-            </li>
-            <li>Instituto Mexicano para la Competitividad. (2026). <em>Ingeniería industrial</em>. Compara Carreras. <a
-                    href="https://comparacarreras.imco.org.mx/ingeniería_industrial/" target="_blank" rel="noopener">Ficha
-                oficial</a></li>
-            <li>Instituto Mexicano para la Competitividad. (2026, 10 de agosto). <em>Tendencias educativas y del
-                empleo</em>. <a href="https://imco.org.mx/tendencias-educativas-y-del-empleo/" target="_blank"
-                                rel="noopener">Fuente oficial</a></li>
-            <li>Instituto Mexicano para la Competitividad. (2026). <em>Electrónica, automatización y aplicaciones de la
-                mecánica-eléctrica</em>. Compara Carreras. <a
-                    href="https://comparacarreras.imco.org.mx/electrónica_automatización_y_aplicaciones_de_la_mecánica-eléctrica/"
-                    target="_blank" rel="noopener">Ficha oficial</a></li>
-            <li>Instituto Mexicano para la Competitividad. (2026). <em>Tecnología para la protección del medio
-                ambiente</em>. Compara Carreras. <a
-                    href="https://comparacarreras.imco.org.mx/tecnología_para_la_protección_del_medio_ambiente/"
-                    target="_blank" rel="noopener">Ficha oficial</a></li>
-        </ul>
-        <h2>World Economic Forum</h2>
-        <ul>
-            <li>Leopold, T. (2025, January 8). <em>Future of Jobs Report 2025: The jobs of the future – and the skills
-                you need to get them</em>. World Economic Forum. <a
-                    href="https://www.weforum.org/stories/jobs-and-the-future-of-work/future-of-jobs-report-2025-jobs-of-the-future-and-the-skills-you-need-to-get-them/"
-                    target="_blank" rel="noopener">Artículo</a></li>
-            <li>World Economic Forum. (2025). <em>The Future of Jobs Report 2025</em>. <a
-                    href="https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf" target="_blank"
-                    rel="noopener">Reporte PDF</a></li>
-            <li>World Economic Forum. (2025, January 7). <em>Future of Jobs Report 2025: 78 million new job
-                opportunities by 2030 but urgent upskilling needed to prepare workforces</em>. <a
-                    href="https://www.weforum.org/press/2025/01/future-of-jobs-report-2025-78-million-new-job-opportunities-by-2030-but-urgent-upskilling-needed-to-prepare-workforces/"
-                    target="_blank" rel="noopener">Comunicado</a></li>
-            <li>World Economic Forum. (2025). <em>3. Skills outlook. The Future of Jobs Report 2025</em>. <a
-                    href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/3-skills-outlook/"
-                    target="_blank" rel="noopener">Skills outlook</a></li>
-            <li>World Economic Forum. (2025). <em>2. Jobs outlook. The Future of Jobs Report 2025</em>. <a
-                    href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/2-jobs-outlook/"
-                    target="_blank" rel="noopener">Jobs outlook</a></li>
-            <li>World Economic Forum. (2025). <em>5. Region, economy and industry insights. The Future of Jobs Report
-                2025</em>. <a
-                    href="https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/5-region-economy-and-industry-insights/"
-                    target="_blank" rel="noopener">Region, economy and industry insights</a></li>
-        </ul>
-        <h2>PwC México</h2>
-        <ul>
-            <li>PwC México. (2026, June 30). <em>La inteligencia artificial está transformando el empleo en México y
-                acelerando la evolución de habilidades: Barómetro de la IA en el mundo laboral 2026 de PwC, edición
-                México</em>. <a href="https://www.pwc.com/mx/es/prensa/barometro-ia-edicion-mexico-2026.html"
-                                target="_blank" rel="noopener">Fuente oficial</a></li>
-        </ul>
-        <h2>U.S. Bureau of Labor Statistics</h2>
-        <ul>
-            <li>Rieley, M. J., &amp; Colato, J. (2026, January 8). <em>Industry and occupational employment projections
-                overview and highlights, 2024–34</em>. Monthly Labor Review. <a
-                    href="https://www.bls.gov/opub/mlr/2026/article/industry-and-occupational-employment-projections-overview.htm"
-                    target="_blank" rel="noopener">Fuente oficial</a></li>
-            <li>U.S. Bureau of Labor Statistics. (2026, August 27). <em>Employment by major occupational group</em>. <a
-                    href="https://www.bls.gov/emp/tables/emp-by-major-occupational-group.htm" target="_blank"
-                    rel="noopener">Tabla oficial</a></li>
-            <li>U.S. Bureau of Labor Statistics. (2026, March 4). <em>Force, mass, mechanisms, and vectors: Employment
-                projections and wages in engineering</em>. <a
-                    href="https://www.bls.gov/opub/ted/2026/force-mass-mechanisms-and-vectors-employment-projections-and-wages-in-engineering.htm"
-                    target="_blank" rel="noopener">Fuente oficial</a></li>
-            <li>U.S. Bureau of Labor Statistics. (2026, August 27). <em>Architecture and engineering occupations</em>.
-                <a href="https://www.bls.gov/ooh/architecture-and-engineering/home.htm" target="_blank" rel="noopener">Occupational
-                    Outlook Handbook</a></li>
-        </ul>
-        <h2>Data México</h2>
-        <ul>
-            <li>Secretaría de Economía. (s. f.). <em>Ingenieros industriales</em>. Data México. <a
-                    href="https://economia.gob.mx/datamexico/es/profile/occupation/ingenieros-industriales"
-                    target="_blank" rel="noopener">Fuente oficial</a></li>
-        </ul>
-        <h2>EL PAÍS México</h2>
-        <ul>
-            <li>González, S. (2026, August 27). <em>Comparador de carreras en México: cuáles son las profesiones mejores
-                y peores pagadas en 2026</em>. EL PAÍS México. <a
-                    href="https://elpais.com/mexico/2026-08-27/comparador-de-carreras-en-mexico-cuales-son-las-profesiones-mejores-y-peores-pagadas-en-2026.html"
-                    target="_blank" rel="noopener">Artículo</a></li>
-        </ul>
-        <div class="audit"><strong>Nota editorial:</strong> las referencias reproducen las fuentes consignadas en el
-            documento de investigación. Antes de una publicación académica formal, conviene hacer una última
-            verificación de fecha, autor, título y URL de cada referencia.
+<main>
+    <section class="dark">
+        <div class="container">
+            <div class="kicker">Créditos y bibliografía</div>
+            <h1 class="essay-title">Fuentes de la investigación</h1>
+            <p class="statement">Investigación, cálculos y escenarios de Sidhartha Manríquez González. Cada gráfica
+                enlaza a la página del documento donde se presentan los datos y su contexto.</p></div>
+    </section>
+    <section class="">
+        <div class="container">
+            <div class="kicker">Bibliografía</div>
+            <h2 class="essay-title">Publicaciones, datos y documentos originales</h2>
+            <a class="btn primary" href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=193">Ver bibliografía en
+                PDF →</a>
+            <ol class="sources">
+                <li>Acemoglu, D., &amp; Restrepo, P. (2019). Automation and new tasks: How technology displaces and
+                    reinstates labor. Journal of Economic Perspectives, 33(2), 3–30.
+                </li>
+                <li>Amazon Web Services. (2024). New Amazon Q Developer capabilities accelerate large-scale
+                    transformations of legacy workloads. <a
+                            href="https://press.aboutamazon.com/2024/12/new-amazon-q-developer-capabilities-accelerate-large-scale-transformations-of-legacy-workloads">press.aboutamazon.com
+                        ↗</a></li>
+                <li>Aristegui Noticias. (2026, noviembre). La última cátedra de Jacobo Dayán. Consultar publicación. <a
+                        href="https://aristeguinoticias.com/1911/mexico/la-ultima-catedra-de-jacobo-dayan/">aristeguinoticias.com
+                    ↗</a></li>
+                <li>Asociación de Emprendedores de México. (2026). Radiografía del emprendimiento en México 2026:
+                    Informe de resultados. <a
+                            href="https://asem.mx/wp-content/uploads/2026/11/Informe_REM_2026_final_11.pdf">asem.mx
+                        ↗</a></li>
+                <li>Asociación de Emprendedores de México. (2026). Radiografía del emprendimiento en México 2026:
+                    Informe de resultados.
+                </li>
+                <li>Autor, D. H., Levy, F., &amp; Murnane, R. J. (2003). The skill content of recent technological
+                    change: An empirical exploration. The Quarterly Journal of Economics, 118(4), 1279–1333.
+                </li>
+                <li>Acemoglu, D., &amp; Restrepo, P. (2018). Artificial intelligence, automation, and work. NBER Working
+                    Paper 24196. Documento de investigación.
+                </li>
+                <li>AWS. (2024). Amazon Q Developer just reached a $260 million milestone. <a
+                        href="https://aws.amazon.com/es/blogs/devops/amazon-q-developer-just-reached-a-260-million-dollar-milestone/">aws.amazon.com
+                    ↗</a></li>
+                <li>Banco de México. (2026). Reporte sobre las economías regionales, abril–junio 2026. <a
+                        href="https://www.banxico.org.mx/publicaciones-y-prensa/reportes-sobre-las-economias-regionales/reportes-economias-regionales.html">www.banxico.org.mx
+                    ↗</a></li>
+                <li>Bastani, H., Bastani, O., Sungu, A., Ge, H., Kurucu, Ö., &amp; Mushi, R. (2025). Generative AI
+                    without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the
+                    National Academy of Sciences, 122(26), e2422633122. <a
+                            href="https://doi.org/10.1073/pnas.2422633122">doi.org ↗</a></li>
+                <li>BBC News Mundo. (2026, 29 de julio). El escándalo por los buenos resultados en las pruebas de
+                    admisión de la UNAM, la universidad más grande de América Latina. Consultar publicación.
+                </li>
+                <li>Becker, J., et al. (2025). Measuring the impact of early-2025 AI on experienced open-source
+                    developer productivity. METR. Estudio de productividad.
+                </li>
+                <li>Blouin, J., Zhou, F., &amp; Zhu, C. X. (2026). The labor consequences of R&amp;D tax capitalization
+                    [Documento de trabajo]. The Wharton School, University of Pennsylvania. <a
+                            href="https://doi.org/10.2139/ssrn.5779122">doi.org ↗</a></li>
+                <li>ByLiem. (s. f.). Layoffs tracker [Base de datos dinámica basada en Layoffs.fyi]. Recuperado el 4 de
+                    diciembre de 2026, de <a href="https://byliem.com/en/layoffs">byliem.com ↗</a></li>
+                <li>Brynjolfsson, E., Li, D., &amp; Raymond, L. R. (2025). Generative AI at work. The Quarterly Journal
+                    of Economics, 140(2), 889–942. <a href="https://doi.org/10.1093/qje/qjae044">doi.org ↗</a></li>
+                <li>Brynjolfsson, E., Chandar, B., &amp; Chen, R. (2025, revisión de agosto de 2026). Canaries in the
+                    coal mine? Six facts about the recent employment effects of artificial intelligence. Stanford
+                    Digital Economy Lab. Investigación revisada.
+                </li>
+                <li>Bureau of Labor Statistics. (2026). Occupational Employment and Wages, May 2025. <a
+                        href="https://www.bls.gov/news.release/archives/ocwage_05152026.htm">www.bls.gov ↗</a></li>
+                <li>Challenger, Gray &amp; Christmas. (2026, 3 de diciembre). Challenger report: November 2026 job cut
+                    plans rise 71%. <a
+                            href="https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/">www.challengergray.com
+                        ↗</a></li>
+                <li>Cui, K. Z., Demirer, M., Jaffe, S., Musolff, L., Peng, S., &amp; Salz, T. (2026). The effects of
+                    generative AI on high-skilled work: Evidence from three field experiments with software developers.
+                    Management Science. Publicación académica. <a
+                            href="https://pubsonline.informs.org/doi/10.1287/mnsc.2025.00535">pubsonline.informs.org
+                        ↗</a></li>
+                <li>CodersLink. (2026). Mexico Engineering Talent Report 2026. <a
+                        href="https://coderslink.com/employers/mexico-engineering-talent">coderslink.com ↗</a></li>
+                <li>Cowx, M., Lester, R., &amp; Nessa, M. (2025, 7 de marzo). The consequences of limiting the tax
+                    deductibility of R&amp;D]. <a href="https://wpcarey.asu.edu/sites/default/files/2025-03/Cowx.pdf">wpcarey.asu.edu
+                        ↗</a></li>
+                <li>Cowx, M., Lester, R., &amp; Nessa, M. (2026). The consequences of limiting the tax deductibility of
+                    R&amp;D SSRN. <a href="https://ssrn.com/abstract=4998845">ssrn.com ↗</a></li>
+                <li>Culbertson, D. (2026, 12 de noviembre). 2026 Q3 US tech labor market update. Indeed Hiring Lab.
+                    Informe del mercado laboral.
+                </li>
+                <li>Data México. (2026). Desarrolladores y analistas de software y multimedia, ENOE, ocupación 2271.
+                    Consulta y API de datos. <a href="https://www.economia.gob.mx/datamexico/files/tesseract.pdf">www.economia.gob.mx
+                        ↗</a> <a
+                            href="https://www.economia.gob.mx/datamexico/es/profile/occupation/desarrolladores-y-analistas-de-software-y-multimedia">www.economia.gob.mx
+                        ↗</a></li>
+                <li>Deng, X., Da, J., Pan, E., He, Y. Y., Ide, C., Garg, K., Lauffer, N., Park, A., Rane, C., Sampath,
+                    K., Krishnan, M., Kundurthy, S. R., Hendryx, S. M., Wang, Z., Zhang, C. B. C., Jacobson, N., Liu,
+                    B., &amp; Kenstler, B. (2026). SWE-Bench Pro: Can AI agents solve long-horizon software engineering
+                    tasks? Proceedings of Machine Learning Research, 306, 23917–23934. <a
+                            href="https://proceedings.mlr.press/v306/deng26f.html">proceedings.mlr.press ↗</a></li>
+                <li>El Universal. (2026). IA acelera recortes en grandes empresas: Suman más de 100 mil en un año. <a
+                        href="https://www.eluniversal.com.mx/cartera/ia-acelera-recortes-en-grandes-empresas-suman-mas-de-100-mil-en-un-ano/">www.eluniversal.com.mx
+                    ↗</a></li>
+                <li>Goel, V. (2026, 17 de julio). Indian IT firms revive hiring, but AI talent shortage slows rebound.
+                    Business Standard. <a
+                            href="https://www.business-standard.com/industry/news/indian-it-firms-revive-hiring-but-ai-talent-shortage-slows-rebound-126071700416_1.html">www.business-standard.com
+                        ↗</a></li>
+                <li>He, H., Agarwal, S., Denisov-Blanch, Y., Azaletskiy, P., Koyejo, S., &amp; Vasilescu, B. (2026). AI
+                    writes faster than humans can review: A longitudinal study of an enterprise 2x mandate. Microsoft
+                    Research. Estudio longitudinal. <a href="https://arxiv.org/abs/2607.01904">arxiv.org ↗</a></li>
+                <li>Humlum, A., &amp; Vestergaard, E. (2025). Still waters, rapid currents: Early labor market
+                    transformation under generative AI (NBER Working Paper No. 33777; revisión de marzo de 2026).
+                    National Bureau of Economic Research. <a href="https://doi.org/10.3386/w33777">doi.org ↗</a></li>
+                <li>HCLTech. (2026). Mexico. <a href="https://www.hcltech.com/en-us/videos/mexico">www.hcltech.com ↗</a>
+                </li>
+                <li>International Labour Organization. (2025). Generative AI and jobs: A refined global index of
+                    occupational exposure.
+                </li>
+                <li>International Labour Organization. (2025). Generative AI and jobs: A refined global index of
+                    occupational exposure.
+                </li>
+                <li>Instituto Mexicano para la Competitividad. (2026). Compara Carreras: Desarrollo de software.
+                    Indicadores de México
+                </li>
+                <li>Instituto Nacional de Estadística y Geografía. (s. f.). Encuesta Nacional de Ocupación y Empleo
+                    (ENOE): metodología y microdatos. Fuente oficial.
+                </li>
+                <li>Instituto Mexicano del Seguro Social. (s. f.). Guía del usuario de datos abiertos de asegurados.
+                    Consultar guía.
+                </li>
+                <li>Instituto Nacional de Estadística y Geografía. (2024). Encuesta Anual de Servicios Privados no
+                    Financieros. EASPNF. Síntesis metodológica. Serie 2018. <a
+                            href="https://www.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/889463921219.pdf">www.inegi.org.mx
+                        ↗</a></li>
+                <li>Instituto Nacional de Estadística y Geografía. (2026). Encuesta Nacional de Ocupación y Empleo
+                    (ENOE), población de 15 años y más: microdatos, documentación y resultados. <a
+                            href="https://www.inegi.org.mx/programas/enoe/15ymas/">www.inegi.org.mx ↗</a></li>
+                <li>Instituto Nacional de Estadística y Geografía. (2023). Estructura del SCIAN México 2023. <a
+                        href="https://www.inegi.org.mx/contenidos/app/scian/estructura2023.pdf">www.inegi.org.mx ↗</a>
+                </li>
+                <li>Instituto Nacional de Estadística y Geografía. (2020). Sistema Nacional de Clasificación de
+                    Ocupaciones 2019. SINCO. <a
+                            href="https://internet.contenidos.inegi.org.mx/contenidos/productos/prod_serv/contenidos/espanol/bvinegi/productos/nueva_estruc/702825198411.pdf">internet.contenidos.inegi.org.mx
+                        ↗</a></li>
+                <li>Instituto Nacional de Estadística y Geografía. (2026). Encuesta Nacional de Ocupación y Empleo:
+                    Tercer trimestre de 2026. <a href="https://www.inegi.org.mx/programas/enoe/15ymas/">www.inegi.org.mx
+                        ↗</a></li>
+                <li>Instituto Mexicano para la Competitividad. (s. f.). Compara Carreras: Desarrollo de software. <a
+                        href="https://comparacarreras.imco.org.mx/desarrollo_de_software/">comparacarreras.imco.org.mx
+                    ↗</a></li>
+                <li>Instituto Nacional de Estadística y Geografía. (2026, 7 de diciembre). Registro Administrativo de la
+                    Industria Automotriz de Vehículos Ligeros (Boletín 787/26). <a
+                            href="https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/rm_raiavl/rm_raiavl2026_12.pdf">www.inegi.org.mx
+                        ↗</a></li>
+                <li>Internal Revenue Service. (2025). Revenue Procedure 2025-28. Internal Revenue Bulletin 2025-38. <a
+                        href="https://www.irs.gov/irb/2025-38_IRB">www.irs.gov ↗</a></li>
+                <li>Indeed Hiring Lab. (s. f.). Indeed Data Frequently Asked Questions. Consultar documentación.</li>
+                <li>Internal Revenue Code, 26 U.S.C. § 174. <a href="https://www.law.cornell.edu/uscode/text/26/174">www.law.cornell.edu
+                    ↗</a></li>
+                <li>Internal Revenue Code, 26 U.S.C. § 174A. <a href="https://uscode.house.gov/us/usc/t26/s174A/">uscode.house.gov
+                    ↗</a></li>
+                <li>Internal Revenue Service. (2026). Internal Revenue Bulletin: 2026-15. <a
+                        href="https://www.irs.gov/irb/2026-15_IRB">www.irs.gov ↗</a></li>
+                <li>Kuhn, T. S. (1962). The structure of scientific revolutions. University of Chicago Press.</li>
+                <li>Martínez Chacón, M. (2026, 19 de noviembre). La última cátedra de Jacobo Dayán. Aristegui Noticias.
+                    <a href="https://aristeguinoticias.com/1911/mexico/la-ultima-catedra-de-jacobo-dayan/">aristeguinoticias.com
+                        ↗</a></li>
+                <li>METR. (2026). Task-completion time horizons of frontier AI models.</li>
+                <li>METR. (2026). Task-completion time horizons of frontier AI models. Consultar metodología.</li>
+                <li>METR. (2026, 20 de noviembre). AI R&amp;D-relevant model capabilities are improving rapidly and are
+                    getting harder to measure. Actualización de capacidades y límites de evaluación.
+                </li>
+                <li>METR. (2026). Task-completion time horizons of frontier AI models. Indicadores de autonomía.</li>
+                <li>METR. (2026, 20 de noviembre). AI R&amp;D-relevant model capabilities are improving rapidly and are
+                    getting harder to measure. <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">metr.org
+                        ↗</a></li>
+                <li>METR. (2026). Figure 10 data: TH1.1 + TH2 time-horizon model estimates. <a
+                        href="https://metr.org/assets/images/q4-2026-capability-update/cad6b5d98261f80c.json">metr.org
+                    ↗</a></li>
+                <li>METR. (2025). Measuring the Impact of Early-2025 AI on Experienced Open- Source Developer
+                    Productivity. <a href="https://arxiv.org/abs/2507.09089">arxiv.org ↗</a></li>
+                <li>Novella, R., Freund, R., &amp; Rosas-Shady, D. (2026). Digital skills for better jobs: Experimental
+                    evidence from a bootcamp training program in Peru. Journal of Development Economics, 182, Article
+                    103838. <a href="https://doi.org/10.1016/j.jdeveco.2026.103838">doi.org ↗</a></li>
+                <li>Organisation for Economic Co-operation and Development. (2026). The OECD AI exposure measure:
+                    Mapping the OECD AI Capability Indicators to occupations.
+                </li>
+                <li>One Big Beautiful Bill Act, Pub. L. No. 119-21 (2025). <a
+                        href="https://www.congress.gov/bill/119th-congress/house-bill/1">www.congress.gov ↗</a></li>
+                <li>Peng, S., Kalliamvakou, E., Cihon, P., &amp; Demirer, M. (2023). The impact of AI on developer
+                    productivity: Evidence from GitHub Copilot. arXiv. Estudio original. <a
+                            href="https://arxiv.org/abs/2302.06590">arxiv.org ↗</a></li>
+                <li>PwC. (2026). 2026 global AI jobs barometer. <a
+                        href="https://www.pwc.com/gx/en/1/services/ai/ai-jobs-barometer.html">www.pwc.com ↗</a></li>
+                <li>Raymond, L., &amp; Dillon, E. (2026). AI-assisted programming and labor demand. MIT y Microsoft
+                    Research.
+                </li>
+                <li>Raymond, L., &amp; Dillon, E. (2026). AI-Assisted Programming and Labor Demand. Estudio de adopción
+                    y contratación <a href="https://arxiv.org/abs/2611.31083">arxiv.org ↗</a></li>
+                <li>Reuters. (2025, 2 de julio). Microsoft to cut about 4% of jobs amid hefty AI bets. <a
+                        href="https://www.reuters.com/business/world-at-work/microsoft-lay-off-many-9000-employees-seattle-times-reports-2025-07-02/">www.reuters.com
+                    ↗</a></li>
+                <li>Reuters. (2026, 11 de noviembre). Australian companies face ‘AI washing’ claims after wave of job
+                    cuts, offshoring. <a
+                            href="https://www.reuters.com/business/world-at-work/australian-companies-face-ai-washing-claims-after-wave-job-cuts-offshoring-2026-11-11/">www.reuters.com
+                        ↗</a></li>
+                <li>Schumpeter, J. A. (1942). Capitalism, socialism and democracy. Harper &amp; Brothers.</li>
+                <li>Schumpeter, J. A. (1911). Theorie der wirtschaftlichen Entwicklung.</li>
+                <li>Schrader, E. (2025, 11 de febrero). Harvard research: Fewer than 1 in 700 get hired without a
+                    college degree. Harvard Business School, Institute for Business in Global Society. <a
+                            href="https://www.hbs.edu/bigs/joseph-fuller-college-degree-gap">www.hbs.edu ↗</a></li>
+                <li>Tata Consultancy Services. (s. f.). Mexico strength. <a
+                        href="https://www.tcs.com/careers/mexico/articles/mexico-strength">www.tcs.com ↗</a></li>
+                <li>Tax Cuts and Jobs Act, Pub. L. No. 115-97 (2017). <a
+                        href="https://www.congress.gov/bill/115th-congress/house-bill/1">www.congress.gov ↗</a></li>
+                <li>Universidad Nacional Autónoma de México. (2026, 4 de septiembre). Recibe el Rector Lomelí informe
+                    final de la comisión para revisar el examen de ingreso a licenciatura 2026/2027-1. Boletín
+                    institucional.
+                </li>
+                <li>U.S. Bureau of Labor Statistics. (s. f.). Job Openings and Labor Turnover Survey: Data
+                    definitions.
+                </li>
+                <li>U.S. Bureau of Labor Statistics. (2026). Artificial intelligence, information technology, and
+                    employment, 2024–34.
+                </li>
+                <li>U.S. Bureau of Labor Statistics. (2026). Software Developers, Quality Assurance Analysts, and
+                    Testers. Occupational Outlook Handbook, proyecciones 2025– 2035. Proyección ocupacional actualizada.
+                </li>
+                <li>W Radio México. (2026, 1 de diciembre). Nuevas generaciones, nuevos códigos; la educación se debe
+                    reinventar, pero el nivel de debate de las autoridades no está a la altura: Jacobo Dayán. <a
+                            href="https://wradio.com.mx/2026/12/01/nuevas-generaciones-nuevos-codigos-la-educacion-se-debe-reinventar-pero-el-nivel-de-debate-de-las-autoridades-no-esta-a-la-altura-jacobo-dayan">wradio.com.mx
+                        ↗</a></li>
+                <li>Willis, M. (2026, 3 de marzo). Is software engineering cooked? Not yet. But maybe.</li>
+                <li>Wipro. (s. f.). Mexico. <a href="https://careers.wipro.com/go/Mexico/9626755/">careers.wipro.com
+                    ↗</a></li>
+                <li>World Bank. (2025). Labor market implications of AI adoption in South Asia. <a
+                        href="https://blogs.worldbank.org/en/endpovertyinsouthasia/labor-market-implications-of-ai-adoption-in-south-asia-in-five-c">blogs.worldbank.org
+                    ↗</a></li>
+                <li>Xia, C. S., Deng, Y., Dunn, S., &amp; Zhang, L. (2024). Agentless: Demystifying LLM- based software
+                    engineering agents [Preprint]. arXiv. <a href="https://arxiv.org/abs/2407.01489">arxiv.org ↗</a>
+                </li>
+            </ol>
         </div>
-    </div>
-</section>
+    </section>
+</main>
 <footer>
-    <div class="container foot">
-        <div><b>Ingeniería & Futuro del Trabajo</b>
-            <div>México · 2026–2030</div>
-        </div>
-        <p><strong>Fuentes y Referencias:</strong> <br>Bibliografía utilizada como sustento de la investigación.</p>
+    <div class="container">Investigación y análisis de <strong>Sidhartha Manríquez González</strong> · México, 2026–2030
+        <div class="links"><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf" target="_blank" rel="noopener">Leer
+            el PDF completo ↗</a><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf" download>Descargar PDF ·
+            7.7 MB</a><a href="references.html">Fuentes</a><a href="dashboard.html#conclusiones">Conclusiones</a></div>
     </div>
 </footer>
 </body>

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description"
+          content="Software engineering in Mexico, 2026–2030. How AI, productivity and reinvestment shape hiring and job opportunities.">
+    <meta name="author" content="Sidhartha Manríquez González">
+    <meta property="og:title" content="Engineering &amp; the Future of Work — Mexico 2026–2030">
+    <meta property="og:description"
+          content="Software engineering in Mexico, 2026–2030. How AI, productivity and reinvestment shape hiring and job opportunities.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="../assets/hero/hero.png">
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+    <title>Simulator · Engineering &amp; the Future of Work — Mexico 2026–2030</title>
+    <link rel="stylesheet" href="../assets/css/ensayo.css">
+    <link rel="alternate" hreflang="es" href="../data.html">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <script defer src="../assets/js/navigation.js"></script>
+</head>
+<body>
+<header>
+    <div class="top"></div>
+    <nav>
+        <div class="container navin">
+            <a class="brand" href="index.html">Engineering <span>&amp;</span> the Future of Work</a>
+            <div class="nav-tools">
+                <a class="language" href="../data.html" lang="es" hreflang="es" aria-label="Español">ES</a>
+                <button hidden class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-links">Menu</button>
+            </div>
+            <div class="navlinks" id="site-links"><a href="index.html">Home</a><a href="research.html">Evidence</a><a
+                    href="engineer2030.html">Projections</a><a href="dashboard.html">Results</a><a href="data.html"
+                                                                                                       aria-current="page">Simulator</a><a
+                    href="methodology.html">Methods</a><a href="references.html">Sources</a><a
+                    href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf" target="_blank" rel="noopener">PDF (ES) ↗</a>
+            </div>
+        </div>
+    </nav>
+</header>
+<main>
+    <section class="soft">
+        <div class="container">
+            <div class="kicker">Simulator · 2027–2030</div>
+            <h1 class="essay-title">Reinvestment and access to employment</h1>
+            <p>Adapted from the Excel model. Annual demand stays fixed, starting from 390,092 workers. Change the assumptions to estimate the spending needed to keep the number of people still looking for work stable.</p>
+            <form id="model">
+                <div class="params"><label>Graduates<input type="number" required min="0" max="100000000" step="any"
+                                                           value="21554"></label><label>Participation (%)<input
+                        type="number" required min="0" max="100" step="any" value="60"></label><label>Annual growth in graduates (%)<input type="number" required min="0" max="100" step="any" value="2"></label><label>Permanent exits (%)<input type="number" required min="0" max="100" step="any" value="2"></label><label>Total turnover (%)<input type="number" required min="0" max="100" step="any" value="15"></label><label>Initial job seekers awaiting placement<input type="number" required min="0" max="100000000" step="any"
+                                    value="10000"></label><label>Monthly pay (MXN)<input type="number" required
+                                                                                             min="0.01" max="100000000"
+                                                                                             step="any"
+                                                                                             value="24927"></label><label>Labor overhead (%)<input type="number" required min="0" max="100" step="any" value="30"></label><label>Staff share of spending (%)<input type="number" required min="0.01" max="100" step="any"
+                                          value="70"></label><label>Additionality (%)<input type="number" required
+                                                                                            min="0.01" max="100"
+                                                                                            step="any"
+                                                                                            value="100"></label></div>
+                <button class="btn primary" type="reset">Reset values</button>
+            </form>
+            <p role="status" id="status"></p>
+            <div class="tablewrap" tabindex="0">
+                <table>
+                    <thead>
+                    <tr>
+                        <th>Indicator</th>
+                        <th>2027</th>
+                        <th>2028</th>
+                        <th>2029</th>
+                        <th>2030</th>
+                    </tr>
+                    </thead>
+                    <tbody id="output"></tbody>
+                </table>
+            </div>
+            <p>Amounts are in millions of constant Mexican pesos. Totals use unrounded figures. Additionality is the share of spending that creates extra work.</p><a
+                href="engineer2030.html">View projections →</a>
+            <script src="../assets/js/model.js"></script>
+        </div>
+    </section>
+</main>
+<footer>
+    <div class="container">Research and analysis by <strong>Sidhartha Manríquez González</strong> · Mexico, 2026–2030
+        <div class="links"><a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf" target="_blank" rel="noopener">Read the full PDF in Spanish ↗</a><a href="../assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf" download>Download PDF (Spanish) · 7.7 MB</a><a href="references.html">Sources</a><a href="dashboard.html#conclusiones">Conclusions</a></div>
+    </div>
+</footer>
+</body>
+</html>

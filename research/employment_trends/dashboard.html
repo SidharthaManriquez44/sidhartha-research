@@ -3,860 +3,421 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content="Dashboard interactivo de indicadores laborales de ingeniería en México, 2026.">
-    <meta property="og:title" content="Dashboard | Ingeniería & Futuro del Trabajo">
+    <meta name="description"
+          content="Ingeniería de software en México, 2026–2030. Automatización, contratación y reinversión.">
+    <meta name="author" content="Sidhartha Manríquez González">
+    <meta property="og:title" content="Ingeniería & Futuro del Trabajo — México 2026–2030">
+    <meta property="og:description"
+          content="El efecto de la productividad sobre la demanda de trabajo en el desarrollo de software en México.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/hero/hero.png">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <style>
-        :root {
-            --ink: #071321;
-            --navy: #0b1b2e;
-            --blue: #1656a6;
-            --cyan: #0b9eb8;
-            --muted: #667085;
-            --line: #dfe5ec;
-            --paper: #f5f8fb;
-            --white: #fff;
-            --max: 1240px;
-            --r: 18px;
-            --shadow: 0 18px 55px rgba(13, 35, 65, .10)
-        }
-
-        * {
-            box-sizing: border-box
-        }
-
-        html {
-            scroll-behavior: smooth
-        }
-
-        body {
-            margin: 0;
-            font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            color: var(--ink);
-            background: #fff;
-            line-height: 1.6
-        }
-
-        a {
-            color: inherit
-        }
-
-        .top {
-            height: 5px;
-            background: linear-gradient(90deg, var(--blue), var(--cyan))
-        }
-
-        .container {
-            max-width: var(--max);
-            margin: auto;
-            padding: 0 28px
-        }
-
-        nav {
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            background: rgba(255, 255, 255, .96);
-            backdrop-filter: blur(14px);
-            border-bottom: 1px solid var(--line)
-        }
-
-        .navin {
-            height: 70px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 20px
-        }
-
-        .brand {
-            text-decoration: none;
-            font-weight: 900;
-            letter-spacing: -.04em
-        }
-
-        .brand span {
-            color: var(--blue)
-        }
-
-        .navlinks {
-            display: flex;
-            gap: 18px;
-            font-size: 13px;
-            color: #475467
-        }
-
-        .navlinks a {
-            text-decoration: none
-        }
-
-        .navlinks a:hover {
-            color: var(--blue)
-        }
-
-        .hero {
-            padding: 88px 0 72px;
-            background: radial-gradient(circle at 85% 15%, rgba(22, 86, 166, .15), transparent 32%), linear-gradient(180deg, #f4f9ff, #fff 82%);
-            border-bottom: 1px solid var(--line)
-        }
-
-        .eyebrow, .kicker {
-            color: var(--blue);
-            font-size: 11px;
-            font-weight: 900;
-            letter-spacing: .15em;
-            text-transform: uppercase
-        }
-
-        .eyebrow:before {
-            content: "";
-            display: inline-block;
-            width: 27px;
-            height: 2px;
-            background: var(--cyan);
-            vertical-align: middle;
-            margin-right: 9px
-        }
-
-        h1 {
-            font-size: clamp(46px, 6.8vw, 84px);
-            line-height: .95;
-            letter-spacing: -.065em;
-            max-width: 1100px;
-            margin: 18px 0 25px
-        }
-
-        h1 em {
-            font-style: normal;
-            color: var(--blue)
-        }
-
-        h2 {
-            font-size: 38px;
-            line-height: 1.08;
-            letter-spacing: -.045em;
-            margin: 7px 0 0
-        }
-
-        h3 {
-            line-height: 1.2
-        }
-
-        .lead {
-            max-width: 900px;
-            font-size: 20px;
-            color: #475467
-        }
-
-        .meta, .actions, .tags {
-            display: flex;
-            gap: 8px;
-            flex-wrap: wrap
-        }
-
-        .meta {
-            margin: 26px 0
-        }
-
-        .pill {
-            border: 1px solid var(--line);
-            background: #fff;
-            border-radius: 999px;
-            padding: 7px 12px;
-            font-size: 12px;
-            color: #667085
-        }
-
-        .actions {
-            margin-top: 26px
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 12px 17px;
-            border-radius: 10px;
-            border: 1px solid var(--blue);
-            font-size: 14px;
-            font-weight: 850;
-            text-decoration: none
-        }
-
-        .primary {
-            background: var(--blue);
-            color: #fff
-        }
-
-        .secondary {
-            background: #fff;
-            color: var(--blue)
-        }
-
-        section {
-            padding: 76px 0
-        }
-
-        .dark {
-            background: var(--navy);
-            color: #fff
-        }
-
-        .soft {
-            background: var(--paper)
-        }
-
-        .sectionhead {
-            display: flex;
-            justify-content: space-between;
-            align-items: end;
-            gap: 35px;
-            margin-bottom: 30px
-        }
-
-        .sectionhead p {
-            max-width: 560px;
-            color: var(--muted);
-            margin: 0
-        }
-
-        .dark .sectionhead p {
-            color: #b9c6d7
-        }
-
-        .statement {
-            font-size: 29px;
-            line-height: 1.3;
-            max-width: 980px;
-            color: #dce7f5;
-            margin: 22px 0 0
-        }
-
-        .statement strong {
-            color: #fff
-        }
-
-        .cards {
-            display: grid;
-            grid-template-columns:repeat(4, 1fr);
-            gap: 14px
-        }
-
-        .card, .panel, .figure {
-            border: 1px solid var(--line);
-            border-radius: var(--r);
-            background: #fff;
-            padding: 23px
-        }
-
-        .shadow {
-            box-shadow: var(--shadow)
-        }
-
-        .number {
-            font-size: 34px;
-            font-weight: 900;
-            letter-spacing: -.05em;
-            color: var(--blue)
-        }
-
-        .small, .legend {
-            font-size: 12px;
-            color: var(--muted)
-        }
-
-        .card h3 {
-            font-size: 15px;
-            margin: 13px 0 0
-        }
-
-        .twocol {
-            display: grid;
-            grid-template-columns:1fr 1fr;
-            gap: 22px
-        }
-
-        .three {
-            display: grid;
-            grid-template-columns:repeat(3, 1fr);
-            gap: 15px
-        }
-
-        .quote {
-            border-left: 4px solid var(--blue);
-            padding: 17px 20px;
-            background: #f5f8fd;
-            border-radius: 0 12px 12px 0;
-            font-size: 19px
-        }
-
-        .prose {
-            max-width: 930px;
-            font-size: 16px
-        }
-
-        .prose h2 {
-            margin-top: 55px
-        }
-
-        .prose p {
-            margin: 14px 0
-        }
-
-        .prose li {
-            margin: 7px 0
-        }
-
-        .figure {
-            padding: 14px;
-            overflow: hidden
-        }
-
-        .figure img {
-            display: block;
-            width: 100%;
-            height: auto;
-            border-radius: 11px
-        }
-
-        .caption {
-            font-size: 12px;
-            color: var(--muted);
-            padding: 9px 3px 0
-        }
-
-        .gridfig {
-            display: grid;
-            grid-template-columns:repeat(2, 1fr);
-            gap: 18px
-        }
-
-        .chart {
-            display: grid;
-            gap: 12px;
-            margin-top: 18px
-        }
-
-        .row {
-            display: grid;
-            grid-template-columns:200px 1fr 72px;
-            gap: 12px;
-            align-items: center;
-            font-size: 13px
-        }
-
-        .track {
-            height: 11px;
-            background: #edf1f6;
-            border-radius: 20px;
-            overflow: hidden
-        }
-
-        .fill {
-            height: 100%;
-            background: linear-gradient(90deg, var(--blue), var(--cyan));
-            border-radius: 20px
-        }
-
-        .row b {
-            text-align: right
-        }
-
-        .bar2 {
-            height: 9px;
-            background: #eef2f6;
-            border-radius: 20px;
-            overflow: hidden
-        }
-
-        .bar2 span {
-            display: block;
-            height: 100%;
-            background: var(--blue)
-        }
-
-        .tablewrap {
-            overflow: auto;
-            border: 1px solid var(--line);
-            border-radius: 16px;
-            background: #fff;
-            box-shadow: var(--shadow)
-        }
-
-        table {
-            border-collapse: collapse;
-            width: 100%;
-            min-width: 980px;
-            font-size: 13px
-        }
-
-        th, td {
-            padding: 13px 12px;
-            border-bottom: 1px solid var(--line);
-            text-align: left;
-            white-space: nowrap
-        }
-
-        th {
-            background: #f4f7fa;
-            color: #344054;
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: .05em;
-            position: sticky;
-            top: 0;
-            z-index: 2
-        }
-
-        tbody tr:hover {
-            background: #f8fbff
-        }
-
-        .rank {
-            font-weight: 900;
-            color: var(--blue)
-        }
-
-        .source-note {
-            font-size: 11px;
-            color: var(--muted);
-            margin-top: 10px
-        }
-
-        .controls {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap;
-            margin: 15px 0
-        }
-
-        .controls input, .controls select {
-            border: 1px solid var(--line);
-            border-radius: 9px;
-            padding: 10px 12px;
-            font: inherit;
-            background: #fff
-        }
-
-        .score {
-            font-weight: 850
-        }
-
-        .timeline {
-            position: relative;
-            display: grid;
-            grid-template-columns:repeat(5, 1fr);
-            gap: 10px;
-            margin-top: 28px
-        }
-
-        .timeline:before {
-            content: "";
-            position: absolute;
-            left: 5%;
-            right: 5%;
-            top: 20px;
-            height: 2px;
-            background: #cbd5e1
-        }
-
-        .time {
-            position: relative;
-            padding-top: 42px
-        }
-
-        .dot {
-            position: absolute;
-            top: 14px;
-            left: 0;
-            width: 13px;
-            height: 13px;
-            border-radius: 50%;
-            background: var(--blue);
-            border: 3px solid #fff;
-            box-shadow: 0 0 0 1px var(--blue)
-        }
-
-        .time h3 {
-            font-size: 15px;
-            margin: 8px 0
-        }
-
-        .time p {
-            font-size: 12px;
-            color: var(--muted);
-            margin: 0
-        }
-
-        .explorer {
-            display: grid;
-            grid-template-columns:260px 1fr;
-            gap: 18px
-        }
-
-        .tabs {
-            display: grid;
-            gap: 7px
-        }
-
-        .tab {
-            border: 1px solid #2a3b53;
-            background: #101f33;
-            color: #dce6f5;
-            border-radius: 10px;
-            padding: 11px 13px;
-            text-align: left;
-            font-weight: 750;
-            font-size: 13px;
-            cursor: pointer
-        }
-
-        .tab.active {
-            background: #173d76;
-            border-color: #2f68ae;
-            color: #fff
-        }
-
-        .profile {
-            border: 1px solid #2a3951;
-            border-radius: 18px;
-            background: #101f33;
-            padding: 25px
-        }
-
-        .profile h3 {
-            margin: 0;
-            font-size: 24px
-        }
-
-        .profile .desc {
-            color: #b9c6d7;
-            font-size: 14px
-        }
-
-        .profile h4 {
-            margin-bottom: 5px
-        }
-
-        .tag {
-            padding: 6px 9px;
-            border-radius: 7px;
-            background: #edf4ff;
-            color: var(--blue);
-            font-size: 11px;
-            font-weight: 850
-        }
-
-        .method {
-            display: grid;
-            grid-template-columns:repeat(4, 1fr);
-            gap: 13px
-        }
-
-        .method .card {
-            min-height: 155px
-        }
-
-        .badge {
-            display: inline-block;
-            padding: 5px 8px;
-            border-radius: 7px;
-            font-size: 10px;
-            font-weight: 900;
-            text-transform: uppercase;
-            letter-spacing: .06em;
-            background: #eef5ff;
-            color: var(--blue)
-        }
-
-        .badge.green {
-            background: #edf9f5;
-            color: #16745c
-        }
-
-        .badge.gold {
-            background: #fff7e8;
-            color: #9b6500
-        }
-
-        .badge.gray {
-            background: #f0f2f5;
-            color: #475467
-        }
-
-        .audit {
-            background: #fff8eb;
-            border: 1px solid #f0d8a3;
-            border-radius: 14px;
-            padding: 16px;
-            color: #694c00
-        }
-
-        footer {
-            background: #071321;
-            color: #aeb9ca;
-            padding: 42px 0
-        }
-
-        .foot {
-            display: flex;
-            justify-content: space-between;
-            gap: 30px
-        }
-
-        .foot b {
-            color: #fff
-        }
-
-        .foot p {
-            font-size: 12px;
-            max-width: 720px;
-            margin: 0
-        }
-
-        .links {
-            display: flex;
-            gap: 10px;
-            flex-wrap: wrap
-        }
-
-        .links a {
-            color: #dce6f5;
-            text-decoration: none;
-            font-size: 12px
-        }
-
-        @media (max-width: 950px) {
-            .navlinks {
-                display: none
-            }
-
-            .cards, .method {
-                grid-template-columns:1fr 1fr
-            }
-
-            .twocol, .three, .gridfig {
-                grid-template-columns:1fr
-            }
-
-            .explorer {
-                grid-template-columns:1fr
-            }
-
-            .timeline {
-                grid-template-columns:1fr 1fr
-            }
-
-            .timeline:before {
-                display: none
-            }
-
-            .sectionhead {
-                display: block
-            }
-
-            .sectionhead p {
-                margin-top: 14px
-            }
-        }
-
-        @media (max-width: 600px) {
-            .container {
-                padding: 0 18px
-            }
-
-            .hero {
-                padding: 62px 0
-            }
-
-            .cards, .method {
-                grid-template-columns:1fr
-            }
-
-            h2 {
-                font-size: 31px
-            }
-
-            .statement {
-                font-size: 22px
-            }
-
-            .lead {
-                font-size: 17px
-            }
-
-            .row {
-                grid-template-columns:130px 1fr 54px
-            }
-
-            section {
-                padding: 55px 0
-            }
-
-            .foot {
-                display: block
-            }
-
-            .foot p {
-                margin-top: 16px
-            }
-        }
-
-    </style>
-    <title>Dashboard de datos | Ingeniería & Futuro del Trabajo</title></head>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <title>Resultados · Ingeniería & Futuro del Trabajo — México 2026–2030</title>
+    <link rel="stylesheet" href="assets/css/ensayo.css">
+    <link rel="alternate" hreflang="en" href="en/dashboard.html">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <script defer src="assets/js/navigation.js"></script>
+</head>
 <body>
-<div class="top"></div>
-<nav>
-    <div class="container navin">
-        <a class="brand" href="index.html" aria-label="Ir al inicio">Ingeniería <span>&amp;</span> Futuro del Trabajo</a>
-        <div class="navlinks" aria-label="Navegación principal">
-            <a href="index.html">Inicio</a>
-            <a href="research.html">Investigación</a>
-            <a href="./dashboard.html">Dashboard</a>
-            <a href="engineer2030.html">Ingeniero 2030</a>
-            <a href="research.html#demanda">Demanda</a>
-            <a href="research.html#competencias">Competencias</a>
-            <a href="methodology.html">Metodología</a>
-            <a href="references.html">Fuentes</a>
+<header>
+    <div class="top"></div>
+    <nav>
+        <div class="container navin">
+            <a class="brand" href="index.html">Ingeniería <span>&amp;</span> Futuro del Trabajo</a>
+            <div class="nav-tools">
+                <a class="language" href="en/dashboard.html" lang="en" hreflang="en" aria-label="English">EN</a>
+                <button hidden class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-links">Menú</button>
+            </div>
+            <div class="navlinks" id="site-links"><a href="index.html">Inicio</a><a href="research.html">Evidencia</a><a
+                    href="engineer2030.html">Proyecciones</a><a href="dashboard.html" aria-current="page">Resultados</a><a
+                    href="data.html">Simulador</a><a href="methodology.html">Método</a><a
+                    href="references.html">Fuentes</a><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf"
+                                                         target="_blank" rel="noopener">PDF ↗</a></div>
         </div>
-    </div>
-</nav>
-<header class="hero">
-    <div class="container">
-        <div class="eyebrow">Dashboard · México 2026</div>
-        <h1>La tabla maestra del mercado laboral de <em>ingeniería</em></h1>
-        <p class="lead">Comparación interactiva de ocupación, vinculación, salario mensual y empleo de calidad para las
-            principales áreas incluidas en la investigación.</p>
-        <div class="meta"><span class="pill">9 áreas</span><span class="pill">4 indicadores comparables</span><span
-                class="pill">Fuente: IMCO 2026</span></div>
-    </div>
+    </nav>
 </header>
-<section>
-    <div class="container">
-        <div class="sectionhead">
-            <div>
-                <div class="kicker">01 · Comparador</div>
-                <h2>Indicadores laborales</h2></div>
-            <p>Busca un área o filtra por indicador. Los valores reproducen las cifras presentadas en los gráficos de la
-                investigación.</p></div>
-        <div class="controls"><input id="search" type="search" placeholder="Buscar ingeniería…"
-                                     aria-label="Buscar ingeniería"><select id="metric" aria-label="Ordenar por">
-            <option value="occupation">Ordenar por ocupación</option>
-            <option value="linkage">Ordenar por vinculación</option>
-            <option value="salary">Ordenar por salario</option>
-            <option value="quality">Ordenar por empleo de calidad</option>
-        </select></div>
-        <div class="tablewrap">
-            <table>
-                <thead>
-                <tr>
-                    <th>#</th>
-                    <th>Área</th>
-                    <th>Ocupación</th>
-                    <th>Vinculación</th>
-                    <th>Salario mensual</th>
-                    <th>Empleo de calidad</th>
-                </tr>
-                </thead>
-                <tbody id="tbody"></tbody>
-            </table>
-        </div>
-        <div class="source-note">Fuente: Compara Carreras 2026 del IMCO, según los datos y gráficos reproducidos en la
-            investigación. La comparación no constituye un ranking integral de “mejor carrera”.
-        </div>
-    </div>
-</section>
-<section class="soft">
-    <div class="container">
-        <div class="twocol">
-            <div class="panel">
-                <div class="kicker">02 · Ocupación</div>
-                <h2>Quién está trabajando</h2>
-                <div id="occupationChart" class="chart"></div>
+<main class="projection-section">
+    <section id="resultados">
+        <div class="container">
+            <div class="kicker">Resultados · Capítulo VIII · México 2026–2030</div>
+            <h1 class="essay-title">¿Qué ocurre con el empleo cuando un equipo puede producir más software?</h1>
+            <p class="projection-intro">Una empresa que entrega más proyectos con el mismo equipo puede conservar a toda
+                su plantilla y dejar de contratar. Para quien busca su primer empleo, el cambio se siente en la vacante
+                que ya no se abre. <strong>En México, la ocupación siguió creciendo, pero perdió impulso.</strong> El
+                capítulo VIII examina qué pasaría si ese ritmo de crecimiento resultara insuficiente para compensar el
+                ahorro de trabajo.</p>
+            <div class="projection-studies">
+                <article class="projection-study">
+                    <div class="study-kicker">Observado · INEGI, ENOE</div>
+                    <div class="study-metric">+2.44 %</div>
+                    <h3>Crecimiento anual de la ocupación entre 2023 y 2026</h3>
+                    <p>Entre 2019 y 2023, la tasa anual fue de 14.42 %. Los datos de ocupación por sí solos no permiten
+                        atribuir la desaceleración a la inteligencia artificial.</p>
+                    <small><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=167" target="_blank"
+                              rel="noopener">Evolución histórica · PDF p. 167 ↗</a></small>
+                </article>
+                <article class="projection-study">
+                    <div class="study-kicker">Simulado · Escenario de continuidad</div>
+                    <div class="study-metric">−6.92 %</div>
+                    <h3>Cambio en el trabajo requerido entre 2026 y 2030</h3>
+                    <p>Si la actividad crece un 1.04 % anual y se cumplen los supuestos del modelo, el trabajo pasaría
+                        de 390,092 a 363,081 puestos equivalentes. La cifra expresa horas de trabajo en jornadas
+                        comparables.</p>
+                    <small><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=168" target="_blank"
+                              rel="noopener">Modelo integrado · PDF p. 168 ↗</a></small>
+                </article>
             </div>
-            <div class="panel">
-                <div class="kicker">03 · Vinculación</div>
-                <h2>Quién trabaja en su campo</h2>
-                <div id="linkageChart" class="chart"></div>
+            <div class="topics">
+                <a href="#riesgo">Productividad y demanda</a>
+                <a href="#acceso">Acceso al empleo</a>
+                <a href="#inversion">Reinversión</a>
+                <a href="#hipotesis">Hipótesis</a>
+                <a href="#conclusiones">Conclusiones</a>
             </div>
         </div>
-    </div>
-</section>
-<section>
-    <div class="container">
-        <div class="twocol">
-            <div class="panel">
-                <div class="kicker">04 · Salario</div>
-                <h2>Ingreso mensual promedio</h2>
-                <div id="salaryChart" class="chart"></div>
+    </section>
+    <section id="riesgo" class="soft">
+        <div class="container">
+            <div class="kicker">01 · Crecimiento y demanda de trabajo</div>
+            <h2 class="essay-title">¿Cuánto tendría que crecer la actividad para sostener el empleo?</h2>
+            <p class="projection-intro"><strong>Alrededor de un 2.88 % anual</strong> en el modelo integrado. Ese es el
+                crecimiento que compensaría las horas ahorradas por la tecnología y las presiones sobre la contratación.
+                La primera gráfica muestra cómo evolucionó la ocupación. La segunda calcula cuánto tendría que crecer la
+                actividad para mantener el volumen de trabajo de 2026.</p>
+            <div class="gridfig visual">
+                <figure class="figure"><h3>El empleo crece más despacio</h3>
+                    <button class="magnify" aria-label="Ampliar gráfica · El empleo crece más despacio"><img
+                            loading="lazy" width="925" height="746" alt="El empleo crece más despacio"
+                            src="assets/figures/software-067.webp"></button>
+                    <figcaption>La tasa anual compuesta pasó de 14.42 % a 2.44 %. En el primer trimestre de 2026 había
+                        390,092 personas ocupadas en desarrollo y análisis de software y multimedia.<small>INEGI · ENOE
+                            · <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=166" target="_blank"
+                                 rel="noopener">PDF p. 166 ↗</a></small></figcaption>
+                </figure>
+                <figure class="figure"><h3>El umbral para conservar el empleo</h3>
+                    <button class="magnify" aria-label="Ampliar gráfica · El umbral para conservar el empleo"><img
+                            loading="lazy" width="896" height="391" alt="El umbral para conservar el empleo"
+                            src="assets/figures/software-077.webp"></button>
+                    <figcaption>La actividad tendría que crecer cerca de 2.88 % anual para sostener los puestos de 2026.
+                        Esa meta todavía deja fuera a parte de quienes se incorporan al mercado.<small>Modelo de
+                            compensación · <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=176"
+                                              target="_blank" rel="noopener">PDF p. 176 ↗</a></small></figcaption>
+                </figure>
             </div>
-            <div class="panel">
-                <div class="kicker">05 · Empleo de calidad</div>
-                <h2>Calidad del empleo</h2>
-                <div id="qualityChart" class="chart"></div>
+            <div class="projection-transition">
+                <h3>¿Qué pesa más en el resultado de México?</h3>
+                <p>La productividad explica la mayor parte de la reducción simulada. Las decisiones fiscales de Estados
+                    Unidos pueden cambiar dónde se contrata el desarrollo de software. Una menor actividad automotriz
+                    también puede reducir los pedidos de sistemas. Juntos, estos dos factores restan otros <strong>1,443
+                        puestos equivalentes</strong> en el escenario de referencia. <a
+                            href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=179" target="_blank"
+                            rel="noopener">Exposición internacional · PDF p. 179 ↗</a></p>
+            </div>
+            <div class="gridfig visual">
+                <figure class="figure"><h3>El peso de la productividad</h3>
+                    <button class="magnify" aria-label="Ampliar gráfica · El peso de la productividad"><img
+                            loading="lazy" width="896" height="525" alt="El peso de la productividad"
+                            src="assets/figures/software-069.webp"></button>
+                    <figcaption>Con actividad al alza en 1.04 % anual, el cálculo pasa de 406,575 puestos equivalentes a
+                        364,524 al incorporar productividad. Los efectos fiscal y automotriz lo reducen a
+                        363,081.<small>Modelo integrado · <a
+                                href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=168" target="_blank"
+                                rel="noopener">PDF p. 168 ↗</a></small></figcaption>
+                </figure>
+                <figure class="figure"><h3>Riesgo bajo diferentes ritmos de crecimiento</h3>
+                    <button class="magnify" aria-label="Ampliar gráfica · Riesgo bajo diferentes ritmos de crecimiento">
+                        <img loading="lazy" width="914" height="414" alt="Riesgo bajo diferentes ritmos de crecimiento"
+                             src="assets/figures/software-074.webp"></button>
+                    <figcaption>El modelo simula 200,000 trayectorias por escenario. Con un crecimiento anual del 1.04
+                        %, el 96.15 % termina por debajo de 2026. Con un 2.44 %, la proporción baja al 67.69 %. Estas
+                        frecuencias dependen de los supuestos elegidos.<small>Simulación
+                            de Monte Carlo · <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=174"
+                                                target="_blank" rel="noopener">PDF p. 174 ↗</a></small></figcaption>
+                </figure>
             </div>
         </div>
-    </div>
-</section>
-<section class="dark">
-    <div class="container">
-        <div class="sectionhead">
-            <div>
-                <div class="kicker">06 · Cómo leer estos datos</div>
-                <h2>No existe una sola métrica ganadora</h2></div>
-            <p>Una ingeniería puede combinar alta ocupación con baja vinculación, o un salario elevado con un mercado
-                más pequeño. El análisis debe cruzar indicadores.</p></div>
-        <div class="three">
-            <div class="card">
-                <div class="number">A</div>
-                <h3>Empleabilidad</h3>
-                <p class="small">¿Qué tan bien se absorbe actualmente a los profesionistas?</p></div>
-            <div class="card">
-                <div class="number">B</div>
-                <h3>Vinculación</h3>
-                <p class="small">¿El empleo está relacionado con lo estudiado?</p></div>
-            <div class="card">
-                <div class="number">C</div>
-                <h3>Transformación</h3>
-                <p class="small">¿Qué fuerzas tecnológicas e industriales pueden ampliar la demanda?</p></div>
+    </section>
+    <section id="acceso">
+        <div class="container">
+            <div class="kicker">02 · Acceso al empleo</div>
+            <h2 class="essay-title">¿Qué cambia para quien busca su primer empleo o intenta volver a trabajar?</h2>
+            <p class="projection-intro">En el escenario de continuidad, <strong>cada vez más personas compiten por cada
+                incorporación</strong>. El cálculo incluye a quienes egresan, quienes vuelven a buscar trabajo y quienes
+                siguen esperando una oportunidad del año anterior. Una incorporación puede cubrir una salida o un puesto
+                nuevo.</p>
+            <div class="projection-studies">
+                <article class="projection-study">
+                    <div class="study-kicker">2027 · Inicio del escenario</div>
+                    <div class="study-metric">1.42</div>
+                    <h3>Aspirantes por incorporación</h3>
+                    <p>De 73,644 personas en búsqueda, 51,996 se incorporarían. Al terminar el año quedarían 21,648
+                        pendientes.</p>
+                    <small><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=180" target="_blank"
+                              rel="noopener">Personas en búsqueda · PDF p. 180 ↗</a></small>
+                </article>
+                <article class="projection-study">
+                    <div class="study-kicker">2030 · Cierre del escenario</div>
+                    <div class="study-metric">2.23</div>
+                    <h3>Aspirantes por incorporación</h3>
+                    <p>De 108,421 personas en búsqueda, 48,520 se incorporarían. El grupo pendiente de colocación
+                        crecería hasta 59,901 personas.</p>
+                    <small><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=181" target="_blank"
+                              rel="noopener">Tabla 8.5 · PDF p. 181 ↗</a></small>
+                </article>
+            </div>
+            <div class="projection-transition">
+                <h3>¿Cuántas personas lograrían incorporarse de cada 100?</h3>
+                <p>La proporción bajaría de <strong>71 a 45 de cada 100</strong>. Esta medida compara las
+                    incorporaciones del año con el total de personas que buscan trabajo. Las posibilidades de cada
+                    aspirante también dependen de su experiencia, especialidad y lugar de residencia.</p>
+            </div>
+            <div class="gridfig visual">
+                <figure class="figure"><h3>Más personas en búsqueda, menos incorporaciones</h3>
+                    <button class="magnify"
+                            aria-label="Ampliar gráfica · Más personas en búsqueda, menos incorporaciones"><img
+                            loading="lazy" width="902" height="578"
+                            alt="Más personas en búsqueda, menos incorporaciones"
+                            src="assets/figures/software-081.webp"></button>
+                    <figcaption>De 2027 a 2030, las personas en búsqueda pasarían de 73,644 a 108,421 y las
+                        incorporaciones bajarían de 51,996 a 48,520.<small>Modelo de absorción laboral · <a
+                                href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=181" target="_blank"
+                                rel="noopener">PDF p. 181 ↗</a></small></figcaption>
+                </figure>
+                <figure class="figure"><h3>La posibilidad de incorporarse</h3>
+                    <button class="magnify" aria-label="Ampliar gráfica · La posibilidad de incorporarse"><img
+                            loading="lazy" width="903" height="412" alt="La posibilidad de incorporarse"
+                            src="assets/figures/software-083.webp"></button>
+                    <figcaption>En 2027 encontrarían trabajo 71 de cada 100 aspirantes. En 2030 serían alrededor de 45.
+                        Al final del periodo quedarían 59,901 personas pendientes de colocación.<small>Modelo de
+                            absorción laboral · <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=181"
+                                                   target="_blank" rel="noopener">PDF p. 181 ↗</a></small></figcaption>
+                </figure>
+            </div>
         </div>
-    </div>
-</section>
-<footer>
-    <div class="container foot">
-        <div><b>Ingeniería & Futuro del Trabajo</b>
-            <div>México · 2026–2030</div>
+    </section>
+    <section id="inversion" class="soft">
+        <div class="container">
+            <div class="kicker">03 · Reinversión y acceso a la profesión</div>
+            <h2 class="essay-title">¿Basta con conservar los puestos que ya existen?</h2>
+            <p class="projection-intro"><strong>No.</strong> Mantener el volumen de trabajo de 2026 exigiría sostener
+                390,092 puestos equivalentes. Para evitar que siga creciendo el grupo de personas pendientes de
+                colocación, el modelo eleva la meta a <strong>411,559</strong>. La diferencia son 21,467 puestos
+                adicionales para abrir oportunidades de ingreso.</p>
+            <div class="projection-transition">
+                <h3>¿Cuánto habría que destinar a nuevos proyectos?</h3>
+                <p>El cálculo compara cada meta con los 363,081 puestos equivalentes del escenario de continuidad en
+                    2030. El presupuesto suma cuatro años de proyectos en pesos constantes. Solo cuenta el gasto que
+                    genera trabajo adicional.</p>
+            </div>
+            <div class="gridfig visual">
+                <figure class="figure"><h3>Conservar la plantilla o absorber nuevos aspirantes</h3>
+                    <button class="magnify"
+                            aria-label="Ampliar gráfica · Conservar la plantilla o absorber nuevos aspirantes"><img
+                            loading="lazy" width="921" height="521"
+                            alt="Conservar la plantilla o absorber nuevos aspirantes"
+                            src="assets/figures/software-084.webp"></button>
+                    <figcaption>Frente a los 363,081 puestos equivalentes proyectados para 2030, conservar la plantilla
+                        exige 27,011 más. Mantener estable el rezago exige 48,478 adicionales.<small>Escenarios de
+                            reinversión · <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=183"
+                                             target="_blank" rel="noopener">PDF p. 183 ↗</a></small></figcaption>
+                </figure>
+                <figure class="figure"><h3>Cuánto habría que reinvertir</h3>
+                    <button class="magnify" aria-label="Ampliar gráfica · Cuánto habría que reinvertir"><img
+                            loading="lazy" width="876" height="607" alt="Cuánto habría que reinvertir"
+                            src="assets/figures/software-086.webp"></button>
+                    <figcaption>Conservar la plantilla requiere 37,075 millones de pesos acumulados entre 2027 y 2030.
+                        Estabilizar el rezago requiere 66,449 millones, un 79.2 % más.<small>Modelo de reinversión ·
+                            pesos constantes · <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=184"
+                                                  target="_blank" rel="noopener">PDF p. 184 ↗</a></small></figcaption>
+                </figure>
+            </div>
+            <div class="projection-transition">
+                <h3>¿Qué tan sensible es el presupuesto y qué ingresos están en juego?</h3>
+                <p>La primera gráfica muestra cómo varía el presupuesto para estabilizar el rezago cuando cambia el
+                    efecto de la productividad. La segunda estima los salarios asociados a los puestos que faltarían
+                    para conservar la plantilla de 2026. Esta brecha mide ingresos del conjunto de trabajadores, no una
+                    reducción del sueldo individual.</p>
+            </div>
+            <div class="gridfig visual">
+                <figure class="figure"><h3>Cuánto cambia el presupuesto</h3>
+                    <button class="magnify" aria-label="Ampliar gráfica · Cuánto cambia el presupuesto"><img
+                            loading="lazy" width="894" height="572" alt="Cuánto cambia el presupuesto"
+                            src="assets/figures/software-088.webp"></button>
+                    <figcaption>Al variar la productividad, el 95 % central de las simulaciones queda entre 24,358 y
+                        96,634 millones de pesos. La mediana es de 66,357 millones.<small>Simulación de reinversión · <a
+                                href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=185" target="_blank"
+                                rel="noopener">PDF p. 185 ↗</a></small></figcaption>
+                </figure>
+                <figure class="figure"><h3>Ingresos asociados a los puestos que faltarían</h3>
+                    <button class="magnify"
+                            aria-label="Ampliar gráfica · Ingresos asociados a los puestos que faltarían"><img
+                            loading="lazy" width="864" height="653" alt="Ingresos asociados a los puestos que faltarían"
+                            src="assets/figures/software-089.webp"></button>
+                    <figcaption>En 2030 la brecha salarial anual frente a conservar la plantilla sería de 8,080 millones
+                        de pesos. La diferencia acumulada entre 2027 y 2030 alcanzaría 19,964 millones.<small>Modelo de
+                            masa salarial · <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=186"
+                                               target="_blank" rel="noopener">PDF p. 186 ↗</a></small></figcaption>
+                </figure>
+            </div>
         </div>
-        <div><p>Los indicadores son una reproducción digital de los datos presentados en la investigación. Para
-            interpretación y contexto metodológico, consulte la publicación completa.</p>
-            <div class="links"><a href="research.html">Investigación</a><a href="engineer2030.html">Ingeniero
-                2030</a><a href="methodology.html">Metodología</a><a href="references.html">Fuentes</a></div>
+    </section>
+    <section id="hipotesis">
+        <div class="container">
+            <div class="kicker">04 · Contrastación de hipótesis</div>
+            <h2 class="essay-title">¿La evidencia confirma que la IA reduce la demanda de trabajo en México?</h2>
+            <p class="projection-intro"><strong>La evidencia respalda el mecanismo, pero todavía no cuantifica un efecto
+                causal para México.</strong> Los experimentos muestran que la IA permite completar más tareas en ciertos
+                entornos. El modelo explica cómo ese aumento puede reducir las horas requeridas. La investigación no
+                estimó directamente cuánto cambia el empleo nacional por cada aumento en la adopción de IA.</p>
+            <div class="projection-transition">
+                <h3>¿Qué demostraron las pruebas estadísticas?</h3>
+                <p>La ocupación creció de forma estadísticamente significativa entre 2019 y 2026. Al fijar 2023 como
+                    punto de comparación, las tasas de crecimiento difieren. Al ajustar la prueba porque se eligió ese
+                    año tras examinar la serie, la evidencia ya no basta para confirmar un cambio permanente de
+                    tendencia. Tampoco se comprobó una caída reciente del empleo agregado. <a
+                            href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=190" target="_blank"
+                            rel="noopener">Tabla 8.9 · PDF p. 190 ↗</a></p>
+            </div>
+            <details class="result-question">
+                <summary><span class="study-kicker">01 · Automatización tecnológica</span>¿La IA puede resolver tareas
+                    cada vez más largas?
+                </summary>
+                <p><strong>Evidencia favorable.</strong> METR observó que los sistemas resolvían tareas de mayor
+                    duración. Esa capacidad se mide en pruebas y no indica qué proporción de las tareas ya automatizaron
+                    las empresas.</p>
+                <small><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=169" target="_blank"
+                          rel="noopener">Sección 8.3.1 · PDF p. 169 ↗</a></small>
+            </details>
+            <details class="result-question">
+                <summary><span class="study-kicker">02 · Trabajo humano por entrega</span>¿Completar más tareas
+                    significa trabajar menos horas?
+                </summary>
+                <p><strong>Resultado condicionado.</strong> Cui y sus colaboradores encontraron un aumento significativo
+                    del 26.08 % en las tareas completadas (p = 0.0113). Si se mantiene el volumen de entregas, esa
+                    mejora equivale a ahorrar un 20.69 % del tiempo en las tareas afectadas. La revisión y las
+                    correcciones pueden reducir el ahorro.</p>
+                <small><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=170" target="_blank"
+                          rel="noopener">Sección 8.3.2 · PDF p. 170 ↗</a></small>
+            </details>
+            <details class="result-question">
+                <summary><span class="study-kicker">03 · Competitividad económica</span>¿Cuándo le conviene a una
+                    empresa automatizar?
+                </summary>
+                <p><strong>Depende del costo total.</strong> La empresa obtiene una ventaja si el valor del tiempo
+                    ahorrado supera lo que paga por licencias, infraestructura, supervisión y validación. El ahorro
+                    potencial del 20.69 % se refiere al trabajo directo que la herramienta puede apoyar.</p>
+                <small><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=171" target="_blank"
+                          rel="noopener">Sección 8.3.3 · PDF p. 171 ↗</a></small>
+            </details>
+            <details class="result-question">
+                <summary><span class="study-kicker">04 · Demanda laboral</span>¿Ya se redujo el empleo en México?
+                </summary>
+                <p><strong>Contracción simulada.</strong> La serie histórica muestra crecimiento con desaceleración. En
+                    cambio, al prolongar los ritmos recientes de actividad, predominan las simulaciones en que el
+                    trabajo requerido queda por debajo del nivel de 2026.</p>
+                <small><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=174" target="_blank"
+                          rel="noopener">Sección 8.3.4 · PDF p. 174 ↗</a></small>
+            </details>
+            <details class="result-question">
+                <summary><span class="study-kicker">05 · Automatización sucesiva</span>¿Pasar a diseño o supervisión
+                    protege el empleo?
+                </summary>
+                <p><strong>Respaldo parcial.</strong> También se están automatizando partes del diseño, la evaluación y
+                    la supervisión. Cambiar de función puede abrir oportunidades, aunque todavía se desconoce cuántos
+                    profesionales podrán incorporarse a ellas.</p>
+                <small><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=175" target="_blank"
+                          rel="noopener">Sección 8.3.5 · PDF p. 175 ↗</a></small>
+            </details>
+            <details class="result-question">
+                <summary><span class="study-kicker">06 · Compensación laboral</span>¿Los nuevos proyectos compensarían
+                    el tiempo ahorrado?
+                </summary>
+                <p><strong>Crecimiento insuficiente en los escenarios recientes.</strong> Al usar el 1.04 % o el 2.44 %
+                    como supuestos de crecimiento anual de la actividad, ambos quedan por debajo del 2.88 % necesario
+                    para mantener la plantilla. Incorporar a nuevos aspirantes exige una expansión mayor.</p>
+                <small><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=176" target="_blank"
+                          rel="noopener">Sección 8.3.6 · PDF p. 176 ↗</a></small>
+            </details>
+            <details class="result-question">
+                <summary><span class="study-kicker">07 · Composición profesional</span>¿Cambiará quién puede competir
+                    por una vacante?
+                </summary>
+                <p><strong>Evidencia indirecta.</strong> Los cambios en los requisitos de contratación pueden abrir el
+                    acceso a profesionales de otras disciplinas. El estudio no midió cuántos entrarían por esa vía. El
+                    rezago ya crece en el modelo sin suponer esa entrada adicional.</p>
+                <small><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=178" target="_blank"
+                          rel="noopener">Sección 8.3.7 · PDF p. 178 ↗</a></small>
+            </details>
+            <div class="topics"><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=189" target="_blank"
+                                   rel="noopener">Consultar el dictamen de las siete hipótesis · Tabla 8.8 · PDF p. 189
+                ↗</a></div>
+            <div class="gridfig visual">
+                <figure class="figure"><h3>La pérdida de oportunidades puede empezar antes del despido</h3>
+                    <button class="magnify"
+                            aria-label="Ampliar gráfica · La pérdida de oportunidades puede empezar antes del despido">
+                        <img
+                                loading="lazy" width="1350" height="450"
+                                alt="La pérdida de oportunidades puede empezar antes del despido"
+                                src="assets/figures/software-090.webp"></button>
+                    <figcaption>Cuando un equipo puede entregar más proyectos sin ampliar la plantilla, disminuyen los
+                        espacios para iniciar una carrera o volver al trabajo después de perder un empleo.<small>Sidhartha
+                            Manríquez González · <a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf#page=188"
+                                                    target="_blank" rel="noopener">PDF p. 188 ↗</a></small></figcaption>
+                </figure>
+            </div>
         </div>
+    </section>
+    <section class="dark" id="conclusiones">
+        <div class="container">
+            <div class="kicker">Conclusiones</div>
+            <h2 class="essay-title">La demanda de software puede crecer mientras se cierran oportunidades laborales</h2>
+            <div class="takeaways">
+                <div><h3>El primer cambio puede ocurrir al contratar</h3>
+                    <p>Una empresa puede entregar más con el mismo equipo y dejar de abrir vacantes. En México, la
+                        ocupación creció más despacio desde 2023. Los datos históricos por sí solos no atribuyen esa
+                        desaceleración a la IA.</p></div>
+                <div><h3>El acceso se deteriora más que la plantilla</h3>
+                    <p>En el escenario de continuidad, los puestos equivalentes disminuyen 6.92 % entre 2026 y 2030. La
+                        proporción de aspirantes que consigue colocarse cae de 70.6 % en 2027 a 44.8 % en 2030.</p>
+                </div>
+                <div><h3>La reinversión determina cuántos entran</h3>
+                    <p>Para mantener estable la fila de aspirantes se necesitan 21,467 puestos más que en 2026. El
+                        destino del ahorro importa porque solo los proyectos que demandan trabajo adicional amplían las
+                        oportunidades.</p></div>
+            </div>
+            <p class="statement">La ingeniería de software puede seguir siendo técnicamente indispensable y perder valor
+                como fuente de empleo. El escenario central proyecta una reducción de oportunidades, sin llegar a la
+                desaparición de la profesión.</p></div>
+    </section>
+    <section id="exploracion">
+        <div class="container">
+            <div class="kicker">05 · Explorar otros supuestos</div>
+            <h2 class="essay-title">¿Cómo cambia el resultado si más egresados buscan trabajo?</h2>
+            <p class="projection-intro">Si la participación de los egresados sube del <strong>60 % al 70 %</strong> y se
+                mantiene fija la demanda de trabajo, en 2030 quedarían <strong>68,784 personas pendientes de
+                    colocación</strong>, frente a 59,901 en el escenario inicial. La diferencia se debe al aumento de
+                aspirantes.</p>
+            <div class="projection-transition">
+                <h3>¿Cuánto cambiaría la reinversión necesaria?</h3>
+                <p>Con ese cambio, el presupuesto acumulado para estabilizar el rezago subiría de <strong>66,449 a
+                    78,425 millones de pesos</strong>. Este ejemplo se calculó con el simulador del sitio. Para
+                    reproducirlo, cambia únicamente la participación al 70 % y conserva los demás valores iniciales.</p>
+            </div>
+            <a class="btn primary" href="data.html">Probar otros supuestos →</a>
+        </div>
+    </section>
+</main>
+<footer class="dark">
+    <div class="container">Investigación y análisis de <strong>Sidhartha Manríquez González</strong> · México, 2026–2030
+        <div class="links"><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf" target="_blank" rel="noopener">Leer
+            el PDF completo ↗</a><a href="assets/ensayo/ingenieria-y-futuro-del-trabajo.pdf" download>Descargar PDF ·
+            7.7 MB</a><a href="references.html">Fuentes</a><a href="dashboard.html#conclusiones">Conclusiones</a></div>
     </div>
 </footer>
-<script>const rows = [['Mecánica', 97.5, 43.5, 24449, 78.8], ['Electricidad / Energía', 97.2, 60.0, 23837, 75.3], ['Software', 96.8, 44.7, 24927, 79.7], ['Electrónica / Automatización', 96.7, 50.7, 25953, 81.3], ['Civil / Construcción', 96.0, 49.8, 25603, 73.3], ['Química', 96.0, 47.1, 24940, 82.3], ['Industrial', 95.7, 28.8, 24869, 81.9], ['Ciencias computacionales', 94.8, 9.3, 24983, 70.0], ['Ambiental', 91.1, 24.8, 19496, 68.6]];
-
-function money(x) {
-    return '$' + x.toLocaleString('es-MX')
-}
-
-function renderTable() {
-    const q = document.getElementById('search').value.toLowerCase();
-    const m = document.getElementById('metric').value;
-    const idx = {occupation: 1, linkage: 2, salary: 3, quality: 4}[m];
-    const data = rows.filter(r => r[0].toLowerCase().includes(q)).sort((a, b) => b[idx] - a[idx]);
-    document.getElementById('tbody').innerHTML = data.map((r, i) => '<tr><td class="rank">' + (i + 1) + '</td><td><strong>' + r[0] + '</strong></td><td>' + r[1].toFixed(1) + '%</td><td>' + r[2].toFixed(1) + '%</td><td>' + money(r[3]) + '</td><td>' + r[4].toFixed(1) + '%</td></tr>').join('')
-}
-
-function chart(id, key, format, max) {
-    const sorted = [...rows].sort((a, b) => b[key] - a[key]);
-    document.getElementById(id).innerHTML = sorted.map(r => '<div class="row"><span>' + r[0] + '</span><div class="track"><div class="fill" style="width:' + Math.max(3, r[key] / max * 100) + '%"></div></div><b>' + format(r[key]) + '</b></div>').join('')
-}
-
-document.getElementById('search').addEventListener('input', renderTable);
-document.getElementById('metric').addEventListener('change', renderTable);
-renderTable();
-chart('occupationChart', 1, x => x.toFixed(1) + '%', 100);
-chart('linkageChart', 2, x => x.toFixed(1) + '%', 100);
-chart('salaryChart', 3, x => money(x), 27000);
-chart('qualityChart', 4, x => x.toFixed(1) + '%', 100);</script>
+<dialog id="zoom" aria-labelledby="chartTitle">
+    <button type="button" aria-label="Cerrar gráfica">Cerrar ×</button>
+    <strong id="chartTitle"></strong><img alt=""></dialog>
+<script src="assets/js/zoom.js"></script>
 </body>
 </html>
