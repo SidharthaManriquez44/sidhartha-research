@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Reader · Engineering and the Future of Work</title>
+    <link rel="icon" href="../favicon.svg">
+    <link rel="stylesheet" href="../assets/css/reader.css">
+    <script type="module" src="../assets/js/reader.js"></script>
+</head>
+<body>
+<header>
+    <nav aria-label="Study reader">
+        <a class="brand" href="index.html" target="_blank" rel="noopener">← Engineering <span>&amp;</span> the Future of Work</a>
+        <form>
+            <button disabled type="button" id="previous" aria-label="Previous page">←</button>
+            <label for="page">Page</label>
+            <input disabled id="page" type="number" inputmode="numeric" min="1" required>
+            <span>/ <span id="total">…</span></span>
+            <button disabled type="button" id="next" aria-label="Next page">→</button>
+        </form>
+        <div class="group">
+            <button disabled id="out" aria-label="Zoom out">−</button>
+            <output id="scale">100%</output>
+            <button disabled id="in" aria-label="Zoom in">+</button>
+        </div>
+    </nav>
+</header>
+<div id="status" role="status">Loading the Spanish document…</div>
+<main><article lang="es" hidden></article></main>
+</body>
+</html>
