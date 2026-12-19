@@ -1,0 +1,121 @@
+.nav-tools {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    order: 1;
+}
+.nav-tools :is(a, button) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0 10px;
+    border: 1px solid #c2d3e4;
+    border-radius: 10px;
+    color: var(--blue);
+    background: #fff;
+    font-family: inherit;
+    font-size: .85rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+.nav-tools [hidden] {display: none}
+.nav-tools :is(a:hover, button[aria-expanded="true"]) {
+    background: var(--blue);
+    color: white;
+}
+.navlinks {align-items: center}
+.navlinks a {padding-block: 12px}
+.navin .brand {line-height: 1.2}
+:focus-visible {outline: 3px solid #5396db; outline-offset: 3px}
+main :is(.gridfig, .story-grid, .takeaways, .projection-studies, .study .container) > * {min-width: 0}
+.sources a, .footlinks a {overflow-wrap: anywhere}
+.btn {max-width: 100%; white-space: normal; text-align: center}
+footer .links {margin-top: 12px; gap: 0 18px}
+footer .links a {display: inline-flex; align-items: center; min-height: 44px; font-size: .875rem}
+@media (max-width: 1100px) {
+    .navin {
+        height: auto;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 0 12px;
+        padding-block: 10px;
+    }
+    .nav-tools {order: 0}
+    .navlinks {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0 18px;
+        margin: 10px 0 0;
+        font-size: .95rem;
+    }
+    .enhanced:not(.menu-open) .navlinks {display: none}
+    .navlinks a {border-top: 1px solid var(--line); min-height: 44px}
+}
+@media (max-width: 760px) {
+    section:not(.hero) {padding-block: 36px}
+    .essay-title, .evidence h1, .market-slide h2, .home-conclusion .essay-title {
+        font-size: clamp(1.65rem, 7vw, 2.35rem);
+        line-height: 1.13;
+        text-wrap: balance;
+    }
+    .story-grid h1 {font-size: clamp(1.65rem, 7.5vw, 2.5rem)}
+    .study-metric {font-size: clamp(2rem, 9vw, 3rem)}
+    .topics {gap: 4px 18px; padding-block: 14px}
+    .topics a {display: inline-flex; align-items: center; min-height: 44px}
+    .market.ready .market-nav {float: none; justify-content: center; margin-bottom: 14px}
+    .market-nav button {min-height: 44px}
+    .tablewrap:not(:has(.horizon-table)) table {min-width: 650px}
+    .tablewrap #output th {
+        position: sticky;
+        left: 0;
+        min-width: 120px;
+        width: 35vw;
+        max-width: 175px;
+        white-space: normal;
+        text-transform: none;
+        letter-spacing: normal;
+        font-size: .8rem;
+    }
+    .mx-scroll, .tablewrap {overscroll-behavior-inline: contain}
+    .mx-scroll::before, .tablewrap:has(#output)::before {
+        content: 'Desliza para ver todos los años →';
+        display: block;
+        position: sticky;
+        left: 0;
+        padding: 8px;
+        font-size: .8rem;
+        color: var(--blue);
+    }
+    :lang(en):is(.mx-scroll, .tablewrap:has(#output))::before {content: 'Swipe to see all years →'}
+    .mx-study .controlset input {min-height: 44px; min-width: 0; max-width: 65%}
+    .mx-study .mx-controls select, #model input {min-height: 44px}
+    .mx-study .mx-controls > * {width: 100%}
+    .mx-study .mx-controls {gap: 16px}
+    .mx-study .mx-scroll .plot {min-width: 700px}
+    .mx-study .plot text {font-size: 16px}
+    .result-question summary {line-height: 1.45}
+}
+@media (max-width: 500px) {
+    .metr-row {grid-template-columns: 1fr}
+    .metr-row figure {max-width: 360px; justify-self: center}
+    .navin .brand {font-size: .94rem}
+    .actions .btn {flex: 1 1 auto; justify-content: center}
+    .mx-study .metricgrid {grid-template-columns: repeat(2,minmax(0,1fr))}
+    .mx-study .metric {padding-right: 0}
+    .mx-study .metric span {font-size: .85rem}
+    .mx-study .metric small {font-size: .75rem}
+    .mx-study .barinner > span {width: 56px}
+    .mx-study details {padding: 14px}
+    .evidence .route {grid-template-columns: minmax(0,1fr)}
+    .evidence .route a {padding-block: 6px}
+    #zoom {max-width: 96vw; padding: 12px}
+}
+@media (max-width: 360px) {
+    .mx-study .metricgrid {grid-template-columns: 1fr}
+    .market.ready .market-nav {gap: 5px}
+    .market-nav [data-play] {padding-inline: 8px}
+}
