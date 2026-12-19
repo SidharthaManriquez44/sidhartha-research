@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 600 340" font-family="Arial, sans-serif">
+<rect width="600" height="340" fill="white"/>
+<text x="10" y="32" font-size="20" fill="#435975" font-weight="600" text-anchor="start">Hours needed for the same delivery</text>
+<text x="18" y="72" font-size="21" fill="#172c46" font-weight="400" text-anchor="start">Team in 2026</text>
+<text x="580" y="72" font-size="24" fill="#195bac" font-weight="700" text-anchor="end">100 h</text>
+<rect x="18" y="85" width="564" height="15" rx="4" fill="#edf2f7"/><rect x="18" y="85" width="564.0" height="15" rx="3" fill="#195bac"/>
+<text x="18" y="166" font-size="21" fill="#172c46" font-weight="400" text-anchor="start">Productivity +26.08% · Cui</text>
+<text x="580" y="166" font-size="24" fill="#195bac" font-weight="700" text-anchor="end">79.31 h</text>
+<rect x="18" y="179" width="564" height="15" rx="4" fill="#edf2f7"/><rect x="18" y="179" width="447.31" height="15" rx="3" fill="#195bac"/>
+<text x="18" y="260" font-size="21" fill="#172c46" font-weight="400" text-anchor="start">Productivity +109% · He</text>
+<text x="580" y="260" font-size="24" fill="#195bac" font-weight="700" text-anchor="end">47.85 h</text>
+<rect x="18" y="273" width="564" height="15" rx="4" fill="#edf2f7"/><rect x="18" y="273" width="269.87" height="15" rx="3" fill="#195bac"/>
+</svg>

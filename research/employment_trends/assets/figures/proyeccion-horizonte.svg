@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 600 340" font-family="Arial, sans-serif">
+<rect width="600" height="340" fill="white"/>
+<text x="10" y="32" font-size="20" fill="#435975" font-weight="600" text-anchor="start">Tiempo entre duplicaciones → horizonte en 2030</text>
+<rect x="8" y="53" width="584" height="85" rx="9" fill="#eff5fb"/>
+<text x="18" y="104" font-size="21" fill="#172c46" font-weight="400" text-anchor="start">12 meses</text>
+<text x="580" y="104" font-size="24" fill="#195bac" font-weight="700" text-anchor="end">16×</text>
+<rect x="8" y="147" width="584" height="85" rx="9" fill="#eff5fb"/>
+<text x="18" y="198" font-size="21" fill="#172c46" font-weight="400" text-anchor="start">4.94 meses</text>
+<text x="580" y="198" font-size="24" fill="#195bac" font-weight="700" text-anchor="end">≈ 841×</text>
+<rect x="8" y="241" width="584" height="85" rx="9" fill="#eff5fb"/>
+<text x="18" y="292" font-size="21" fill="#172c46" font-weight="400" text-anchor="start">3.61 meses</text>
+<text x="580" y="292" font-size="24" fill="#195bac" font-weight="700" text-anchor="end">Más de 10,000×</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 600 340" font-family="Arial, sans-serif">
+<rect width="600" height="340" fill="white"/>
+<text x="10" y="32" font-size="20" fill="#435975" font-weight="600" text-anchor="start">Costo neto en dólares de hoy · EE. UU. = 100</text>
+<text x="18" y="72" font-size="21" fill="#172c46" font-weight="400" text-anchor="start">Desarrollo en Estados Unidos</text>
+<text x="580" y="72" font-size="24" fill="#195bac" font-weight="700" text-anchor="end">$100.00</text>
+<rect x="18" y="85" width="564" height="15" rx="4" fill="#edf2f7"/><rect x="18" y="85" width="470.0" height="15" rx="3" fill="#195bac"/>
+<text x="18" y="214" font-size="21" fill="#172c46" font-weight="400" text-anchor="start">Desarrollo en el extranjero</text>
+<text x="580" y="214" font-size="24" fill="#195bac" font-weight="700" text-anchor="end">$112.43</text>
+<rect x="18" y="227" width="564" height="15" rx="4" fill="#edf2f7"/><rect x="18" y="227" width="528.42" height="15" rx="3" fill="#195bac"/>
+</svg>
