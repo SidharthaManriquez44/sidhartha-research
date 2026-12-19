@@ -56,7 +56,7 @@ footer .links a {display: inline-flex; align-items: center; min-height: 44px; fo
     .navlinks a {border-top: 1px solid var(--line); min-height: 44px}
 }
 @media (max-width: 760px) {
-    section:not(.hero) {padding-block: 36px}
+    section {padding-block: 36px}
     .essay-title, .evidence h1, .market-slide h2, .home-conclusion .essay-title {
         font-size: clamp(1.65rem, 7vw, 2.35rem);
         line-height: 1.13;

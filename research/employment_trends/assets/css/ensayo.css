@@ -1,4 +1,4 @@
-.navlinks [aria-current], .reading a, .chapters b, .chapters span {
+.navlinks [aria-current] {
     color: var(--blue)
 }
 
@@ -10,88 +10,13 @@
     letter-spacing: -.04em
 }
 
-section:not(.hero) .container > p {
+section .container > p {
     max-width: 820px;
     line-height: 1.6
 }
 
-.cards, .bars, .chapters, .params {
+.params {
     margin: 32px 0
-}
-
-.chapters a {
-    display: grid;
-    grid-template-columns:48px 1fr 28px;
-    align-items: center;
-    gap: 10px;
-    padding: 22px 0;
-    border-bottom: 1px solid var(--line);
-    text-decoration: none;
-    color: var(--muted)
-}
-
-.chapters strong {
-    font-size: 1.2rem;
-    color: var(--navy)
-}
-
-.chapters a:hover strong {
-    color: var(--blue)
-}
-
-.chapters b, .chapters span {
-    font-size: 22px
-}
-
-.bars > div {
-    margin: 18px 0
-}
-
-.bars strong {
-    float: right
-}
-
-.bars i {
-    display: block;
-    background: linear-gradient(90deg, var(--blue), var(--cyan));
-    height: 13px;
-    border-radius: 12px
-}
-
-.bars > div > div {
-    clear: both;
-    background: var(--paper);
-    border-radius: 12px;
-    margin-top: 9px
-}
-
-.reading {
-    max-width: 790px;
-    padding: 48px 24px;
-    margin: auto;
-    font: 19px/1.7 Georgia, serif
-}
-
-.reading h3, .folio, .reading a {
-    font-family: system-ui, sans-serif
-}
-
-.reading h3 {
-    font-size: 24px;
-    margin-top: 36px
-}
-
-.reading .btn {
-    color: white;
-    margin: 15px
-}
-
-.folio {
-    border-top: 1px solid var(--line);
-    font-size: 12px;
-    color: var(--muted);
-    padding-top: 10px;
-    margin: 34px 0 12px
 }
 
 .params {
@@ -153,31 +78,6 @@ section:not(.hero) .container > p {
         margin-top: 8px
     }
 
-    .chapters a {
-        grid-template-columns:30px 1fr 18px
-    }
-}
-
-.reading details {
-    font: 16px/1.55 system-ui, sans-serif;
-    margin: 24px 0;
-    padding: 18px;
-    background: var(--paper);
-    border-radius: 12px
-}
-
-.reading summary {
-    cursor: pointer;
-    font-weight: bold
-}
-
-.reading details a {
-    display: block;
-    margin-top: 10px
-}
-
-.reading h3 {
-    scroll-margin-top: 24px
 }
 
 /* Investigación visual */
